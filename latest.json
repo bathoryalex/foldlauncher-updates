@@ -1,7 +1,7 @@
 {
-  "code": 23,
-  "name": "0.23",
-  "notes": "Clock: nine fonts, weight, colours, glass, numerals, date, depth switch, photo styles. Cut-out: better automatic, straight lines, edge tracing, undo and zoom. Cards let a little of the blurred picture through.",
-  "file": "FoldLauncher-23.apk",
-  "size": 458298
+  "code": 24,
+  "name": "0.24",
+  "notes": "Clock: only ordinary digits, the numerals of other scripts are gone.",
+  "file": "FoldLauncher-24.apk",
+  "size": 456138
 }
