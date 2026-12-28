@@ -1,8 +1,26 @@
 {
-  "code": 31,
-  "name": "1.0",
-  "notes": "• Version 1.0: No longer a prototype\n• Tidier agenda: The title stays in place and events fade out below it, without the grey box. \"Show more\" is a proper button",
+  "code": 32,
+  "name": "1.1",
+  "notes": "• Buttons of your own: Long-press the home and choose \"Add a button\", folded or unfolded. It can open an app, something inside an app or a web address, or do something such as the torch\n• Put them where you like: Hold a button and move on to drag it. Hold and let go to change its name, action and more\n• More for the round button: It can now also open something inside an app, or a web address",
   "changes": [
+    {
+      "code": 32,
+      "name": "1.1",
+      "items": [
+        [
+          "Buttons of your own",
+          "Long-press the home and choose \"Add a button\", folded or unfolded. It can open an app, something inside an app or a web address, or do something such as the torch"
+        ],
+        [
+          "Put them where you like",
+          "Hold a button and move on to drag it. Hold and let go to change its name, action and more"
+        ],
+        [
+          "More for the round button",
+          "It can now also open something inside an app, or a web address"
+        ]
+      ]
+    },
     {
       "code": 31,
       "name": "1.0",
@@ -164,6 +182,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-31.apk",
-  "size": 511400
+  "file": "FoldLauncher-32.apk",
+  "size": 533968
 }
