@@ -1,8 +1,32 @@
 {
-  "code": 45,
-  "name": "1.6.1",
-  "notes": "• Signal icons as on One UI 9: Five bars and a Wi-Fi fan. With two SIMs the bars are the first and the dots below them the second\n• The pinned taskbar stays over the panels: It no longer goes away when you pull down notifications or quick settings\n• Really the same height when turned: The taskbar remembers how high it is upright",
+  "code": 46,
+  "name": "1.6.2",
+  "notes": "• The pinned taskbar is not too thick: After unfolding it could keep the height of the outer screen's status bar\n• No apps button on the home screen: The home screen has the app list itself, so the button only shows over apps\n• Two SIMs exactly as on the phone: Four bars are the first SIM, the four dots below them the second",
   "changes": [
+    {
+      "code": 46,
+      "name": "1.6.2",
+      "items": [
+        [
+          "The pinned taskbar is not too thick",
+          "After unfolding it could keep the height of the outer screen's status bar",
+          "Nem túl vastag a rögzített tálca",
+          "Kinyitás után megtarthatta a külső kijelző állapotsorának magasságát"
+        ],
+        [
+          "No apps button on the home screen",
+          "The home screen has the app list itself, so the button only shows over apps",
+          "Nincs alkalmazások gomb a kezdőképernyőn",
+          "Ott úgyis megvan az applista, ezért a gomb csak az appok fölött látszik"
+        ],
+        [
+          "Two SIMs exactly as on the phone",
+          "Four bars are the first SIM, the four dots below them the second",
+          "Két SIM pontosan úgy, mint a telefonon",
+          "Négy oszlop az első SIM, alattuk négy pötty a második"
+        ]
+      ]
+    },
     {
       "code": 45,
       "name": "1.6.1",
@@ -478,6 +502,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-45.apk",
-  "size": 664261
+  "file": "FoldLauncher-46.apk",
+  "size": 665237
 }
