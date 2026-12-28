@@ -1,7 +1,7 @@
 {
-  "code": 22,
-  "name": "0.22",
-  "notes": "Folders can be deleted and are named on a nicer card. Menus are plain, without the shiny edge. The player shows the album art; tap it to open the app.",
-  "file": "FoldLauncher-22.apk",
-  "size": 390208
+  "code": 23,
+  "name": "0.23",
+  "notes": "Clock: nine fonts, weight, colours, glass, numerals, date, depth switch, photo styles. Cut-out: better automatic, straight lines, edge tracing, undo and zoom. Cards let a little of the blurred picture through.",
+  "file": "FoldLauncher-23.apk",
+  "size": 458298
 }
