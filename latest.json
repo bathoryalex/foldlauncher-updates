@@ -1,8 +1,32 @@
 {
-  "code": 44,
-  "name": "1.6",
-  "notes": "• Choose the icons of the pinned taskbar: Settings > Taskbar > Status icons: clock, battery, signal, alarm, mute, Bluetooth, hotspot, VPN and more. Notification icons are gone\n• Always at the top: The pinned taskbar stays on the inner home screen too\n• As large when the phone is turned: It then covers about a millimetre of the app. Settings > Taskbar can turn this off\n• Clear of the camera: Nothing reaches into the camera hole of the Z Fold7\n• Smoother pull: The taskbar does not come back over a panel that is slow to open, and a quick flick works too",
+  "code": 45,
+  "name": "1.6.1",
+  "notes": "• Signal icons as on One UI 9: Five bars and a Wi-Fi fan. With two SIMs the bars are the first and the dots below them the second\n• The pinned taskbar stays over the panels: It no longer goes away when you pull down notifications or quick settings\n• Really the same height when turned: The taskbar remembers how high it is upright",
   "changes": [
+    {
+      "code": 45,
+      "name": "1.6.1",
+      "items": [
+        [
+          "Signal icons as on One UI 9",
+          "Five bars and a Wi-Fi fan. With two SIMs the bars are the first and the dots below them the second",
+          "One UI 9-es térerőikonok",
+          "Öt oszlop és íves Wi-Fi jel. Két SIM-nél az oszlopok az elsőt, alattuk a pöttyök a másodikat mutatják"
+        ],
+        [
+          "The pinned taskbar stays over the panels",
+          "It no longer goes away when you pull down notifications or quick settings",
+          "A rögzített tálca a panelek fölött is marad",
+          "Nem tűnik el, ha lehúzod az értesítéseket vagy a gyorsbeállításokat"
+        ],
+        [
+          "Really the same height when turned",
+          "The taskbar remembers how high it is upright",
+          "Elfordítva tényleg ugyanolyan magas",
+          "A tálca megjegyzi, milyen magas álló helyzetben"
+        ]
+      ]
+    },
     {
       "code": 44,
       "name": "1.6",
@@ -454,6 +478,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-44.apk",
-  "size": 661741
+  "file": "FoldLauncher-45.apk",
+  "size": 664261
 }
