@@ -1,7 +1,103 @@
 {
-  "code": 25,
-  "name": "0.25",
-  "notes": "Taskbar: app pairs, folders, menus on a long press, work apps apart, music player, buttons, size and an upright position. Inner screen: letters beside the app list, and a choice of columns.",
-  "file": "FoldLauncher-25.apk",
-  "size": 499951
+  "code": 26,
+  "name": "0.26",
+  "notes": "• What's new: Before an update, and once after it, you see what has changed. Settings > Updates keeps the list\n• Recent apps on the taskbar: Choose how many, from none to 8. A line marks the open app\n• Taskbar menus: Long-press an app for its own shortcuts, split screen, App info and more. Move on while holding to drag it into split screen\n• App pairs: Two apps on one icon that open side by side. Long-press an app and choose \"Pair with\", or use the taskbar settings\n• Folders and work apps: Add folders to the taskbar. Work apps have their own part, which greys out with work mode\n• Music player: Album art and a pause button on the taskbar while something plays. Needs notification access\n• Taskbar buttons: App and web search, Recents, screenshot, notifications, quick settings and screen off\n• Taskbar size and position: Three icon sizes, along the bottom or upright at the side\n• Letters beside the inner app list: Slide along them to jump to an app\n• Columns: 4 to 10, for the inner app list and for the inner home. See Settings > Inner screen",
+  "changes": [
+    {
+      "code": 26,
+      "name": "0.26",
+      "items": [
+        [
+          "What's new",
+          "Before an update, and once after it, you see what has changed. Settings > Updates keeps the list"
+        ]
+      ]
+    },
+    {
+      "code": 25,
+      "name": "0.25",
+      "items": [
+        [
+          "Recent apps on the taskbar",
+          "Choose how many, from none to 8. A line marks the open app"
+        ],
+        [
+          "Taskbar menus",
+          "Long-press an app for its own shortcuts, split screen, App info and more. Move on while holding to drag it into split screen"
+        ],
+        [
+          "App pairs",
+          "Two apps on one icon that open side by side. Long-press an app and choose \"Pair with\", or use the taskbar settings"
+        ],
+        [
+          "Folders and work apps",
+          "Add folders to the taskbar. Work apps have their own part, which greys out with work mode"
+        ],
+        [
+          "Music player",
+          "Album art and a pause button on the taskbar while something plays. Needs notification access"
+        ],
+        [
+          "Taskbar buttons",
+          "App and web search, Recents, screenshot, notifications, quick settings and screen off"
+        ],
+        [
+          "Taskbar size and position",
+          "Three icon sizes, along the bottom or upright at the side"
+        ],
+        [
+          "Letters beside the inner app list",
+          "Slide along them to jump to an app"
+        ],
+        [
+          "Columns",
+          "4 to 10, for the inner app list and for the inner home. See Settings > Inner screen"
+        ]
+      ]
+    },
+    {
+      "code": 24,
+      "name": "0.24",
+      "items": [
+        [
+          "Ordinary digits only",
+          "The clock no longer offers the numerals of other scripts"
+        ]
+      ]
+    },
+    {
+      "code": 23,
+      "name": "0.23",
+      "items": [
+        [
+          "Clock styles",
+          "Nine fonts, weight, colours, glass, a date and photo styles"
+        ],
+        [
+          "Better cut-out",
+          "A sharper automatic one, straight lines, edge tracing, undo and zoom"
+        ],
+        [
+          "Frosted cards",
+          "Menus and sheets let a little of the blurred picture through"
+        ]
+      ]
+    },
+    {
+      "code": 22,
+      "name": "0.22",
+      "items": [
+        [
+          "Folders",
+          "They can be deleted, and are named on a nicer card"
+        ],
+        [
+          "Player",
+          "Shows the album art. Tap it to open the app"
+        ]
+      ]
+    }
+  ],
+  "file": "FoldLauncher-26.apk",
+  "size": 503784
 }
