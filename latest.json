@@ -1,7 +1,7 @@
 {
-  "code": 20,
-  "name": "0.20",
-  "notes": "Tap the clock for your alarms. Long-press the date line for its settings: move it, next event, weather, battery, media player, a widget of your own. Long-press the round button to choose what a tap and a swipe up do.",
-  "file": "FoldLauncher-20.apk",
-  "size": 368568
+  "code": 21,
+  "name": "0.21",
+  "notes": "Put favourites in folders and hide apps: long-press an app. The home menu now opens both the launcher's and the system's settings.",
+  "file": "FoldLauncher-21.apk",
+  "size": 382132
 }
