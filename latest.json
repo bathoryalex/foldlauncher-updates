@@ -1,8 +1,26 @@
 {
-  "code": 42,
-  "name": "1.4",
-  "notes": "• Hungarian or English: Settings > Look and language. It follows the phone's language unless you choose one\n• Wallpaper and clock: The new name of \"Picture and clock\"",
+  "code": 43,
+  "name": "1.5",
+  "notes": "• A pinned taskbar that covers no app: Settings > Taskbar > Keep the taskbar open. It lies along the whole top, in place of the status bar, with the time, battery level and notification icons, and leaves the camera free\n• Pull it down for the panels: On the left and in the middle notifications open, on the right quick settings. In full screen films and games the taskbar makes way",
   "changes": [
+    {
+      "code": 43,
+      "name": "1.5",
+      "items": [
+        [
+          "A pinned taskbar that covers no app",
+          "Settings > Taskbar > Keep the taskbar open. It lies along the whole top, in place of the status bar, with the time, battery level and notification icons, and leaves the camera free",
+          "Rögzített tálca, ami nem takar ki semmit",
+          "Beállítások > Tálca > Tálca mindig látszik. Fent, teljes szélességben van, az állapotsor helyén, órával, akkuszázalékkal és értesítésikonokkal, a kamerát kikerülve"
+        ],
+        [
+          "Pull it down for the panels",
+          "On the left and in the middle notifications open, on the right quick settings. In full screen films and games the taskbar makes way",
+          "Lehúzva nyílnak a panelek",
+          "Bal oldalt és középen az értesítések, jobb oldalt a gyorsbeállítások. Teljes képernyős filmnél és játéknál a tálca eltűnik"
+        ]
+      ]
+    },
     {
       "code": 42,
       "name": "1.4",
@@ -400,6 +418,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-42.apk",
-  "size": 625097
+  "file": "FoldLauncher-43.apk",
+  "size": 639177
 }
