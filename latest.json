@@ -1,15 +1,51 @@
 {
-  "code": 43,
-  "name": "1.5",
-  "notes": "• A pinned taskbar that covers no app: Settings > Taskbar > Keep the taskbar open. It lies along the whole top, in place of the status bar, with the time, battery level and notification icons, and leaves the camera free\n• Pull it down for the panels: On the left and in the middle notifications open, on the right quick settings. In full screen films and games the taskbar makes way",
+  "code": 44,
+  "name": "1.6",
+  "notes": "• Choose the icons of the pinned taskbar: Settings > Taskbar > Status icons: clock, battery, signal, alarm, mute, Bluetooth, hotspot, VPN and more. Notification icons are gone\n• Always at the top: The pinned taskbar stays on the inner home screen too\n• As large when the phone is turned: It then covers about a millimetre of the app. Settings > Taskbar can turn this off\n• Clear of the camera: Nothing reaches into the camera hole of the Z Fold7\n• Smoother pull: The taskbar does not come back over a panel that is slow to open, and a quick flick works too",
   "changes": [
+    {
+      "code": 44,
+      "name": "1.6",
+      "items": [
+        [
+          "Choose the icons of the pinned taskbar",
+          "Settings > Taskbar > Status icons: clock, battery, signal, alarm, mute, Bluetooth, hotspot, VPN and more. Notification icons are gone",
+          "Választható ikonok a rögzített tálcán",
+          "Beállítások > Tálca > Állapotikonok: óra, akku, térerő, ébresztő, némítás, Bluetooth, hotspot, VPN és mások. Az értesítésikonok kikerültek"
+        ],
+        [
+          "Always at the top",
+          "The pinned taskbar stays on the inner home screen too",
+          "Mindig fent van",
+          "A rögzített tálca a belső kezdőképernyőn is ott marad"
+        ],
+        [
+          "As large when the phone is turned",
+          "It then covers about a millimetre of the app. Settings > Taskbar can turn this off",
+          "Elfordítva is ugyanakkora",
+          "Olyankor kb. egy millimétert eltakar az app tetejéből. Kikapcsolható: Beállítások > Tálca"
+        ],
+        [
+          "Clear of the camera",
+          "Nothing reaches into the camera hole of the Z Fold7",
+          "Szabadon marad a kamera",
+          "Semmi nem lóg bele a Z Fold7 kamerakivágásába"
+        ],
+        [
+          "Smoother pull",
+          "The taskbar does not come back over a panel that is slow to open, and a quick flick works too",
+          "Biztosabb lehúzás",
+          "A tálca nem jön vissza a lassabban nyíló panel elé, és a gyors pöccintés is működik"
+        ]
+      ]
+    },
     {
       "code": 43,
       "name": "1.5",
       "items": [
         [
           "A pinned taskbar that covers no app",
-          "Settings > Taskbar > Keep the taskbar open. It lies along the whole top, in place of the status bar, with the time, battery level and notification icons, and leaves the camera free",
+          "Settings > Taskbar > Keep the taskbar open. It lies along the whole top, in place of the status bar, with the time and battery level, and leaves the camera free",
           "Rögzített tálca, ami nem takar ki semmit",
           "Beállítások > Tálca > Tálca mindig látszik. Fent, teljes szélességben van, az állapotsor helyén, órával, akkuszázalékkal és értesítésikonokkal, a kamerát kikerülve"
         ],
@@ -418,6 +454,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-43.apk",
-  "size": 639177
+  "file": "FoldLauncher-44.apk",
+  "size": 661741
 }
