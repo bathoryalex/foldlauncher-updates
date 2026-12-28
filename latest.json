@@ -1,8 +1,30 @@
 {
-  "code": 29,
-  "name": "0.29",
-  "notes": "• Updates appear at once: Opening the settings always looks for a new version. Before, it looked only once an hour",
+  "code": 30,
+  "name": "0.30",
+  "notes": "• Told about new versions: A notification when one is out. Tap it to see what is new and install it\n• Taskbar buttons stay: Opening the app list from the taskbar no longer hides the buttons at its end\n• Google search: The web search button is now a Google G\n• One button less: App search is gone from the taskbar, as All apps has the same search",
   "changes": [
+    {
+      "code": 30,
+      "name": "0.30",
+      "items": [
+        [
+          "Told about new versions",
+          "A notification when one is out. Tap it to see what is new and install it"
+        ],
+        [
+          "Taskbar buttons stay",
+          "Opening the app list from the taskbar no longer hides the buttons at its end"
+        ],
+        [
+          "Google search",
+          "The web search button is now a Google G"
+        ],
+        [
+          "One button less",
+          "App search is gone from the taskbar, as All apps has the same search"
+        ]
+      ]
+    },
     {
       "code": 29,
       "name": "0.29",
@@ -69,7 +91,7 @@
         ],
         [
           "Taskbar buttons",
-          "App and web search, Recents, screenshot, notifications, quick settings and screen off"
+          "Web search, Recents, screenshot, notifications, quick settings and screen off"
         ],
         [
           "Taskbar size and position",
@@ -128,6 +150,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-29.apk",
-  "size": 504932
+  "file": "FoldLauncher-30.apk",
+  "size": 510280
 }
