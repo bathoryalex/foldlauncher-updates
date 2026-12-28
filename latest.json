@@ -1,8 +1,30 @@
 {
-  "code": 33,
-  "name": "1.1.1",
-  "notes": "• Switches in light colours: With a white or light colour, a switch that is on shows its knob again",
+  "code": 34,
+  "name": "1.2",
+  "notes": "• With or without names: Settings > Icons: hide the names on the home, folded, unfolded or both. The app lists keep them\n• New folders when unfolded: Long-press the home and choose \"New folder\", then tick the apps. Dropping one app on another still works too\n• Folders in the inner app list: With the button beside the search, or by long-pressing an app\n• Folders in a pop-up or on the full screen: Settings > Inner screen > Folders open",
   "changes": [
+    {
+      "code": 34,
+      "name": "1.2",
+      "items": [
+        [
+          "With or without names",
+          "Settings > Icons: hide the names on the home, folded, unfolded or both. The app lists keep them"
+        ],
+        [
+          "New folders when unfolded",
+          "Long-press the home and choose \"New folder\", then tick the apps. Dropping one app on another still works too"
+        ],
+        [
+          "Folders in the inner app list",
+          "With the button beside the search, or by long-pressing an app"
+        ],
+        [
+          "Folders in a pop-up or on the full screen",
+          "Settings > Inner screen > Folders open"
+        ]
+      ]
+    },
     {
       "code": 33,
       "name": "1.1.1",
@@ -192,6 +214,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-33.apk",
-  "size": 533972
+  "file": "FoldLauncher-34.apk",
+  "size": 549500
 }
