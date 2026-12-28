@@ -1,7 +1,7 @@
 {
-  "code": 17,
-  "name": "0.17",
-  "notes": "Updates without any setup.",
-  "file": "FoldLauncher-17.apk",
-  "size": 307512
+  "code": 18,
+  "name": "0.18",
+  "notes": "Uninstall apps from the long-press menu. Notification badges as a dot or a number.",
+  "file": "FoldLauncher-18.apk",
+  "size": 319296
 }
