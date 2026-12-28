@@ -1,8 +1,22 @@
 {
-  "code": 38,
-  "name": "1.3.3",
-  "notes": "• Menus fit the cover screen again: They were too wide when the launcher had started unfolded, for example after an update",
+  "code": 39,
+  "name": "1.3.4",
+  "notes": "• Put the dock in order: Drag an app to any place in it. The others make room under your finger\n• Clean edges on dark icons: No light outline any more around symbols such as YouTube's",
   "changes": [
+    {
+      "code": 39,
+      "name": "1.3.4",
+      "items": [
+        [
+          "Put the dock in order",
+          "Drag an app to any place in it. The others make room under your finger"
+        ],
+        [
+          "Clean edges on dark icons",
+          "No light outline any more around symbols such as YouTube's"
+        ]
+      ]
+    },
     {
       "code": 38,
       "name": "1.3.3",
@@ -262,6 +276,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-38.apk",
-  "size": 591869
+  "file": "FoldLauncher-39.apk",
+  "size": 594193
 }
