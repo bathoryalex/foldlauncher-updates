@@ -1,8 +1,20 @@
 {
-  "code": 48,
-  "name": "1.7.1",
-  "notes": "• The dock flies back down: Coming home, the apps now fly from the taskbar into the dock\n• Black over apps: The frosted glass is only on the home screen, and gets dark together with the app list\n• Recent apps on the home screen: On the left of the bar. The clock and the status icons always stay on the right\n• Date beside the clock: Settings > Taskbar > Status icons > Date",
+  "code": 49,
+  "name": "1.8",
+  "notes": "• Status icons on the cover screen: With the pinned taskbar: always, or only over notifications and quick settings. Settings > Taskbar",
   "changes": [
+    {
+      "code": 49,
+      "name": "1.8",
+      "items": [
+        [
+          "Status icons on the cover screen",
+          "With the pinned taskbar: always, or only over notifications and quick settings. Settings > Taskbar",
+          "Állapotikonok a külső kijelzőn",
+          "Rögzített tálcánál: mindig, vagy csak az értesítések és a gyorsbeállítások fölött. Beállítások > Tálca"
+        ]
+      ]
+    },
     {
       "code": 48,
       "name": "1.7.1",
@@ -556,6 +568,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-48.apk",
-  "size": 680917
+  "file": "FoldLauncher-49.apk",
+  "size": 688673
 }
