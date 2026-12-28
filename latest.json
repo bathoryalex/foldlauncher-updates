@@ -1,8 +1,32 @@
 {
-  "code": 46,
-  "name": "1.6.2",
-  "notes": "• The pinned taskbar is not too thick: After unfolding it could keep the height of the outer screen's status bar\n• No apps button on the home screen: The home screen has the app list itself, so the button only shows over apps\n• Two SIMs exactly as on the phone: Four bars are the first SIM, the four dots below them the second",
+  "code": 47,
+  "name": "1.7",
+  "notes": "• Frosted taskbar: The pinned taskbar is frosted glass in the colours of your wallpaper, with rounded corners\n• The dock flies up: On the home screen the apps are only in the floating dock. When an app opens, they fly up into the taskbar, and back down when you come home\n• Clock and date on the home screen: On the left of the bar. A tap opens the alarms or the calendar",
   "changes": [
+    {
+      "code": 47,
+      "name": "1.7",
+      "items": [
+        [
+          "Frosted taskbar",
+          "The pinned taskbar is frosted glass in the colours of your wallpaper, with rounded corners",
+          "Tejüveg tálca",
+          "A rögzített tálca a háttérképed színeiben játszó tejüveg, lekerekített sarkokkal"
+        ],
+        [
+          "The dock flies up",
+          "On the home screen the apps are only in the floating dock. When an app opens, they fly up into the taskbar, and back down when you come home",
+          "Felúszó dokk",
+          "A kezdőképernyőn az appok csak a lebegő dokkban vannak. App nyitásakor felúsznak a tálcába, hazatérve pedig vissza"
+        ],
+        [
+          "Clock and date on the home screen",
+          "On the left of the bar. A tap opens the alarms or the calendar",
+          "Óra és dátum a kezdőképernyőn",
+          "A sáv bal oldalán. Koppintásra az ébresztők vagy a naptár nyílik meg"
+        ]
+      ]
+    },
     {
       "code": 46,
       "name": "1.6.2",
@@ -502,6 +526,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-46.apk",
-  "size": 665237
+  "file": "FoldLauncher-47.apk",
+  "size": 678673
 }
