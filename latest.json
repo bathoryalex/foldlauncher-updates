@@ -1,8 +1,18 @@
 {
-  "code": 26,
-  "name": "0.26",
-  "notes": "• What's new: Before an update, and once after it, you see what has changed. Settings > Updates keeps the list\n• Recent apps on the taskbar: Choose how many, from none to 8. A line marks the open app\n• Taskbar menus: Long-press an app for its own shortcuts, split screen, App info and more. Move on while holding to drag it into split screen\n• App pairs: Two apps on one icon that open side by side. Long-press an app and choose \"Pair with\", or use the taskbar settings\n• Folders and work apps: Add folders to the taskbar. Work apps have their own part, which greys out with work mode\n• Music player: Album art and a pause button on the taskbar while something plays. Needs notification access\n• Taskbar buttons: App and web search, Recents, screenshot, notifications, quick settings and screen off\n• Taskbar size and position: Three icon sizes, along the bottom or upright at the side\n• Letters beside the inner app list: Slide along them to jump to an app\n• Columns: 4 to 10, for the inner app list and for the inner home. See Settings > Inner screen",
+  "code": 27,
+  "name": "0.27",
+  "notes": "• Letters scroll the inner app list: Sliding along them now moves the list to that letter. Before, it only dimmed the other apps",
   "changes": [
+    {
+      "code": 27,
+      "name": "0.27",
+      "items": [
+        [
+          "Letters scroll the inner app list",
+          "Sliding along them now moves the list to that letter. Before, it only dimmed the other apps"
+        ]
+      ]
+    },
     {
       "code": 26,
       "name": "0.26",
@@ -98,6 +108,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-26.apk",
-  "size": 503784
+  "file": "FoldLauncher-27.apk",
+  "size": 503968
 }
