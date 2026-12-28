@@ -1,8 +1,26 @@
 {
-  "code": 34,
-  "name": "1.2",
-  "notes": "• With or without names: Settings > Icons: hide the names on the home, folded, unfolded or both. The app lists keep them\n• New folders when unfolded: Long-press the home and choose \"New folder\", then tick the apps. Dropping one app on another still works too\n• Folders in the inner app list: With the button beside the search, or by long-pressing an app\n• Folders in a pop-up or on the full screen: Settings > Inner screen > Folders open",
+  "code": 35,
+  "name": "1.3",
+  "notes": "• Categories in the inner app list: Beside the apps, each with its own page. Start with the layers button next to the search\n• Sorted for you, or by you: Entertainment, Office, Games, AI tools, Server tools and more, found on the phone itself. Or make your own and tick the apps\n• Easy to change: Long-press an app and choose \"Change category\". Long-press a category to rename, move or delete it",
   "changes": [
+    {
+      "code": 35,
+      "name": "1.3",
+      "items": [
+        [
+          "Categories in the inner app list",
+          "Beside the apps, each with its own page. Start with the layers button next to the search"
+        ],
+        [
+          "Sorted for you, or by you",
+          "Entertainment, Office, Games, AI tools, Server tools and more, found on the phone itself. Or make your own and tick the apps"
+        ],
+        [
+          "Easy to change",
+          "Long-press an app and choose \"Change category\". Long-press a category to rename, move or delete it"
+        ]
+      ]
+    },
     {
       "code": 34,
       "name": "1.2",
@@ -214,6 +232,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-34.apk",
-  "size": 549500
+  "file": "FoldLauncher-35.apk",
+  "size": 577796
 }
