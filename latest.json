@@ -1,8 +1,18 @@
 {
-  "code": 32,
-  "name": "1.1",
-  "notes": "• Buttons of your own: Long-press the home and choose \"Add a button\", folded or unfolded. It can open an app, something inside an app or a web address, or do something such as the torch\n• Put them where you like: Hold a button and move on to drag it. Hold and let go to change its name, action and more\n• More for the round button: It can now also open something inside an app, or a web address",
+  "code": 33,
+  "name": "1.1.1",
+  "notes": "• Switches in light colours: With a white or light colour, a switch that is on shows its knob again",
   "changes": [
+    {
+      "code": 33,
+      "name": "1.1.1",
+      "items": [
+        [
+          "Switches in light colours",
+          "With a white or light colour, a switch that is on shows its knob again"
+        ]
+      ]
+    },
     {
       "code": 32,
       "name": "1.1",
@@ -182,6 +192,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-32.apk",
-  "size": 533968
+  "file": "FoldLauncher-33.apk",
+  "size": 533972
 }
