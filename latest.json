@@ -1,8 +1,18 @@
 {
-  "code": 40,
-  "name": "1.3.5",
-  "notes": "• Better dark icons: Symbols are cut out exactly: no more dashed lines and specks. Dates and other black signs become light, coloured backgrounds become dark, and icons that are dark already stay as they are",
+  "code": 41,
+  "name": "1.3.6",
+  "notes": "• Clock and calendar icons are live: The clock shows the time and the calendars show the day, also Google Calendar and inside folders",
   "changes": [
+    {
+      "code": 41,
+      "name": "1.3.6",
+      "items": [
+        [
+          "Clock and calendar icons are live",
+          "The clock shows the time and the calendars show the day, also Google Calendar and inside folders"
+        ]
+      ]
+    },
     {
       "code": 40,
       "name": "1.3.5",
@@ -286,6 +296,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-40.apk",
-  "size": 596901
+  "file": "FoldLauncher-41.apk",
+  "size": 602989
 }
