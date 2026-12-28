@@ -1,8 +1,38 @@
 {
-  "code": 47,
-  "name": "1.7",
-  "notes": "• Frosted taskbar: The pinned taskbar is frosted glass in the colours of your wallpaper, with rounded corners\n• The dock flies up: On the home screen the apps are only in the floating dock. When an app opens, they fly up into the taskbar, and back down when you come home\n• Clock and date on the home screen: On the left of the bar. A tap opens the alarms or the calendar",
+  "code": 48,
+  "name": "1.7.1",
+  "notes": "• The dock flies back down: Coming home, the apps now fly from the taskbar into the dock\n• Black over apps: The frosted glass is only on the home screen, and gets dark together with the app list\n• Recent apps on the home screen: On the left of the bar. The clock and the status icons always stay on the right\n• Date beside the clock: Settings > Taskbar > Status icons > Date",
   "changes": [
+    {
+      "code": 48,
+      "name": "1.7.1",
+      "items": [
+        [
+          "The dock flies back down",
+          "Coming home, the apps now fly from the taskbar into the dock",
+          "A dokk vissza is úszik",
+          "Hazatéréskor az appok a tálcából visszarepülnek a dokkba"
+        ],
+        [
+          "Black over apps",
+          "The frosted glass is only on the home screen, and gets dark together with the app list",
+          "Appok fölött fekete",
+          "A tejüveg csak a kezdőképernyőn látszik, és az applistával együtt sötétül"
+        ],
+        [
+          "Recent apps on the home screen",
+          "On the left of the bar. The clock and the status icons always stay on the right",
+          "Legutóbbi appok a kezdőképernyőn",
+          "A sáv bal oldalán. Az óra és az állapotikonok mindig jobb oldalon maradnak"
+        ],
+        [
+          "Date beside the clock",
+          "Settings > Taskbar > Status icons > Date",
+          "Dátum az óra mellett",
+          "Beállítások > Tálca > Állapotikonok > Dátum"
+        ]
+      ]
+    },
     {
       "code": 47,
       "name": "1.7",
@@ -526,6 +556,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-47.apk",
-  "size": 678673
+  "file": "FoldLauncher-48.apk",
+  "size": 680917
 }
