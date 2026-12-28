@@ -1,7 +1,7 @@
 {
-  "code": 24,
-  "name": "0.24",
-  "notes": "Clock: only ordinary digits, the numerals of other scripts are gone.",
-  "file": "FoldLauncher-24.apk",
-  "size": 456138
+  "code": 25,
+  "name": "0.25",
+  "notes": "Taskbar: app pairs, folders, menus on a long press, work apps apart, music player, buttons, size and an upright position. Inner screen: letters beside the app list, and a choice of columns.",
+  "file": "FoldLauncher-25.apk",
+  "size": 499951
 }
