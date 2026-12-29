@@ -1,8 +1,32 @@
 {
-  "code": 53,
-  "name": "1.8.4",
-  "notes": "• New: tip for the pinned taskbar: Hide the phone's own status icons with QuickStar. Once that is done, a switch removes the background over the recent apps. Settings > Taskbar\n• App pairs open faster: The launcher no longer waits longer than the phone needs",
+  "code": 54,
+  "name": "1.8.5",
+  "notes": "• New: an open app pair comes back: The launcher first looks for the one that is open, and makes a new one only if the phone does not bring it back\n• New: mark under the open app pair: When one of the two is closed, the mark moves to the app that is left\n• Updates are found sooner: About a minute after they are out",
   "changes": [
+    {
+      "code": 54,
+      "name": "1.8.5",
+      "items": [
+        [
+          "New: an open app pair comes back",
+          "The launcher first looks for the one that is open, and makes a new one only if the phone does not bring it back",
+          "Új: a megnyitott app pár visszajön",
+          "A launcher először a már megnyitottat keresi, és csak akkor nyit újat, ha a telefon nem hozza vissza"
+        ],
+        [
+          "New: mark under the open app pair",
+          "When one of the two is closed, the mark moves to the app that is left",
+          "Új: jelölés a megnyitott app pár alatt",
+          "Ha a kettőből az egyiket bezárod, a jelölés a megmaradt app alá kerül"
+        ],
+        [
+          "Updates are found sooner",
+          "About a minute after they are out",
+          "Hamarabb megtalált frissítések",
+          "Kb. egy perccel azután, hogy megjelentek"
+        ]
+      ]
+    },
     {
       "code": 53,
       "name": "1.8.4",
@@ -652,6 +676,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-53.apk",
-  "size": 701253
+  "file": "FoldLauncher-54.apk",
+  "size": 704617
 }
