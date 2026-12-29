@@ -1,8 +1,44 @@
 {
-  "code": 65,
-  "name": "1.9.2",
-  "notes": "• The camera is always in the middle of the pill: On both displays, whatever it shows. Where the name of a song has no room, bars move to the music\n• Better call cards: Answer is green, a speaker or mute that is on is white, and the length of the call is shown\n• Nothing jumps when a call comes in: The player on the home screen stays until the music goes on\n• Stopwatch and timer: Their time counts in the pill and on the card\n• Screen recording: The pill shows only the time, and the card has a button to stop it",
+  "code": 66,
+  "name": "1.9.3",
+  "notes": "• A ring around the camera: The pill is black, so the camera is a part of it. The ring around it dances to music in the colours of the album, runs out with a timer, pulses in a call, and shows how far a way or a wash is\n• The pill shows the card you left on top: Swipe to the music, and the music stays in the pill. Only a new call goes before it\n• A nicer player: The card of the music has the album all over it and waves on the line, and the line can be pulled to another place. The player's own buttons are there, too, such as shuffle\n• SmartThings: A washing machine is called by its name and has a real icon\n• Fixed: After folding, the pill could have a wrong size until the phone was locked",
   "changes": [
+    {
+      "code": 66,
+      "name": "1.9.3",
+      "items": [
+        [
+          "A ring around the camera",
+          "The pill is black, so the camera is a part of it. The ring around it dances to music in the colours of the album, runs out with a timer, pulses in a call, and shows how far a way or a wash is",
+          "Gyűrű a kamera körül",
+          "A pill fekete, így a kamera beleolvad. A körülötte lévő gyűrű zenére mozog az album színeiben, időzítőnél elfogy, hívásnál pulzál, útvonalnál vagy mosásnál pedig azt mutatja, hol tart"
+        ],
+        [
+          "The pill shows the card you left on top",
+          "Swipe to the music, and the music stays in the pill. Only a new call goes before it",
+          "A pillben az marad, ahol megálltál",
+          "Ha a zenéig lapozol, a zene marad a pillben. Csak egy új, fontosabb esemény, például egy hívás kerül elé"
+        ],
+        [
+          "A nicer player",
+          "The card of the music has the album all over it and waves on the line, and the line can be pulled to another place. The player's own buttons are there, too, such as shuffle",
+          "Szebb lejátszó",
+          "A zene kártyáját az album képe tölti ki, a csúszka hullámzik, és el is húzható. A lejátszó saját gombjai is ott vannak, például a keverés"
+        ],
+        [
+          "SmartThings",
+          "A washing machine is called by its name and has a real icon",
+          "SmartThings",
+          "A mosógép a saját nevén és rendes ikonnal jelenik meg"
+        ],
+        [
+          "Fixed",
+          "After folding, the pill could have a wrong size until the phone was locked",
+          "Javítva",
+          "Összecsukás után a pill mérete rossz lehetett a telefon lezárásáig"
+        ]
+      ]
+    },
     {
       "code": 65,
       "name": "1.9.2",
@@ -916,6 +952,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-65.apk",
-  "size": 799877
+  "file": "FoldLauncher-66.apk",
+  "size": 819145
 }
