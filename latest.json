@@ -1,8 +1,32 @@
 {
-  "code": 62,
-  "name": "1.8.13",
-  "notes": "• The taskbar makes room for games: In games it goes away by itself and can be swiped in. Under Taskbar, \"Hide it in these apps\", you can choose other apps too\n• New All apps symbol: The app list shows the same one as the taskbar",
+  "code": 63,
+  "name": "1.9.0",
+  "notes": "• What is going on, in a pill: Calls, navigation, timers, music and the like are beside the status icons, on both displays. If there are more, they look out from behind it\n• Cards like a deck: Tap the pill for the cards with the buttons of the app. Pull the first one down for the next, or up to close them\n• You can turn it off: Under Taskbar, \"Ongoing activities\". It needs notification access",
   "changes": [
+    {
+      "code": 63,
+      "name": "1.9.0",
+      "items": [
+        [
+          "What is going on, in a pill",
+          "Calls, navigation, timers, music and the like are beside the status icons, on both displays. If there are more, they look out from behind it",
+          "Folyamatban lévő dolgok egy pillben",
+          "Hívás, navigáció, időzítő, zene és hasonlók az állapotikonok mellett, mindkét kijelzőn. Ha több van, a többi kilóg mögüle"
+        ],
+        [
+          "Cards like a deck",
+          "Tap the pill for the cards with the buttons of the app. Pull the first one down for the next, or up to close them",
+          "Kártyák, mint egy pakli",
+          "Koppints a pillre, és jönnek a kártyák az app gombjaival. A felsőt lefelé húzva jön a következő, felfelé húzva bezárul"
+        ],
+        [
+          "You can turn it off",
+          "Under Taskbar, \"Ongoing activities\". It needs notification access",
+          "Ki is kapcsolhatod",
+          "A Tálca beállításaiban, a „Folyamatban lévő tevékenységek” alatt. Értesítés-hozzáférés kell hozzá"
+        ]
+      ]
+    },
     {
       "code": 62,
       "name": "1.8.13",
@@ -826,6 +850,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-62.apk",
-  "size": 745649
+  "file": "FoldLauncher-63.apk",
+  "size": 778117
 }
