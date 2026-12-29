@@ -1,8 +1,38 @@
 {
-  "code": 77,
-  "name": "1.9.14",
-  "notes": "• Gestures: Double tap an empty place of the home to turn off the screen. Two fingers down open the quick settings. Swiping up on an icon can open another app or do something else. All of it is chosen under Settings > Gestures",
+  "code": 78,
+  "name": "1.9.15",
+  "notes": "• Shelf on the taskbar: Drag a picture, a file or text from an app onto the pinned taskbar and it stays there. Tap the heap to see it all, and drag things out into another app. The share menu puts things on the shelf too\n• Night clock on the cover screen: Stand the phone on its side, partly open, while you are on the home of the cover screen. It asks whether you want the night clock, which shows only the time and the next alarm. Settings > Cover screen\n• App list: The taskbar has no background over the app list any more\n• Fixed: Apps that did not fit on the taskbar could lie over what is beside them",
   "changes": [
+    {
+      "code": 78,
+      "name": "1.9.15",
+      "items": [
+        [
+          "Shelf on the taskbar",
+          "Drag a picture, a file or text from an app onto the pinned taskbar and it stays there. Tap the heap to see it all, and drag things out into another app. The share menu puts things on the shelf too",
+          "Polc a tálcán",
+          "Húzz képet, fájlt vagy szöveget egy appból a rögzített tálcára, és ott marad. A halomra koppintva mindet látod, és onnan húzhatod ki egy másik appba. A Megosztás menüből is tehetsz a polcra"
+        ],
+        [
+          "Night clock on the cover screen",
+          "Stand the phone on its side, partly open, while you are on the home of the cover screen. It asks whether you want the night clock, which shows only the time and the next alarm. Settings > Cover screen",
+          "Éjjeli óra a külső kijelzőn",
+          "Állítsd a telefont részben kinyitva az oldalára, amikor a külső kezdőképernyőn vagy. Megkérdezi, kéred-e az éjjeli órát, amin csak az idő és a következő ébresztő látszik. Beállítások > Külső kijelző"
+        ],
+        [
+          "App list",
+          "The taskbar has no background over the app list any more",
+          "Alkalmazáslista",
+          "A tálcának nincs többé háttere az alkalmazáslista felett"
+        ],
+        [
+          "Fixed",
+          "Apps that did not fit on the taskbar could lie over what is beside them",
+          "Javítva",
+          "A tálcára ki nem férő appok rálóghattak a mellettük lévőkre"
+        ]
+      ]
+    },
     {
       "code": 77,
       "name": "1.9.14",
@@ -1132,6 +1162,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-77.apk",
-  "size": 873549
+  "file": "FoldLauncher-78.apk",
+  "size": 911933
 }
