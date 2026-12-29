@@ -1,8 +1,20 @@
 {
-  "code": 68,
-  "name": "1.9.5",
-  "notes": "• No more black pill: What goes on stands free in the bar, like the status icons: the ring around the camera, a symbol and a text. Coloured dots tell that there are more\n• Search without accents: Apps are found with or without accents, everywhere",
+  "code": 69,
+  "name": "1.9.6",
+  "notes": "• A higher taskbar: On the inner screen the pinned taskbar is about a millimetre higher, so that the ring around the camera stays inside it. Turn off Ongoing activities for the old height",
   "changes": [
+    {
+      "code": 69,
+      "name": "1.9.6",
+      "items": [
+        [
+          "A higher taskbar",
+          "On the inner screen the pinned taskbar is about a millimetre higher, so that the ring around the camera stays inside it. Turn off Ongoing activities for the old height",
+          "Magasabb tálca",
+          "A belső kijelzőn a rögzített tálca nagyjából egy milliméterrel magasabb, így a kamera körüli gyűrű nem lóg ki belőle. A régi magassághoz kapcsold ki a folyamatban lévő tevékenységeket"
+        ]
+      ]
+    },
     {
       "code": 68,
       "name": "1.9.5",
@@ -988,6 +1000,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-68.apk",
-  "size": 822353
+  "file": "FoldLauncher-69.apk",
+  "size": 823465
 }
