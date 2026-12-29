@@ -1,8 +1,20 @@
 {
-  "code": 76,
-  "name": "1.9.13",
-  "notes": "• Recent apps on or off: Settings > Taskbar has a switch for them. The number you chose is kept",
+  "code": 77,
+  "name": "1.9.14",
+  "notes": "• Gestures: Double tap an empty place of the home to turn off the screen. Two fingers down open the quick settings. Swiping up on an icon can open another app or do something else. All of it is chosen under Settings > Gestures",
   "changes": [
+    {
+      "code": 77,
+      "name": "1.9.14",
+      "items": [
+        [
+          "Gestures",
+          "Double tap an empty place of the home to turn off the screen. Two fingers down open the quick settings. Swiping up on an icon can open another app or do something else. All of it is chosen under Settings > Gestures",
+          "Gesztusok",
+          "Dupla koppintás a kezdőképernyő üres részén: kikapcsol a kijelző. Lehúzás két ujjal: gyorsbeállítások. Egy ikonon felfelé húzva másik app nyílhat meg, vagy más történhet. Mindet a Beállítások > Gesztusok alatt választod ki"
+        ]
+      ]
+    },
     {
       "code": 76,
       "name": "1.9.13",
@@ -1120,6 +1132,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-76.apk",
-  "size": 860561
+  "file": "FoldLauncher-77.apk",
+  "size": 873549
 }
