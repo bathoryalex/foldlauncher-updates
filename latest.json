@@ -1,8 +1,38 @@
 {
-  "code": 91,
-  "name": "1.9.28",
-  "notes": "• Search by number: Type at least three digits, and the search shows whose number they are in. It looks at every number of a contact, however it is written: 06 20, +36 20 or 0036 20.",
+  "code": 92,
+  "name": "1.9.29",
+  "notes": "• The cut-out sees what is near: With real depth, trees, a plane or a sign are cut out by themselves, leaf by leaf, and not only what is below the skyline. A slider on the Cut-out page tells how near something must be to cover the clock.\n• Smart brush and eraser: Paint or rub over something roughly, and it is cut out at its own edges.\n• Nothing is stretched when tilting: What is behind the things in front is now filled in, so they move as a whole before it.\n• Clearer clock: Dimming the wallpaper no longer dims the clock.",
   "changes": [
+    {
+      "code": 92,
+      "name": "1.9.29",
+      "items": [
+        [
+          "The cut-out sees what is near",
+          "With real depth, trees, a plane or a sign are cut out by themselves, leaf by leaf, and not only what is below the skyline. A slider on the Cut-out page tells how near something must be to cover the clock.",
+          "A kivágás látja, mi van közel",
+          "Valódi mélységgel a fák, egy repülő vagy egy tábla magától kivágódik, levélről levélre, nem csak az, ami a horizont alatt van. A Kivágás oldalon csúszkával állítható, milyen közel kell lennie valaminek, hogy takarja az órát."
+        ],
+        [
+          "Smart brush and eraser",
+          "Paint or rub over something roughly, and it is cut out at its own edges.",
+          "Okos ecset és radír",
+          "Fess vagy radírozz át valamit nagyjából, és a saját szélei mentén lesz kivágva."
+        ],
+        [
+          "Nothing is stretched when tilting",
+          "What is behind the things in front is now filled in, so they move as a whole before it.",
+          "Döntéskor semmi sem nyúlik szét",
+          "Ami az előtér mögött van, azt most kitölti, így az előtér egyben mozog előtte. Meglévő képnél a frissítés után elsőre pár másodpercig tart."
+        ],
+        [
+          "Clearer clock",
+          "Dimming the wallpaper no longer dims the clock.",
+          "Tisztább óra",
+          "A háttér sötétítése már nem sötétíti az órát."
+        ]
+      ]
+    },
     {
       "code": 91,
       "name": "1.9.28",
@@ -1444,6 +1474,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-91.apk",
-  "size": 2915130
+  "file": "FoldLauncher-92.apk",
+  "size": 2947526
 }
