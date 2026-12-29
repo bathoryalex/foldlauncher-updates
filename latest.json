@@ -1,8 +1,26 @@
 {
-  "code": 67,
-  "name": "1.9.4",
-  "notes": "• The ring fits the camera: On both screens the ring is now where the camera really is\n• SmartThings: The pill shows how much time a wash has left, if the notification tells it",
+  "code": 68,
+  "name": "1.9.5",
+  "notes": "• No more black pill: What goes on stands free in the bar, like the status icons: the ring around the camera, a symbol and a text. Coloured dots tell that there are more\n• Search without accents: Apps are found with or without accents, everywhere",
   "changes": [
+    {
+      "code": 68,
+      "name": "1.9.5",
+      "items": [
+        [
+          "No more black pill",
+          "What goes on stands free in the bar, like the status icons: the ring around the camera, a symbol and a text. Coloured dots tell that there are more",
+          "Nincs többé fekete pill",
+          "A folyamatban lévő dolgok szabadon állnak a sávban, mint az állapotikonok: gyűrű a kamera körül, ikon és szöveg. Színes pöttyök jelzik, ha több van"
+        ],
+        [
+          "Search without accents",
+          "Apps are found with or without accents, everywhere",
+          "Keresés ékezet nélkül",
+          "Az appokat mindenhol ékezettel és anélkül is megtalálod"
+        ]
+      ]
+    },
     {
       "code": 67,
       "name": "1.9.4",
@@ -970,6 +988,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-67.apk",
-  "size": 820837
+  "file": "FoldLauncher-68.apk",
+  "size": 822353
 }
