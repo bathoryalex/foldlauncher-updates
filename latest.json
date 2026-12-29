@@ -1,8 +1,44 @@
 {
-  "code": 73,
-  "name": "1.9.10",
-  "notes": "• Long texts run through: Not only songs, but also streets and names, beside the camera and on the cards. On the cover screen the text of the navigation is right of the camera, as that of the others",
+  "code": 74,
+  "name": "1.9.11",
+  "notes": "• Backup: Settings > Backup saves the home screens, taskbar, pictures and all settings into one file, and brings them back. A restore can be undone\n• Battery with the number in it: Settings > Taskbar > Status icons > Look of the battery. It goes from red over yellow to green\n• Settings that say what is so: All descriptions were compared with what the launcher really does. Settings without effect are left out or say why\n• The card on top stays on top: Also after locking, folding and unfolding the phone\n• Drawn symbols in the icon editor: In place of characters that looked different on each phone",
   "changes": [
+    {
+      "code": 74,
+      "name": "1.9.11",
+      "items": [
+        [
+          "Backup",
+          "Settings > Backup saves the home screens, taskbar, pictures and all settings into one file, and brings them back. A restore can be undone",
+          "Biztonsági mentés",
+          "Beállítások > Biztonsági mentés: a kezdőképernyőket, a tálcát, a képeket és minden beállítást egy fájlba ment, és onnan visszatölti. A visszatöltés visszavonható"
+        ],
+        [
+          "Battery with the number in it",
+          "Settings > Taskbar > Status icons > Look of the battery. It goes from red over yellow to green",
+          "Akkumulátor ikon számmal",
+          "Beállítások > Tálca > Állapotikonok > Akkumulátor kinézete. A színe pirostól sárgán át zöldig változik"
+        ],
+        [
+          "Settings that say what is so",
+          "All descriptions were compared with what the launcher really does. Settings without effect are left out or say why",
+          "Pontos beállítások",
+          "Minden leírást összevetettem azzal, amit a launcher tényleg csinál. Ami éppen nem hat semmire, az eltűnik, vagy leírja, miért"
+        ],
+        [
+          "The card on top stays on top",
+          "Also after locking, folding and unfolding the phone",
+          "A felül hagyott kártya felül marad",
+          "Lezárás, kinyitás és becsukás után is"
+        ],
+        [
+          "Drawn symbols in the icon editor",
+          "In place of characters that looked different on each phone",
+          "Rajzolt ikonok az ikonszerkesztőben",
+          "A furán kinéző jelek helyett"
+        ]
+      ]
+    },
     {
       "code": 73,
       "name": "1.9.10",
@@ -1054,6 +1090,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-73.apk",
-  "size": 825589
+  "file": "FoldLauncher-74.apk",
+  "size": 852069
 }
