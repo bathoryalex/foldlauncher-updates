@@ -1,8 +1,26 @@
 {
-  "code": 82,
-  "name": "1.9.19",
-  "notes": "• Tilting without smears: The picture now bends as a whole. Before, the layers slid over each other and showed blurred traces between them\n• The clock under water: Where water covers the clock right across, the digits sink into it and go on below, out of line and dimmer. It can be switched off on the Cut-out page\n• Finds the waterline: In pictures that show a lake from above and below, Auto cuts out the surface of the water, and Best place puts the clock on it\n• Finer glass: The colours in the glass digits are smoother, and they no longer turn grey over dark places",
+  "code": 83,
+  "name": "1.9.20",
+  "notes": "• Real depth: The wallpaper becomes like a box to look into: sky, mountains, water and what is right in front all move by their own distance. To be switched on under Wallpaper and clock > Photo. It downloads 27 MB once, and the photo never leaves the phone\n• Follows every turn: The picture now also follows when you turn the phone to the side while holding it upright, and it reacts faster",
   "changes": [
+    {
+      "code": 83,
+      "name": "1.9.20",
+      "items": [
+        [
+          "Real depth",
+          "The wallpaper becomes like a box to look into: sky, mountains, water and what is right in front all move by their own distance. To be switched on under Wallpaper and clock > Photo. It downloads 27 MB once, and the photo never leaves the phone",
+          "Valódi mélység",
+          "A háttérkép olyan lesz, mintha egy dobozba néznél: az ég, a hegyek, a víz és ami elöl van, mind a saját távolsága szerint mozdul. A Háttérkép és óra > Fotó oldalon kapcsolható be. Egyszer letölt 27 MB-ot, a kép nem hagyja el a telefont"
+        ],
+        [
+          "Follows every turn",
+          "The picture now also follows when you turn the phone to the side while holding it upright, and it reacts faster",
+          "Minden mozdulatot követ",
+          "A kép akkor is követi a telefont, ha függőlegesen tartva fordítod oldalra, és gyorsabban reagál"
+        ]
+      ]
+    },
     {
       "code": 82,
       "name": "1.9.19",
@@ -1270,6 +1288,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-82.apk",
-  "size": 1002298
+  "file": "FoldLauncher-83.apk",
+  "size": 2873794
 }
