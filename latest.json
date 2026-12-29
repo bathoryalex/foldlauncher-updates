@@ -1,8 +1,32 @@
 {
-  "code": 84,
-  "name": "1.9.21",
-  "notes": "• Vivid photo: A new style under Wallpaper and clock > Photo with stronger colours and a little more contrast. Natural is now called Original\n• Digits with all their holes: In some sizes the tall 8, 6 and 9 lost a hole and were filled in, and a low 5 looked like a 6",
+  "code": 85,
+  "name": "1.9.22",
+  "notes": "• Clear icons moved by the picture: The glass of clear icons, folders and buttons on the cover now shows your picture as it moves in depth.\n• Liquid or frosted glass: Choose what clear icons are made of, under Icons and apps > Icons > Clear.\n• No more shiny edges: Glass now bends what is around it like a lens, without a bright line on its edge.",
   "changes": [
+    {
+      "code": 85,
+      "name": "1.9.22",
+      "items": [
+        [
+          "Clear icons moved by the picture",
+          "The glass of clear icons, folders and buttons on the cover now shows your picture as it moves in depth.",
+          "Az üveg ikonok együtt élnek a képpel",
+          "A külső kijelzőn az áttetsző ikonok, mappák és gombok üvege már a mélységében mozgó háttérképedet mutatja."
+        ],
+        [
+          "Liquid or frosted glass",
+          "Choose what clear icons are made of, under Icons and apps > Icons > Clear.",
+          "Folyékony vagy matt üveg",
+          "Az Ikonok és alkalmazások > Ikonok > Áttetsző alatt választhatod ki, milyen legyen az üveg."
+        ],
+        [
+          "No more shiny edges",
+          "Glass now bends what is around it like a lens, without a bright line on its edge.",
+          "Nincs több csillogó szél",
+          "Az üveg lencseként hajlítja meg a környezetét, fénylő vonal nélkül a szélén."
+        ]
+      ]
+    },
     {
       "code": 84,
       "name": "1.9.21",
@@ -1306,6 +1330,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-84.apk",
-  "size": 2875194
+  "file": "FoldLauncher-85.apk",
+  "size": 2881294
 }
