@@ -1,8 +1,26 @@
 {
-  "code": 51,
-  "name": "1.8.2",
-  "notes": "• Fixed: app pairs: In a new way, as One UI refused the earlier one. The launcher splits the screen itself, and each app opens in its half. Open in split screen works the same way\n• New: glass over the recent apps: The pinned taskbar is no longer black there",
+  "code": 52,
+  "name": "1.8.3",
+  "notes": "• App pairs, once more: The launcher now waits until the first window is at rest, tries three ways to split the screen and remembers the one that worked\n• No background over the recent apps: The pinned taskbar blends into the screen there",
   "changes": [
+    {
+      "code": 52,
+      "name": "1.8.3",
+      "items": [
+        [
+          "App pairs, once more",
+          "The launcher now waits until the first window is at rest, tries three ways to split the screen and remembers the one that worked",
+          "App párok, még egyszer",
+          "A launcher most megvárja, amíg az első ablak megnyugszik, háromféleképpen próbálja kettéosztani a képernyőt, és megjegyzi, ami bevált"
+        ],
+        [
+          "No background over the recent apps",
+          "The pinned taskbar blends into the screen there",
+          "Nincs háttér a legutóbbi appok fölött",
+          "A rögzített tálca ott beleolvad a képernyőbe"
+        ]
+      ]
+    },
     {
       "code": 51,
       "name": "1.8.2",
@@ -616,6 +634,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-51.apk",
-  "size": 693869
+  "file": "FoldLauncher-52.apk",
+  "size": 698265
 }
