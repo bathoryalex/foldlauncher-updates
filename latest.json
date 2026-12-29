@@ -1,8 +1,20 @@
 {
-  "code": 71,
-  "name": "1.9.8",
-  "notes": "• What else goes on: The symbols of the other cards look out from behind the first one, in place of the dots",
+  "code": 72,
+  "name": "1.9.9",
+  "notes": "• Symbols that are always seen: Each symbol beside the camera has a coloured ground, and the black arrows of Maps are white",
   "changes": [
+    {
+      "code": 72,
+      "name": "1.9.9",
+      "items": [
+        [
+          "Symbols that are always seen",
+          "Each symbol beside the camera has a coloured ground, and the black arrows of Maps are white",
+          "Mindig látható ikonok",
+          "A kamera melletti ikonok mind színes hátteret kaptak, és a Térkép fekete nyilai fehérek lettek"
+        ]
+      ]
+    },
     {
       "code": 71,
       "name": "1.9.8",
@@ -1030,6 +1042,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-71.apk",
-  "size": 824477
+  "file": "FoldLauncher-72.apk",
+  "size": 825433
 }
