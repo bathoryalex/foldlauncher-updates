@@ -1,8 +1,20 @@
 {
-  "code": 80,
-  "name": "1.9.17",
-  "notes": "• Tall digits: Pull them as high as you like: their lines stay evenly thick, as on the iPhone. Font > the second one\n• Two lines and poster: The minutes below the hours, or the time, day and date in heavy letters. The clock can be moved sideways, too\n• Depth when you tilt the phone: Picture, clock and foreground move by themselves. Photo > Still, Subtle or Strong\n• Real glass, and light: The glass clock bends the picture behind it, and its bright edge follows the tilt. The foreground can throw its light on the digits, and the minutes can be paler\n• Date with the week: Long, short, or with the number of the week\n• Search: Contacts are also found by the middle of their name",
+  "code": 81,
+  "name": "1.9.18",
+  "notes": "• Call with one tap: The handset beside a contact in the search calls at once. Android asks for your permission the first time. It can be switched off under Settings > Search",
   "changes": [
+    {
+      "code": 81,
+      "name": "1.9.18",
+      "items": [
+        [
+          "Call with one tap",
+          "The handset beside a contact in the search calls at once. Android asks for your permission the first time. It can be switched off under Settings > Search",
+          "Hívás egy koppintással",
+          "A keresőben a névjegy melletti kagyló rögtön hív. Az Android az első alkalommal engedélyt kér. Kikapcsolható a Beállítások > Keresés alatt"
+        ]
+      ]
+    },
     {
       "code": 80,
       "name": "1.9.17",
@@ -1228,6 +1240,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-80.apk",
-  "size": 988430
+  "file": "FoldLauncher-81.apk",
+  "size": 989622
 }
