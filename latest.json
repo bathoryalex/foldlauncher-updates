@@ -1,18 +1,36 @@
 {
-  "code": 54,
-  "name": "1.8.5",
-  "notes": "• New: an open app pair comes back: The launcher first looks for the one that is open, and makes a new one only if the phone does not bring it back\n• New: mark under the open app pair: When one of the two is closed, the mark moves to the app that is left\n• Updates are found sooner: About a minute after they are out",
+  "code": 55,
+  "name": "1.8.6",
+  "notes": "• New: settings in the style of One UI: Grouped in pages, with switches and values as in the phone's settings\n• New: two columns when unfolded: The list stays on the left, the chosen page is beside it. Folded, the pages open one after the other\n• Fixed: app pairs: In 1.8.5 one half could stay empty",
   "changes": [
+    {
+      "code": 55,
+      "name": "1.8.6",
+      "items": [
+        [
+          "New: settings in the style of One UI",
+          "Grouped in pages, with switches and values as in the phone's settings",
+          "Új: beállítások One UI stílusban",
+          "Oldalakra bontva, olyan kapcsolókkal és értékekkel, mint a telefon beállításaiban"
+        ],
+        [
+          "New: two columns when unfolded",
+          "The list stays on the left, the chosen page is beside it. Folded, the pages open one after the other",
+          "Új: két oszlop kinyitva",
+          "A lista bal oldalt marad, mellette a kiválasztott oldal. Összecsukva az oldalak egymás után nyílnak"
+        ],
+        [
+          "Fixed: app pairs",
+          "In 1.8.5 one half could stay empty",
+          "Javítva: app párok",
+          "Az 1.8.5-ben az egyik fél üresen maradhatott"
+        ]
+      ]
+    },
     {
       "code": 54,
       "name": "1.8.5",
       "items": [
-        [
-          "New: an open app pair comes back",
-          "The launcher first looks for the one that is open, and makes a new one only if the phone does not bring it back",
-          "Új: a megnyitott app pár visszajön",
-          "A launcher először a már megnyitottat keresi, és csak akkor nyit újat, ha a telefon nem hozza vissza"
-        ],
         [
           "New: mark under the open app pair",
           "When one of the two is closed, the mark moves to the app that is left",
@@ -676,6 +694,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-54.apk",
-  "size": 704617
+  "file": "FoldLauncher-55.apk",
+  "size": 715093
 }
