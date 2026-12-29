@@ -1,8 +1,50 @@
 {
-  "code": 79,
-  "name": "1.9.16",
-  "notes": "• One search for everything: On both screens it now also finds contacts, calendar events and settings pages, and ends with a web search. It asks for your permission before it reads contacts or events\n• Calculator and conversion: Type 12*3.5, 200+15%, 25 eur, 10 miles or 70 f. Tap the result to copy it\n• Choose what it finds: Settings > Search",
+  "code": 80,
+  "name": "1.9.17",
+  "notes": "• Tall digits: Pull them as high as you like: their lines stay evenly thick, as on the iPhone. Font > the second one\n• Two lines and poster: The minutes below the hours, or the time, day and date in heavy letters. The clock can be moved sideways, too\n• Depth when you tilt the phone: Picture, clock and foreground move by themselves. Photo > Still, Subtle or Strong\n• Real glass, and light: The glass clock bends the picture behind it, and its bright edge follows the tilt. The foreground can throw its light on the digits, and the minutes can be paler\n• Date with the week: Long, short, or with the number of the week\n• Search: Contacts are also found by the middle of their name",
   "changes": [
+    {
+      "code": 80,
+      "name": "1.9.17",
+      "items": [
+        [
+          "Tall digits",
+          "Pull them as high as you like: their lines stay evenly thick, as on the iPhone. Font > the second one",
+          "Magas számok",
+          "Bármilyen magasra húzhatod, a vonalaik egyforma vastagok maradnak, mint az iPhone-on. Betűtípus > a második"
+        ],
+        [
+          "Two lines and poster",
+          "The minutes below the hours, or the time, day and date in heavy letters. The clock can be moved sideways, too",
+          "Két sor és plakát",
+          "A percek az órák alatt, vagy az idő, a nap és a dátum vastag betűkkel. Az órát oldalra is húzhatod"
+        ],
+        [
+          "Depth when you tilt the phone",
+          "Picture, clock and foreground move by themselves. Photo > Still, Subtle or Strong",
+          "Mélység a telefon döntésekor",
+          "A kép, az óra és az előtér külön-külön mozdul. Fotó > Áll, Finom vagy Erős"
+        ],
+        [
+          "Real glass, and light",
+          "The glass clock bends the picture behind it, and its bright edge follows the tilt. The foreground can throw its light on the digits, and the minutes can be paler",
+          "Igazi üveg és fény",
+          "Az üvegóra megtöri a mögötte lévő képet, és fényes széle követi a döntést. Az előtér fénye ráeshet a számokra, a percek pedig lehetnek halványabbak"
+        ],
+        [
+          "Date with the week",
+          "Long, short, or with the number of the week",
+          "Dátum a héttel",
+          "Hosszú, rövid, vagy a hét számával"
+        ],
+        [
+          "Search",
+          "Contacts are also found by the middle of their name",
+          "Keresés",
+          "A névjegyeket a nevük közepe alapján is megtalálja"
+        ]
+      ]
+    },
     {
       "code": 79,
       "name": "1.9.16",
@@ -1186,6 +1228,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-79.apk",
-  "size": 954353
+  "file": "FoldLauncher-80.apk",
+  "size": 988430
 }
