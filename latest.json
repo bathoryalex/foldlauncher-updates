@@ -1,8 +1,20 @@
 {
-  "code": 60,
-  "name": "1.8.11",
-  "notes": "• Split screen by hand is one icon: Two or three apps that you put side by side show on the taskbar as one icon with one mark. A tap brings them back after another app\n• Better recent apps on the taskbar: Apps used on the folded phone count too, the list is kept over restarts and updates, and icons no longer jump when you switch\n• App pairs open faster: If the phone leaves one half empty, it is filled right away",
+  "code": 61,
+  "name": "1.8.12",
+  "notes": "• New buttons on the taskbar: All apps, screenshot and the other buttons are round and look the same with every icon style, on the taskbar and in the dock",
   "changes": [
+    {
+      "code": 61,
+      "name": "1.8.12",
+      "items": [
+        [
+          "New buttons on the taskbar",
+          "All apps, screenshot and the other buttons are round and look the same with every icon style, on the taskbar and in the dock",
+          "Új gombok a tálcán",
+          "Az összes app, a képernyőkép és a többi gomb kerek lett, és minden ikonmódnál ugyanúgy néz ki, a tálcán és a dokkon is"
+        ]
+      ]
+    },
     {
       "code": 60,
       "name": "1.8.11",
@@ -796,6 +808,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-60.apk",
-  "size": 741137
+  "file": "FoldLauncher-61.apk",
+  "size": 742609
 }
