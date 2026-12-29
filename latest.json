@@ -1,8 +1,20 @@
 {
-  "code": 87,
-  "name": "1.9.24",
-  "notes": "• Glass tabs: With glass chosen under Colour, the Personal and Work tabs on the cover are of glass too.\n• Settings explain themselves unfolded too: The list on the left now says what is under each page, as when folded.",
+  "code": 88,
+  "name": "1.9.25",
+  "notes": "• One bar in the unfolded app drawer: Search and the tabs are one piece of glass, of the kind chosen for the inner icons. New folder, categories and settings are under its three dots.",
   "changes": [
+    {
+      "code": 88,
+      "name": "1.9.25",
+      "items": [
+        [
+          "One bar in the unfolded app drawer",
+          "Search and the tabs are one piece of glass, of the kind chosen for the inner icons. New folder, categories and settings are under its three dots.",
+          "Egyetlen sáv a kinyitott alkalmazásfiókban",
+          "A kereső és a fülek egy darab üvegből vannak, olyanból, amilyet a belső ikonoknak választottál. Az új mappa, a kategóriák és a beállítások a három pont alatt vannak."
+        ]
+      ]
+    },
     {
       "code": 87,
       "name": "1.9.24",
@@ -1378,6 +1390,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-87.apk",
-  "size": 2887214
+  "file": "FoldLauncher-88.apk",
+  "size": 2888662
 }
