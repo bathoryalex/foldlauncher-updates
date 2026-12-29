@@ -1,8 +1,26 @@
 {
-  "code": 69,
-  "name": "1.9.6",
-  "notes": "• A higher taskbar: On the inner screen the pinned taskbar is about a millimetre higher, so that the ring around the camera stays inside it. Turn off Ongoing activities for the old height",
+  "code": 70,
+  "name": "1.9.7",
+  "notes": "• The ring of a timer: It keeps its place after folding and while the timer is paused\n• Icons keep their places: On the inner screen the time of a timer or a call is now left of the camera, too, so the signal icon does not move",
   "changes": [
+    {
+      "code": 70,
+      "name": "1.9.7",
+      "items": [
+        [
+          "The ring of a timer",
+          "It keeps its place after folding and while the timer is paused",
+          "Az időzítő gyűrűje",
+          "Nyitás és csukás után, és szüneteltetett időzítőnél is megmarad, hol tart"
+        ],
+        [
+          "Icons keep their places",
+          "On the inner screen the time of a timer or a call is now left of the camera, too, so the signal icon does not move",
+          "Az ikonok a helyükön maradnak",
+          "A belső kijelzőn az időzítő és a hívás ideje is a kamera bal oldalán van, így a térerő ikon nem ugrik el"
+        ]
+      ]
+    },
     {
       "code": 69,
       "name": "1.9.6",
@@ -1000,6 +1018,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-69.apk",
-  "size": 823465
+  "file": "FoldLauncher-70.apk",
+  "size": 824565
 }
