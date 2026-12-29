@@ -1,8 +1,20 @@
 {
-  "code": 70,
-  "name": "1.9.7",
-  "notes": "• The ring of a timer: It keeps its place after folding and while the timer is paused\n• Icons keep their places: On the inner screen the time of a timer or a call is now left of the camera, too, so the signal icon does not move",
+  "code": 71,
+  "name": "1.9.8",
+  "notes": "• What else goes on: The symbols of the other cards look out from behind the first one, in place of the dots",
   "changes": [
+    {
+      "code": 71,
+      "name": "1.9.8",
+      "items": [
+        [
+          "What else goes on",
+          "The symbols of the other cards look out from behind the first one, in place of the dots",
+          "Mi fut még",
+          "A többi kártya ikonja a mostani mögül néz ki, a pöttyök helyett"
+        ]
+      ]
+    },
     {
       "code": 70,
       "name": "1.9.7",
@@ -1018,6 +1030,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-70.apk",
-  "size": 824565
+  "file": "FoldLauncher-71.apk",
+  "size": 824477
 }
