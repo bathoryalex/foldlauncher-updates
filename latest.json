@@ -1,8 +1,20 @@
 {
-  "code": 57,
-  "name": "1.8.8",
-  "notes": "• Fixed: an open app pair comes back: After another app, the pair's icon brings both apps back as they were, by way of the recent apps, instead of opening them again\n• Fixed: app pairs in the recent apps: The pair could fall apart or be missing there after it was opened\n• Fixed: settings when unfolding: Open settings change between one and two columns at once, on the same page",
+  "code": 58,
+  "name": "1.8.9",
+  "notes": "• Fixed: an open app pair comes back: The pair's icon brings the two windows to the front themselves. The recent apps no longer open for it",
   "changes": [
+    {
+      "code": 58,
+      "name": "1.8.9",
+      "items": [
+        [
+          "Fixed: an open app pair comes back",
+          "The pair's icon brings the two windows to the front themselves. The recent apps no longer open for it",
+          "Javítva: a megnyitott app pár visszajön",
+          "A pár ikonja magát a két ablakot hozza előre. A legutóbbi appok már nem nyílnak meg hozzá"
+        ]
+      ]
+    },
     {
       "code": 57,
       "name": "1.8.8",
@@ -742,6 +754,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-57.apk",
-  "size": 730781
+  "file": "FoldLauncher-58.apk",
+  "size": 730773
 }
