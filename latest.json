@@ -1,8 +1,26 @@
 {
-  "code": 86,
-  "name": "1.9.23",
-  "notes": "• Glass button and letters: Under Colour, the cover's round button, letter bubble and your own buttons can now be of liquid or frosted glass.\n• Clear icons have an outline: A fine line of light like that of the clock shows their shape on any background, now also as glass on the black taskbar.\n• Fixed: icon shape: The shadow around clear icons was cut off square. The style tiles in the icon settings have the shape of the icons too.\n• Fixed: stutter in the app drawer: With clear icons, scrolling the unfolded app drawer no longer makes every glass anew.",
+  "code": 87,
+  "name": "1.9.24",
+  "notes": "• Glass tabs: With glass chosen under Colour, the Personal and Work tabs on the cover are of glass too.\n• Settings explain themselves unfolded too: The list on the left now says what is under each page, as when folded.",
   "changes": [
+    {
+      "code": 87,
+      "name": "1.9.24",
+      "items": [
+        [
+          "Glass tabs",
+          "With glass chosen under Colour, the Personal and Work tabs on the cover are of glass too.",
+          "Üveg fülek",
+          "Ha a Szín alatt üveget választasz, a külső kijelzőn a Személyes és a Munka fül is üvegből lesz."
+        ],
+        [
+          "Settings explain themselves unfolded too",
+          "The list on the left now says what is under each page, as when folded.",
+          "Magyarázatok kinyitva is",
+          "A beállítások bal oldali listája most már kinyitva is megmondja, melyik oldalon mi van."
+        ]
+      ]
+    },
     {
       "code": 86,
       "name": "1.9.23",
@@ -1360,6 +1378,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-86.apk",
-  "size": 2886618
+  "file": "FoldLauncher-87.apk",
+  "size": 2887214
 }
