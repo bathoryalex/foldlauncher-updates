@@ -1,8 +1,38 @@
 {
-  "code": 85,
-  "name": "1.9.22",
-  "notes": "• Clear icons moved by the picture: The glass of clear icons, folders and buttons on the cover now shows your picture as it moves in depth.\n• Liquid or frosted glass: Choose what clear icons are made of, under Icons and apps > Icons > Clear.\n• No more shiny edges: Glass now bends what is around it like a lens, without a bright line on its edge.",
+  "code": 86,
+  "name": "1.9.23",
+  "notes": "• Glass button and letters: Under Colour, the cover's round button, letter bubble and your own buttons can now be of liquid or frosted glass.\n• Clear icons have an outline: A fine line of light like that of the clock shows their shape on any background, now also as glass on the black taskbar.\n• Fixed: icon shape: The shadow around clear icons was cut off square. The style tiles in the icon settings have the shape of the icons too.\n• Fixed: stutter in the app drawer: With clear icons, scrolling the unfolded app drawer no longer makes every glass anew.",
   "changes": [
+    {
+      "code": 86,
+      "name": "1.9.23",
+      "items": [
+        [
+          "Glass button and letters",
+          "Under Colour, the cover's round button, letter bubble and your own buttons can now be of liquid or frosted glass.",
+          "Üveg gomb és betűk",
+          "A Szín alatt a külső kijelző kerek gombja, betűbuboréka és a saját gombjaid is lehetnek folyékony vagy matt üvegből."
+        ],
+        [
+          "Clear icons have an outline",
+          "A fine line of light like that of the clock shows their shape on any background, now also as glass on the black taskbar.",
+          "Körvonal az áttetsző ikonokon",
+          "Az órához hasonló finom fényvonal minden háttéren megmutatja a formájukat, és a fekete tálcán is üvegnek látszanak."
+        ],
+        [
+          "Fixed: icon shape",
+          "The shadow around clear icons was cut off square. The style tiles in the icon settings have the shape of the icons too.",
+          "Javítva: az ikonok formája",
+          "Az áttetsző ikonok árnyéka szögletesen le volt vágva. Az ikonbeállítások stíluscsempéi is felvették az ikonok formáját."
+        ],
+        [
+          "Fixed: stutter in the app drawer",
+          "With clear icons, scrolling the unfolded app drawer no longer makes every glass anew.",
+          "Javítva: akadozó alkalmazásfiók",
+          "Áttetsző ikonokkal kinyitva a fiók görgetése már nem számolja újra az összes üveget."
+        ]
+      ]
+    },
     {
       "code": 85,
       "name": "1.9.22",
@@ -1330,6 +1360,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-85.apk",
-  "size": 2881294
+  "file": "FoldLauncher-86.apk",
+  "size": 2886618
 }
