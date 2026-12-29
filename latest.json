@@ -1,8 +1,44 @@
 {
-  "code": 64,
-  "name": "1.9.1",
-  "notes": "• The pill goes around the camera: On both displays, where nothing else can be. The cards open below it, and the pill gets smaller when the apps need the room\n• The taskbar shows that it goes on: If not everything fits, the icons fade at that end below a small arrow. Swipe, or tap the arrow\n• Calls can be ended and muted from the card: Where the phone app does not listen, the launcher ends the call itself\n• Fixed: No more \"MediaOngoingActivity\" from the system, and a screen recording shows its time",
+  "code": 65,
+  "name": "1.9.2",
+  "notes": "• The camera is always in the middle of the pill: On both displays, whatever it shows. Where the name of a song has no room, bars move to the music\n• Better call cards: Answer is green, a speaker or mute that is on is white, and the length of the call is shown\n• Nothing jumps when a call comes in: The player on the home screen stays until the music goes on\n• Stopwatch and timer: Their time counts in the pill and on the card\n• Screen recording: The pill shows only the time, and the card has a button to stop it",
   "changes": [
+    {
+      "code": 65,
+      "name": "1.9.2",
+      "items": [
+        [
+          "The camera is always in the middle of the pill",
+          "On both displays, whatever it shows. Where the name of a song has no room, bars move to the music",
+          "A kamera mindig a pill közepén van",
+          "Mindkét kijelzőn, bármit is mutat. Ahol egy szám címe nem fér ki, kis oszlopok mozognak a zenére"
+        ],
+        [
+          "Better call cards",
+          "Answer is green, a speaker or mute that is on is white, and the length of the call is shown",
+          "Jobb híváskártyák",
+          "A fogadás zöld, a bekapcsolt kihangosító és némítás fehér, és látszik a hívás hossza"
+        ],
+        [
+          "Nothing jumps when a call comes in",
+          "The player on the home screen stays until the music goes on",
+          "Nem ugrál semmi, ha hívás jön",
+          "A főképernyőn a zenelejátszó ott marad, amíg a zene folytatódik"
+        ],
+        [
+          "Stopwatch and timer",
+          "Their time counts in the pill and on the card",
+          "Stopper és időzítő",
+          "A pillben és a kártyán is számol az idejük"
+        ],
+        [
+          "Screen recording",
+          "The pill shows only the time, and the card has a button to stop it",
+          "Képernyőfelvétel",
+          "A pill csak az időt mutatja, a kártyán pedig van gomb a leállításhoz"
+        ]
+      ]
+    },
     {
       "code": 64,
       "name": "1.9.1",
@@ -880,6 +916,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-64.apk",
-  "size": 789897
+  "file": "FoldLauncher-65.apk",
+  "size": 799877
 }
