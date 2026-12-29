@@ -1,8 +1,32 @@
 {
-  "code": 55,
-  "name": "1.8.6",
-  "notes": "• New: settings in the style of One UI: Grouped in pages, with switches and values as in the phone's settings\n• New: two columns when unfolded: The list stays on the left, the chosen page is beside it. Folded, the pages open one after the other\n• Fixed: app pairs: In 1.8.5 one half could stay empty",
+  "code": 56,
+  "name": "1.8.7",
+  "notes": "• New: choosing an app pair: Both halves on one sheet, with icons, search and a button to swap sides. Folders and single apps are chosen the same way, and a pair can be changed later\n• Status icons of one height: Signal, Wi-Fi, battery and clock are now equally high, on both screens\n• No background over the recent apps when folded: If the phone's own status icons are hidden, as when unfolded",
   "changes": [
+    {
+      "code": 56,
+      "name": "1.8.7",
+      "items": [
+        [
+          "New: choosing an app pair",
+          "Both halves on one sheet, with icons, search and a button to swap sides. Folders and single apps are chosen the same way, and a pair can be changed later",
+          "Új: app pár választása",
+          "A két fél egy lapon, ikonokkal, keresővel és oldalcserével. A mappák és az egyes appok választása is ilyen, és a pár később is módosítható"
+        ],
+        [
+          "Status icons of one height",
+          "Signal, Wi-Fi, battery and clock are now equally high, on both screens",
+          "Egyforma magas állapotikonok",
+          "A térerő, a wifi, az akkumulátor és az óra most egyforma magas, mindkét kijelzőn"
+        ],
+        [
+          "No background over the recent apps when folded",
+          "If the phone's own status icons are hidden, as when unfolded",
+          "Összecsukva sincs háttér a legutóbbi appok fölött",
+          "Ha a telefon saját állapotikonjai el vannak rejtve, ugyanúgy, mint kinyitva"
+        ]
+      ]
+    },
     {
       "code": 55,
       "name": "1.8.6",
@@ -694,6 +718,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-55.apk",
-  "size": 715093
+  "file": "FoldLauncher-56.apk",
+  "size": 722345
 }
