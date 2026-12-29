@@ -1,8 +1,32 @@
 {
-  "code": 89,
-  "name": "1.9.26",
-  "notes": "• The search field on the cover is of glass: It is of the glass chosen under Colour, and the list ends behind it.\n• Glass for the chosen category: In the unfolded app drawer the white pill beside the categories is now of the same glass as the bar.",
+  "code": 90,
+  "name": "1.9.27",
+  "notes": "• Themes for the cover: Save how the cover screen looks: wallpaper with cut-out and depth, clock, colour and icons. A tap brings it back. Hold the home, or Settings > Cover screen > Themes. A look that is not saved is kept when you change, and themes are part of a backup.\n• The album joins the camera: What is going on is now a larger tile that follows the ring around the camera. The others look out from behind it.\n• Fixed: the mark on the categories: It was a little lower with every category further down.",
   "changes": [
+    {
+      "code": 90,
+      "name": "1.9.27",
+      "items": [
+        [
+          "Themes for the cover",
+          "Save how the cover screen looks: wallpaper with cut-out and depth, clock, colour and icons. A tap brings it back. Hold the home, or Settings > Cover screen > Themes. A look that is not saved is kept when you change, and themes are part of a backup.",
+          "Témák a külső kijelzőhöz",
+          "Elmentheted, hogyan néz ki a külső kijelző: a háttér a kivágással és a mélységgel, az óra, a szín és az ikonok. Egy koppintással visszahozható. Tartsd nyomva a kezdőképernyőt, vagy Beállítások > Külső kijelző > Témák. Váltáskor a nem mentett kinézet is megmarad, és a témák a biztonsági mentésbe is bekerülnek."
+        ],
+        [
+          "The album joins the camera",
+          "What is going on is now a larger tile that follows the ring around the camera. The others look out from behind it.",
+          "A borító a kamerához simul",
+          "A folyamatban lévő dolgok nagyobb lapot kaptak, amely követi a kamera körüli gyűrűt. A többi mögüle néz ki."
+        ],
+        [
+          "Fixed: the mark on the categories",
+          "It was a little lower with every category further down.",
+          "Javítva: a kategóriák jelölője",
+          "Lefelé haladva kategóriánként egyre lejjebb csúszott."
+        ]
+      ]
+    },
     {
       "code": 89,
       "name": "1.9.26",
@@ -1408,6 +1432,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-89.apk",
-  "size": 2889522
+  "file": "FoldLauncher-90.apk",
+  "size": 2912670
 }
