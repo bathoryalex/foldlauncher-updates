@@ -1,8 +1,32 @@
 {
-  "code": 56,
-  "name": "1.8.7",
-  "notes": "• New: choosing an app pair: Both halves on one sheet, with icons, search and a button to swap sides. Folders and single apps are chosen the same way, and a pair can be changed later\n• Status icons of one height: Signal, Wi-Fi, battery and clock are now equally high, on both screens\n• No background over the recent apps when folded: If the phone's own status icons are hidden, as when unfolded",
+  "code": 57,
+  "name": "1.8.8",
+  "notes": "• Fixed: an open app pair comes back: After another app, the pair's icon brings both apps back as they were, by way of the recent apps, instead of opening them again\n• Fixed: app pairs in the recent apps: The pair could fall apart or be missing there after it was opened\n• Fixed: settings when unfolding: Open settings change between one and two columns at once, on the same page",
   "changes": [
+    {
+      "code": 57,
+      "name": "1.8.8",
+      "items": [
+        [
+          "Fixed: an open app pair comes back",
+          "After another app, the pair's icon brings both apps back as they were, by way of the recent apps, instead of opening them again",
+          "Javítva: a megnyitott app pár visszajön",
+          "Másik app után a pár ikonja a legutóbbi appokon keresztül hozza vissza a kettőt, ahogy voltak, és nem nyitja meg őket újra"
+        ],
+        [
+          "Fixed: app pairs in the recent apps",
+          "The pair could fall apart or be missing there after it was opened",
+          "Javítva: app pár a legutóbbi appok között",
+          "A pár megnyitás után széteshetett, vagy hiányozhatott onnan"
+        ],
+        [
+          "Fixed: settings when unfolding",
+          "Open settings change between one and two columns at once, on the same page",
+          "Javítva: beállítások kinyitáskor",
+          "A nyitva lévő beállítások azonnal váltanak egy és két oszlop között, ugyanazon az oldalon"
+        ]
+      ]
+    },
     {
       "code": 56,
       "name": "1.8.7",
@@ -718,6 +742,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-56.apk",
-  "size": 722345
+  "file": "FoldLauncher-57.apk",
+  "size": 730781
 }
