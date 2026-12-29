@@ -1,8 +1,32 @@
 {
-  "code": 59,
-  "name": "1.8.10",
-  "notes": "• Fixed: crash after an app pair came back: Version 1.8.9 closed a moment after the pair was in front. The phone then also dropped the default home app and the taskbar service\n• Fixed: setting the default home app: The Set button did nothing after such crashes",
+  "code": 60,
+  "name": "1.8.11",
+  "notes": "• Split screen by hand is one icon: Two or three apps that you put side by side show on the taskbar as one icon with one mark. A tap brings them back after another app\n• Better recent apps on the taskbar: Apps used on the folded phone count too, the list is kept over restarts and updates, and icons no longer jump when you switch\n• App pairs open faster: If the phone leaves one half empty, it is filled right away",
   "changes": [
+    {
+      "code": 60,
+      "name": "1.8.11",
+      "items": [
+        [
+          "Split screen by hand is one icon",
+          "Two or three apps that you put side by side show on the taskbar as one icon with one mark. A tap brings them back after another app",
+          "A kézzel osztott képernyő egy ikon",
+          "Ha két vagy három appot teszel egymás mellé, a tálcán egy közös ikonjuk van egy jelöléssel. Másik app után egy koppintás visszahozza őket"
+        ],
+        [
+          "Better recent apps on the taskbar",
+          "Apps used on the folded phone count too, the list is kept over restarts and updates, and icons no longer jump when you switch",
+          "Jobb legutóbbi appok a tálcán",
+          "A bezárt telefonon használt appok is számítanak, a lista újraindítás és frissítés után is megmarad, és az ikonok nem ugrálnak váltáskor"
+        ],
+        [
+          "App pairs open faster",
+          "If the phone leaves one half empty, it is filled right away",
+          "Gyorsabban nyílnak az app párok",
+          "Ha a telefon üresen hagyja az egyik felet, az azonnal megtelik"
+        ]
+      ]
+    },
     {
       "code": 59,
       "name": "1.8.10",
@@ -772,6 +796,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-59.apk",
-  "size": 731689
+  "file": "FoldLauncher-60.apk",
+  "size": 741137
 }
