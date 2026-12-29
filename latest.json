@@ -1,8 +1,38 @@
 {
-  "code": 81,
-  "name": "1.9.18",
-  "notes": "• Call with one tap: The handset beside a contact in the search calls at once. Android asks for your permission the first time. It can be switched off under Settings > Search",
+  "code": 82,
+  "name": "1.9.19",
+  "notes": "• Tilting without smears: The picture now bends as a whole. Before, the layers slid over each other and showed blurred traces between them\n• The clock under water: Where water covers the clock right across, the digits sink into it and go on below, out of line and dimmer. It can be switched off on the Cut-out page\n• Finds the waterline: In pictures that show a lake from above and below, Auto cuts out the surface of the water, and Best place puts the clock on it\n• Finer glass: The colours in the glass digits are smoother, and they no longer turn grey over dark places",
   "changes": [
+    {
+      "code": 82,
+      "name": "1.9.19",
+      "items": [
+        [
+          "Tilting without smears",
+          "The picture now bends as a whole. Before, the layers slid over each other and showed blurred traces between them",
+          "Döntés elkenődés nélkül",
+          "A kép most egyben hajlik. Eddig a rétegek elcsúsztak egymáson, és közöttük elmosódott nyomok látszottak"
+        ],
+        [
+          "The clock under water",
+          "Where water covers the clock right across, the digits sink into it and go on below, out of line and dimmer. It can be switched off on the Cut-out page",
+          "Óra a víz alatt",
+          "Ahol a víz végig eltakarja az órát, a számok belemerülnek, és alatta megtörve, halványabban folytatódnak. A Kivágás oldalon kikapcsolható"
+        ],
+        [
+          "Finds the waterline",
+          "In pictures that show a lake from above and below, Auto cuts out the surface of the water, and Best place puts the clock on it",
+          "Megtalálja a vízvonalat",
+          "Az olyan képeken, amelyek felülről és alulról is mutatják a vizet, az Auto a vízfelszínt vágja ki, a Legjobb hely pedig arra teszi az órát"
+        ],
+        [
+          "Finer glass",
+          "The colours in the glass digits are smoother, and they no longer turn grey over dark places",
+          "Finomabb üveg",
+          "Az üvegszámok színei simábbak, és sötét helyek fölött már nem szürkülnek be"
+        ]
+      ]
+    },
     {
       "code": 81,
       "name": "1.9.18",
@@ -1240,6 +1270,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-81.apk",
-  "size": 989622
+  "file": "FoldLauncher-82.apk",
+  "size": 1002298
 }
