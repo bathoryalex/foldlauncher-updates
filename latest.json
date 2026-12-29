@@ -1,8 +1,26 @@
 {
-  "code": 74,
-  "name": "1.9.11",
-  "notes": "• Backup: Settings > Backup saves the home screens, taskbar, pictures and all settings into one file, and brings them back. A restore can be undone\n• Battery with the number in it: Settings > Taskbar > Status icons > Look of the battery. It goes from red over yellow to green\n• Settings that say what is so: All descriptions were compared with what the launcher really does. Settings without effect are left out or say why\n• The card on top stays on top: Also after locking, folding and unfolding the phone\n• Drawn symbols in the icon editor: In place of characters that looked different on each phone",
+  "code": 75,
+  "name": "1.9.12",
+  "notes": "• Battery around the camera: When the charger is connected, the ring fills up to the level for a few seconds and tells when the battery is full. At 15% and 5% it tells how long it lasts. Settings > Taskbar > Status icons\n• A battery that glows: Light runs over the battery icon while it charges, and a low battery glows slowly. The icon is now the first choice in place of the percentage",
   "changes": [
+    {
+      "code": 75,
+      "name": "1.9.12",
+      "items": [
+        [
+          "Battery around the camera",
+          "When the charger is connected, the ring fills up to the level for a few seconds and tells when the battery is full. At 15% and 5% it tells how long it lasts. Settings > Taskbar > Status icons",
+          "Akkumulátor a kamera körül",
+          "Amikor töltőre teszed, a gyűrű pár másodpercre feltelik a töltöttségig, és kiírja, mikor lesz tele. 15%-nál és 5%-nál azt mutatja, meddig bírja még. Beállítások > Tálca > Állapotikonok"
+        ],
+        [
+          "A battery that glows",
+          "Light runs over the battery icon while it charges, and a low battery glows slowly. The icon is now the first choice in place of the percentage",
+          "Fénylő akkumulátor",
+          "Töltés közben fény fut végig az akkumulátor ikonján, alacsony töltöttségnél lassan felizzik. A százalék helyett mostantól ez az alap"
+        ]
+      ]
+    },
     {
       "code": 74,
       "name": "1.9.11",
@@ -1090,6 +1108,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-74.apk",
-  "size": 852069
+  "file": "FoldLauncher-75.apk",
+  "size": 859925
 }
