@@ -1,8 +1,20 @@
 {
-  "code": 75,
-  "name": "1.9.12",
-  "notes": "• Battery around the camera: When the charger is connected, the ring fills up to the level for a few seconds and tells when the battery is full. At 15% and 5% it tells how long it lasts. Settings > Taskbar > Status icons\n• A battery that glows: Light runs over the battery icon while it charges, and a low battery glows slowly. The icon is now the first choice in place of the percentage",
+  "code": 76,
+  "name": "1.9.13",
+  "notes": "• Recent apps on or off: Settings > Taskbar has a switch for them. The number you chose is kept",
   "changes": [
+    {
+      "code": 76,
+      "name": "1.9.13",
+      "items": [
+        [
+          "Recent apps on or off",
+          "Settings > Taskbar has a switch for them. The number you chose is kept",
+          "Legutóbbi appok ki és be",
+          "Beállítások > Tálca: külön kapcsoló van hozzájuk. A választott darabszám megmarad"
+        ]
+      ]
+    },
     {
       "code": 75,
       "name": "1.9.12",
@@ -1108,6 +1120,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-75.apk",
-  "size": 859925
+  "file": "FoldLauncher-76.apk",
+  "size": 860561
 }
