@@ -1,8 +1,38 @@
 {
-  "code": 63,
-  "name": "1.9.0",
-  "notes": "• What is going on, in a pill: Calls, navigation, timers, music and the like are beside the status icons, on both displays. If there are more, they look out from behind it\n• Cards like a deck: Tap the pill for the cards with the buttons of the app. Pull the first one down for the next, or up to close them\n• You can turn it off: Under Taskbar, \"Ongoing activities\". It needs notification access",
+  "code": 64,
+  "name": "1.9.1",
+  "notes": "• The pill goes around the camera: On both displays, where nothing else can be. The cards open below it, and the pill gets smaller when the apps need the room\n• The taskbar shows that it goes on: If not everything fits, the icons fade at that end below a small arrow. Swipe, or tap the arrow\n• Calls can be ended and muted from the card: Where the phone app does not listen, the launcher ends the call itself\n• Fixed: No more \"MediaOngoingActivity\" from the system, and a screen recording shows its time",
   "changes": [
+    {
+      "code": 64,
+      "name": "1.9.1",
+      "items": [
+        [
+          "The pill goes around the camera",
+          "On both displays, where nothing else can be. The cards open below it, and the pill gets smaller when the apps need the room",
+          "A pill körbefogja a kamerát",
+          "Mindkét kijelzőn, ott, ahol más úgysem fér el. A kártyák alatta nyílnak, és a pill összemegy, ha az appoknak kell a hely"
+        ],
+        [
+          "The taskbar shows that it goes on",
+          "If not everything fits, the icons fade at that end below a small arrow. Swipe, or tap the arrow",
+          "Látszik, ha a tálcán van tovább",
+          "Ha nem fér ki minden, az ikonok a szélen elhalványulnak, és egy kis nyíl jelzi a folytatást. Húzd el, vagy koppints a nyílra"
+        ],
+        [
+          "Calls can be ended and muted from the card",
+          "Where the phone app does not listen, the launcher ends the call itself",
+          "Hívás letétele és némítása a kártyáról",
+          "Ha a Telefon app nem reagál, a launcher maga teszi le a hívást"
+        ],
+        [
+          "Fixed",
+          "No more \"MediaOngoingActivity\" from the system, and a screen recording shows its time",
+          "Javítva",
+          "Nincs többé „MediaOngoingActivity” a rendszertől, és a képernyőfelvétel az idejét mutatja"
+        ]
+      ]
+    },
     {
       "code": 63,
       "name": "1.9.0",
@@ -850,6 +880,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-63.apk",
-  "size": 778117
+  "file": "FoldLauncher-64.apk",
+  "size": 789897
 }
