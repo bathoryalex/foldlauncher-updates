@@ -1,8 +1,20 @@
 {
-  "code": 90,
-  "name": "1.9.27",
-  "notes": "• Themes for the cover: Save how the cover screen looks: wallpaper with cut-out and depth, clock, colour and icons. A tap brings it back. Hold the home, or Settings > Cover screen > Themes. A look that is not saved is kept when you change, and themes are part of a backup.\n• The album joins the camera: What is going on is now a larger tile that follows the ring around the camera. The others look out from behind it.\n• Fixed: the mark on the categories: It was a little lower with every category further down.",
+  "code": 91,
+  "name": "1.9.28",
+  "notes": "• Search by number: Type at least three digits, and the search shows whose number they are in. It looks at every number of a contact, however it is written: 06 20, +36 20 or 0036 20.",
   "changes": [
+    {
+      "code": 91,
+      "name": "1.9.28",
+      "items": [
+        [
+          "Search by number",
+          "Type at least three digits, and the search shows whose number they are in. It looks at every number of a contact, however it is written: 06 20, +36 20 or 0036 20.",
+          "Keresés telefonszámra",
+          "Írj be legalább három számjegyet, és a kereső megmutatja, kinek a számában szerepel. A névjegyek minden számát nézi, bárhogy is vannak írva: 06 20, +36 20 vagy 0036 20."
+        ]
+      ]
+    },
     {
       "code": 90,
       "name": "1.9.27",
@@ -1432,6 +1444,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-90.apk",
-  "size": 2912670
+  "file": "FoldLauncher-91.apk",
+  "size": 2915130
 }
