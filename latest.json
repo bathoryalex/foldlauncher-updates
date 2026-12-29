@@ -1,8 +1,26 @@
 {
-  "code": 58,
-  "name": "1.8.9",
-  "notes": "• Fixed: an open app pair comes back: The pair's icon brings the two windows to the front themselves. The recent apps no longer open for it",
+  "code": 59,
+  "name": "1.8.10",
+  "notes": "• Fixed: crash after an app pair came back: Version 1.8.9 closed a moment after the pair was in front. The phone then also dropped the default home app and the taskbar service\n• Fixed: setting the default home app: The Set button did nothing after such crashes",
   "changes": [
+    {
+      "code": 59,
+      "name": "1.8.10",
+      "items": [
+        [
+          "Fixed: crash after an app pair came back",
+          "Version 1.8.9 closed a moment after the pair was in front. The phone then also dropped the default home app and the taskbar service",
+          "Javítva: összeomlás az app pár visszahozása után",
+          "Az 1.8.9 a pár visszahozása után egy pillanattal összeomlott. Emiatt a telefon az alapértelmezett kezdőképernyőt és a tálcaszolgáltatást is elvette"
+        ],
+        [
+          "Fixed: setting the default home app",
+          "The Set button did nothing after such crashes",
+          "Javítva: alapértelmezett kezdőképernyő beállítása",
+          "A Beállítás gomb ilyen összeomlás után nem csinált semmit"
+        ]
+      ]
+    },
     {
       "code": 58,
       "name": "1.8.9",
@@ -754,6 +772,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-58.apk",
-  "size": 730773
+  "file": "FoldLauncher-59.apk",
+  "size": 731689
 }
