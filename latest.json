@@ -1,8 +1,26 @@
 {
-  "code": 61,
-  "name": "1.8.12",
-  "notes": "• New buttons on the taskbar: All apps, screenshot and the other buttons are round and look the same with every icon style, on the taskbar and in the dock",
+  "code": 62,
+  "name": "1.8.13",
+  "notes": "• The taskbar makes room for games: In games it goes away by itself and can be swiped in. Under Taskbar, \"Hide it in these apps\", you can choose other apps too\n• New All apps symbol: The app list shows the same one as the taskbar",
   "changes": [
+    {
+      "code": 62,
+      "name": "1.8.13",
+      "items": [
+        [
+          "The taskbar makes room for games",
+          "In games it goes away by itself and can be swiped in. Under Taskbar, \"Hide it in these apps\", you can choose other apps too",
+          "A tálca helyet ad a játékoknak",
+          "Játékban magától eltűnik, és be lehet húzni. A Tálca beállításaiban az „Eltűnik ezekben az appokban” alatt más appot is választhatsz"
+        ],
+        [
+          "New All apps symbol",
+          "The app list shows the same one as the taskbar",
+          "Új jel az összes appnál",
+          "Az applistában is ugyanaz látszik, mint a tálcán"
+        ]
+      ]
+    },
     {
       "code": 61,
       "name": "1.8.12",
@@ -808,6 +826,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-61.apk",
-  "size": 742609
+  "file": "FoldLauncher-62.apk",
+  "size": 745649
 }
