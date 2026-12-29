@@ -1,8 +1,32 @@
 {
-  "code": 78,
-  "name": "1.9.15",
-  "notes": "• Shelf on the taskbar: Drag a picture, a file or text from an app onto the pinned taskbar and it stays there. Tap the heap to see it all, and drag things out into another app. The share menu puts things on the shelf too\n• Night clock on the cover screen: Stand the phone on its side, partly open, while you are on the home of the cover screen. It asks whether you want the night clock, which shows only the time and the next alarm. Settings > Cover screen\n• App list: The taskbar has no background over the app list any more\n• Fixed: Apps that did not fit on the taskbar could lie over what is beside them",
+  "code": 79,
+  "name": "1.9.16",
+  "notes": "• One search for everything: On both screens it now also finds contacts, calendar events and settings pages, and ends with a web search. It asks for your permission before it reads contacts or events\n• Calculator and conversion: Type 12*3.5, 200+15%, 25 eur, 10 miles or 70 f. Tap the result to copy it\n• Choose what it finds: Settings > Search",
   "changes": [
+    {
+      "code": 79,
+      "name": "1.9.16",
+      "items": [
+        [
+          "One search for everything",
+          "On both screens it now also finds contacts, calendar events and settings pages, and ends with a web search. It asks for your permission before it reads contacts or events",
+          "Egy kereső mindenre",
+          "Mindkét kijelzőn megtalálja a névjegyeket, a naptáreseményeket és a beállításoldalakat is, a végén pedig a weben kereshetsz. A névjegyekhez és eseményekhez előbb engedélyt kér"
+        ],
+        [
+          "Calculator and conversion",
+          "Type 12*3.5, 200+15%, 25 eur, 10 miles or 70 f. Tap the result to copy it",
+          "Számolás és átváltás",
+          "Írd be: 12*3,5, 200+15%, 25 eur, 10 mérföld vagy 70 f. Az eredményt koppintással másolod"
+        ],
+        [
+          "Choose what it finds",
+          "Settings > Search",
+          "Válaszd ki, mit találjon",
+          "Beállítások > Keresés"
+        ]
+      ]
+    },
     {
       "code": 78,
       "name": "1.9.15",
@@ -1162,6 +1186,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-78.apk",
-  "size": 911933
+  "file": "FoldLauncher-79.apk",
+  "size": 954353
 }
