@@ -1,8 +1,20 @@
 {
-  "code": 72,
-  "name": "1.9.9",
-  "notes": "• Symbols that are always seen: Each symbol beside the camera has a coloured ground, and the black arrows of Maps are white",
+  "code": 73,
+  "name": "1.9.10",
+  "notes": "• Long texts run through: Not only songs, but also streets and names, beside the camera and on the cards. On the cover screen the text of the navigation is right of the camera, as that of the others",
   "changes": [
+    {
+      "code": 73,
+      "name": "1.9.10",
+      "items": [
+        [
+          "Long texts run through",
+          "Not only songs, but also streets and names, beside the camera and on the cards. On the cover screen the text of the navigation is right of the camera, as that of the others",
+          "A hosszú szövegek futnak",
+          "Már nem csak a dalok, hanem az utcák és a nevek is, a kamera mellett és a kártyákon. A külső kijelzőn a navigáció szövege is a kamera jobb oldalán van, mint a többié"
+        ]
+      ]
+    },
     {
       "code": 72,
       "name": "1.9.9",
@@ -1042,6 +1054,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-72.apk",
-  "size": 825433
+  "file": "FoldLauncher-73.apk",
+  "size": 825589
 }
