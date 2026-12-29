@@ -1,8 +1,26 @@
 {
-  "code": 88,
-  "name": "1.9.25",
-  "notes": "• One bar in the unfolded app drawer: Search and the tabs are one piece of glass, of the kind chosen for the inner icons. New folder, categories and settings are under its three dots.",
+  "code": 89,
+  "name": "1.9.26",
+  "notes": "• The search field on the cover is of glass: It is of the glass chosen under Colour, and the list ends behind it.\n• Glass for the chosen category: In the unfolded app drawer the white pill beside the categories is now of the same glass as the bar.",
   "changes": [
+    {
+      "code": 89,
+      "name": "1.9.26",
+      "items": [
+        [
+          "The search field on the cover is of glass",
+          "It is of the glass chosen under Colour, and the list ends behind it.",
+          "A külső kijelző keresője is üveg",
+          "Olyan üvegből van, amilyet a Szín alatt választottál, és a lista mögötte ér véget."
+        ],
+        [
+          "Glass for the chosen category",
+          "In the unfolded app drawer the white pill beside the categories is now of the same glass as the bar.",
+          "Üveg a kiválasztott kategórián",
+          "A kinyitott alkalmazásfiókban a kategóriák fehér kijelölése ugyanolyan üveg lett, mint az alsó sáv."
+        ]
+      ]
+    },
     {
       "code": 88,
       "name": "1.9.25",
@@ -1390,6 +1408,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-88.apk",
-  "size": 2888662
+  "file": "FoldLauncher-89.apk",
+  "size": 2889522
 }
