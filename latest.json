@@ -1,8 +1,26 @@
 {
-  "code": 50,
-  "name": "1.8.1",
-  "notes": "• New: status icons except on the home screen: On the cover screen they can be over apps and panels only. Settings > Taskbar > Status icons on the cover screen\n• Fixed: black strip over notifications and quick settings: On the cover screen the icons have no background there. If the phone shows its own ones, these make way for them\n• Fixed: app pairs: The two apps only opened one after the other. The launcher now checks that the screen is split, and if it is not, uses the phone's own split screen command. The same goes for Open in split screen\n• Fixed: dock missing after an update: Until the next return to the home screen",
+  "code": 51,
+  "name": "1.8.2",
+  "notes": "• Fixed: app pairs: In a new way, as One UI refused the earlier one. The launcher splits the screen itself, and each app opens in its half. Open in split screen works the same way\n• New: glass over the recent apps: The pinned taskbar is no longer black there",
   "changes": [
+    {
+      "code": 51,
+      "name": "1.8.2",
+      "items": [
+        [
+          "Fixed: app pairs",
+          "In a new way, as One UI refused the earlier one. The launcher splits the screen itself, and each app opens in its half. Open in split screen works the same way",
+          "Javítva: app párok",
+          "Új módon, mert a One UI az előzőt elutasította. A launcher maga osztja ketté a képernyőt, és mindkét app a saját felében nyílik meg. A Megnyitás osztott képernyőn is így működik"
+        ],
+        [
+          "New: glass over the recent apps",
+          "The pinned taskbar is no longer black there",
+          "Új: tejüveg a legutóbbi appok fölött",
+          "A rögzített tálca ott már nem fekete"
+        ]
+      ]
+    },
     {
       "code": 50,
       "name": "1.8.1",
@@ -598,6 +616,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-50.apk",
-  "size": 695393
+  "file": "FoldLauncher-51.apk",
+  "size": 693869
 }
