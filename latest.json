@@ -1,8 +1,26 @@
 {
-  "code": 66,
-  "name": "1.9.3",
-  "notes": "• A ring around the camera: The pill is black, so the camera is a part of it. The ring around it dances to music in the colours of the album, runs out with a timer, pulses in a call, and shows how far a way or a wash is\n• The pill shows the card you left on top: Swipe to the music, and the music stays in the pill. Only a new call goes before it\n• A nicer player: The card of the music has the album all over it and waves on the line, and the line can be pulled to another place. The player's own buttons are there, too, such as shuffle\n• SmartThings: A washing machine is called by its name and has a real icon\n• Fixed: After folding, the pill could have a wrong size until the phone was locked",
+  "code": 67,
+  "name": "1.9.4",
+  "notes": "• The ring fits the camera: On both screens the ring is now where the camera really is\n• SmartThings: The pill shows how much time a wash has left, if the notification tells it",
   "changes": [
+    {
+      "code": 67,
+      "name": "1.9.4",
+      "items": [
+        [
+          "The ring fits the camera",
+          "On both screens the ring is now where the camera really is",
+          "A gyűrű a kamerán ül",
+          "Mindkét kijelzőn oda került a gyűrű, ahol a kamera valóban van"
+        ],
+        [
+          "SmartThings",
+          "The pill shows how much time a wash has left, if the notification tells it",
+          "SmartThings",
+          "A pill a mosás hátralévő idejét mutatja, ha az értesítés megadja"
+        ]
+      ]
+    },
     {
       "code": 66,
       "name": "1.9.3",
@@ -952,6 +970,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-66.apk",
-  "size": 819145
+  "file": "FoldLauncher-67.apk",
+  "size": 820837
 }
