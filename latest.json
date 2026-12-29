@@ -1,8 +1,26 @@
 {
-  "code": 52,
-  "name": "1.8.3",
-  "notes": "• App pairs, once more: The launcher now waits until the first window is at rest, tries three ways to split the screen and remembers the one that worked\n• No background over the recent apps: The pinned taskbar blends into the screen there",
+  "code": 53,
+  "name": "1.8.4",
+  "notes": "• New: tip for the pinned taskbar: Hide the phone's own status icons with QuickStar. Once that is done, a switch removes the background over the recent apps. Settings > Taskbar\n• App pairs open faster: The launcher no longer waits longer than the phone needs",
   "changes": [
+    {
+      "code": 53,
+      "name": "1.8.4",
+      "items": [
+        [
+          "New: tip for the pinned taskbar",
+          "Hide the phone's own status icons with QuickStar. Once that is done, a switch removes the background over the recent apps. Settings > Taskbar",
+          "Új: tipp a rögzített tálcához",
+          "Rejtsd el a telefon saját állapotikonjait a QuickStarral. Ha megvan, egy kapcsolóval eltűnik a tálca háttere a legutóbbi appok fölött. Beállítások > Tálca"
+        ],
+        [
+          "App pairs open faster",
+          "The launcher no longer waits longer than the phone needs",
+          "Gyorsabban nyíló app párok",
+          "A launcher már nem vár tovább, mint amennyi a telefonnak kell"
+        ]
+      ]
+    },
     {
       "code": 52,
       "name": "1.8.3",
@@ -634,6 +652,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-52.apk",
-  "size": 698265
+  "file": "FoldLauncher-53.apk",
+  "size": 701253
 }
