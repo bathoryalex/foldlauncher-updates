@@ -1,8 +1,32 @@
 {
-  "code": 109,
-  "name": "1.9.46",
-  "notes": "• No more stutter on coming home: The home screen used to be built anew each time you came back to it, and it waited for the app that was just closing. That is why it stuttered at times and not at others. Now it only does so when something has changed, and it waits for no app. The app lists, and the change between home and app list, have less to do as well.",
+  "code": 110,
+  "name": "1.9.47",
+  "notes": "• The app list has the same glass icons as the home: Unfolded, clear icons in the app list were flat, dark pictures. Now they are the same glass as on the home, in the colours of your wallpaper.\n• Choose what the taskbar and the cards are made of: Settings, Taskbar, Look: the background of the taskbar on the home, and the cards that open from the pill, can each be liquid glass, frosted glass or flat. As they come, both follow what you chose for buttons and search. Music shows its album through the glass.\n• Categories can be icons only: The arrow below the categories hides their names, which leaves more room for apps, and it stays as you left it. The number of columns in the settings is now the one you really get: beside the categories only as many are offered as fit.",
   "changes": [
+    {
+      "code": 110,
+      "name": "1.9.47",
+      "items": [
+        [
+          "The app list has the same glass icons as the home",
+          "Unfolded, clear icons in the app list were flat, dark pictures. Now they are the same glass as on the home, in the colours of your wallpaper.",
+          "Az alkalmazáslistában is ugyanaz az üveg",
+          "Kinyitva az alkalmazáslista átlátszó ikonjai eddig lapos, sötét képek voltak. Mostantól ugyanolyan üvegből vannak, mint a kezdőképernyőn, a háttérképed színeivel."
+        ],
+        [
+          "Choose what the taskbar and the cards are made of",
+          "Settings, Taskbar, Look: the background of the taskbar on the home, and the cards that open from the pill, can each be liquid glass, frosted glass or flat. As they come, both follow what you chose for buttons and search. Music shows its album through the glass.",
+          "A tálca és a kártyák anyaga is választható",
+          "Beállítások, Tálca, Megjelenés: a tálca háttere a kezdőképernyőn és a kamera melletti jelzésből nyíló kártyák külön-külön lehetnek folyékony üveg, tejüveg vagy sima szín. Alapból mindkettő azt követi, amit a gomboknak és a keresőnek választottál. Zenénél az album látszik az üveg mögött."
+        ],
+        [
+          "Categories can be icons only",
+          "The arrow below the categories hides their names, which leaves more room for apps, and it stays as you left it. The number of columns in the settings is now the one you really get: beside the categories only as many are offered as fit.",
+          "A kategóriák ikonokká csukhatók",
+          "A kategóriák alatti nyíl elrejti a nevüket, így több hely marad az appoknak, és úgy marad, ahogy hagytad. A beállításokban megadott oszlopszám most már tényleg annyi, amennyit látsz: a kategóriák mellett csak annyi választható, amennyi elfér."
+        ]
+      ]
+    },
     {
       "code": 109,
       "name": "1.9.46",
@@ -1870,6 +1894,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-109.apk",
-  "size": 3073502
+  "file": "FoldLauncher-110.apk",
+  "size": 3082774
 }
