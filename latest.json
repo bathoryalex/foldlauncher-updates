@@ -1,8 +1,26 @@
 {
-  "code": 101,
-  "name": "1.9.38",
-  "notes": "• Fixed: icons under the taskbar: In the unfolded app list the icons fade away before the pinned taskbar again, instead of going on under it. This had been wrong since 1.9.33.\n• Fixed: thin lines in clear icons: Icons whose background changes its colour, such as BroadLink, no longer get dashed lines across their corners.\n• The wallpaper on the lock screen: If the cover's wallpaper goes from the lock screen without you turning it off, a notification tells you, and one tap leads back to it. A drawing fault can no longer make Android take it away.",
+  "code": 102,
+  "name": "1.9.39",
+  "notes": "• Real liquid glass: Menus, settings, bars, buttons and clear icons are thick pieces now. Their round rim draws in the picture around them and catches the light, and the middle is clearer. Frosted glass stays flat and soft.\n• Fixed: coloured teeth at the edge of menus: On a picture with much detail there were small coloured stripes along the edge.",
   "changes": [
+    {
+      "code": 102,
+      "name": "1.9.39",
+      "items": [
+        [
+          "Real liquid glass",
+          "Menus, settings, bars, buttons and clear icons are thick pieces now. Their round rim draws in the picture around them and catches the light, and the middle is clearer. Frosted glass stays flat and soft.",
+          "Igazi liquid glass",
+          "A menük, a beállítások, a sávok, a gombok és az átlátszó ikonok most vastag üvegből vannak. A gömbölyű peremük behúzza a körülöttük lévő képet és megfogja a fényt, a közepük pedig tisztább. A matt üveg lapos és lágy maradt."
+        ],
+        [
+          "Fixed: coloured teeth at the edge of menus",
+          "On a picture with much detail there were small coloured stripes along the edge.",
+          "Javítva: színes recék a menük szélén",
+          "Részletgazdag háttérképen apró színes csíkok látszottak a szélük mentén."
+        ]
+      ]
+    },
     {
       "code": 101,
       "name": "1.9.38",
@@ -1654,6 +1672,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-101.apk",
-  "size": 2984198
+  "file": "FoldLauncher-102.apk",
+  "size": 2987090
 }
