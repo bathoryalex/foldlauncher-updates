@@ -1,8 +1,20 @@
 {
-  "code": 96,
-  "name": "1.9.33",
-  "notes": "• New liquid glass: Drawn anew: soft and calm inside, the edge bends the picture and splits it into colours, the frame is a hairline of light, and a soft shadow lifts it off the picture. For clear icons, buttons, search, tabs and the dock.\n• One look for buttons and search: Settings > Icons and apps > Buttons and search: liquid glass, frosted glass, or flat in a colour you choose. It counts for both screens.\n• Glass bars, menus and settings: With liquid glass, search, tabs and the dock have a thick rim that takes on the colours of the picture, and the chosen tab is a dark pill. The long-press menu and these settings are of glass too, before your wallpaper.",
+  "code": 97,
+  "name": "1.9.34",
+  "notes": "• Glass over notifications and quick settings: Experimental, with liquid glass only: the phone's own buttons and notifications get a glass rim. Touches go through it. Turn it on in Settings > Icons and apps. If a rim is not where it should be, send the test log.",
   "changes": [
+    {
+      "code": 97,
+      "name": "1.9.34",
+      "items": [
+        [
+          "Glass over notifications and quick settings",
+          "Experimental, with liquid glass only: the phone's own buttons and notifications get a glass rim. Touches go through it. Turn it on in Settings > Icons and apps. If a rim is not where it should be, send the test log.",
+          "Üveg az értesítéseken és a vezérlőközponton",
+          "Kísérleti, csak folyékony üvegnél: a telefon saját gombjai és értesítései üvegperemet kapnak. Az érintés átmegy rajta. Bekapcsolás: Beállítások > Ikonok és alkalmazások. Ha egy perem nincs a helyén, küldd el a tesztnaplót."
+        ]
+      ]
+    },
     {
       "code": 96,
       "name": "1.9.33",
@@ -1558,6 +1570,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-96.apk",
-  "size": 2972962
+  "file": "FoldLauncher-97.apk",
+  "size": 2984406
 }
