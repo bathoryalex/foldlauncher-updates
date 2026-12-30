@@ -1,8 +1,32 @@
 {
-  "code": 118,
-  "name": "1.9.55",
-  "notes": "• Choosing widgets: The list is gone. All widgets are now in one sheet with a search field and a picture of each. Tap one to add it, or unfolded hold it and drag it to where you want it.\n• Resizing by pulling: Hold a widget and choose Resize, then pull the frame at its edges. Icons in the way move aside. On the cover screen you pull its lower edge.\n• Widgets of the launcher: Weather, calendar, next events, player, the phone's battery, storage and memory, a clock with hands and a note. They all look alike, and show more the larger you make them.\n• Other widgets in the same look: Widgets of other apps get the same card, and their text and icons fit it. Hold one and choose Widget look to have it in one colour or as it came. For all of them: Settings, Appearance.\n• Better rain on the clock: The water now runs down the strokes of the digits in streams and drips from their edges.",
+  "code": 119,
+  "name": "1.9.56",
+  "notes": "• Widgets get the room they need: Some apps ask for less room than their widget takes, so its edges were cut off. The size shown is now the real one, and a new widget grows until all of it fits. If you make it smaller than that, all of it is shown smaller.\n• Glass on more widgets: A widget that draws a smaller card of its own in the middle of its place now loses that too, and stands on the launcher's card.\n• The widget deck turns like the pill cards: Pull the top widget down: it tilts, slides off, and goes to the bottom of the deck while the next one comes up. Pull up to bring the last one back.",
   "changes": [
+    {
+      "code": 119,
+      "name": "1.9.56",
+      "items": [
+        [
+          "Widgets get the room they need",
+          "Some apps ask for less room than their widget takes, so its edges were cut off. The size shown is now the real one, and a new widget grows until all of it fits. If you make it smaller than that, all of it is shown smaller.",
+          "A widget akkora, amekkora kell",
+          "Néhány app kisebb helyet kér, mint amennyi a widgetjének kell, ezért a széle le volt vágva. Most a valódi méretet látod, és az új widget akkorára nő, hogy minden elférjen. Ha ennél kisebbre húzod, az egész kisebben látszik."
+        ],
+        [
+          "Glass on more widgets",
+          "A widget that draws a smaller card of its own in the middle of its place now loses that too, and stands on the launcher's card.",
+          "Több widgetre megy rá az üveg",
+          "Ha egy widget saját, kisebb kártyát rajzol a helye közepére, most az is eltűnik, és a launcher kártyáján áll."
+        ],
+        [
+          "The widget deck turns like the pill cards",
+          "Pull the top widget down: it tilts, slides off, and goes to the bottom of the deck while the next one comes up. Pull up to bring the last one back.",
+          "A widgetpakli úgy lapoz, mint a pill kártyái",
+          "Húzd le a felső widgetet: megbillen, lecsúszik, és a pakli aljára kerül, közben feljön a következő. Felfelé húzva az előző visszajön."
+        ]
+      ]
+    },
     {
       "code": 118,
       "name": "1.9.55",
@@ -2092,6 +2116,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-118.apk",
-  "size": 3289474
+  "file": "FoldLauncher-119.apk",
+  "size": 3297038
 }
