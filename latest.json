@@ -1,8 +1,86 @@
 {
-  "code": 106,
-  "name": "1.9.43",
-  "notes": "• The switch glows green: With liquid glass its light is green on the right while on, and amber on the left while off. On its way it rises, leans over and changes its colour.\n• Menus show what is behind them: In the app list of the inner screen a menu is as dark as the list, and icons bend at its edge. The bright wallpaper no longer shines through.\n• Glass on the cover's app list: Rows bend in the search field, the tabs and the round button as they pass behind them.\n• No black bar over the settings: Where the settings are of glass, the taskbar and the status icons of the cover have no background.",
+  "code": 107,
+  "name": "1.9.44",
+  "notes": "• The cover's lock screen, unfolded too: Unfolded, the settings now tell whether the cover's lock screen has your wallpaper, and that you change it folded. Before, they showed the switch of the inner screen. You are also no longer told that the wallpaper is gone just because the phone is open.\n• Plain titles in the settings: The titles have no frame of glass any more, the rows fade out below them, and the list is called Launcher settings.\n• The cover's app list opens without a hitch: It comes from the letters on the home, and goes back there, more smoothly. The wallpaper is no longer blurred anew for each frame, and the rows stay ready.\n• One bar at the bottom, outside as well: The cover's app list has the bar of the inner one: search, and Personal and Work. The round button is on the home only.\n• A house instead of the star: It leads back to the home in the letters. Favourites are now called home screen apps everywhere.\n• What the launcher uses: Under Language and system you see how many percent of the processor, memory, battery and storage it takes, with charts for the last 24 hours, 7 or 30 days. Slide over a chart to read a value. It is recorded from now on, only on the phone.\n• Choose the shape of the icons: In the icon style: squircle as before, circle or rounded square. The cover and the inner screen can differ, and folders and clear icons follow.\n• Weather for a town of your choice: In the agenda's settings, or above the hours in the agenda itself. Then the phone is no longer asked where it is. You can also keep it as it was, for where you are.\n• The agenda and the sheets of the cover are of glass too: They follow the choice for buttons and search: liquid glass, frosted glass or flat in your colour.\n• A clock and depth on the inner screen as well: If you want it: under Inner screen, or by holding the home, choose Wallpaper and clock. It has its own photo, clock, colours, cut-out and depth, whatever the cover looks like. The clock is on the first page, or on all of them, and pale squares show where your apps are while you place it. It can go on the inner lock screen too.\n• The dock is of the chosen glass too: With the taskbar pinned at the top it had a pane of its own that never changed. Now it is liquid, frosted or flat like the rest. The switch for it is on the page of the inner screen.\n• Fixed: the bar of the app list slipped: When you pulled the list beyond its end, its glass was stretched along and stayed out of place behind the search and the tabs.",
   "changes": [
+    {
+      "code": 107,
+      "name": "1.9.44",
+      "items": [
+        [
+          "The cover's lock screen, unfolded too",
+          "Unfolded, the settings now tell whether the cover's lock screen has your wallpaper, and that you change it folded. Before, they showed the switch of the inner screen. You are also no longer told that the wallpaper is gone just because the phone is open.",
+          "A külső zárolási képernyő kinyitva is",
+          "Kinyitva a beállítások most azt mutatják, hogy a külső zárolási képernyőn ott van-e a háttérképed, és hogy változtatni csukva lehet. Eddig a belső kijelző kapcsolója látszott. Az sem jelenik meg többé, hogy eltűnt a háttérkép, csak azért, mert nyitva van a telefon."
+        ],
+        [
+          "Plain titles in the settings",
+          "The titles have no frame of glass any more, the rows fade out below them, and the list is called Launcher settings.",
+          "Egyszerű címek a beállításokban",
+          "A címek körül nincs többé üvegkeret, a sorok alattuk elhalványulnak, és a lista címe Launcher beállításai."
+        ],
+        [
+          "The cover's app list opens without a hitch",
+          "It comes from the letters on the home, and goes back there, more smoothly. The wallpaper is no longer blurred anew for each frame, and the rows stay ready.",
+          "Akadás nélkül nyílik a külső alkalmazáslista",
+          "Simábban jön elő, ha a kezdőképernyőn a betűkre csúsztatsz, és simábban tér vissza onnan. A háttérkép nem homályosodik újra minden képkockánál, a sorok pedig készen maradnak."
+        ],
+        [
+          "One bar at the bottom, outside as well",
+          "The cover's app list has the bar of the inner one: search, and Personal and Work. The round button is on the home only.",
+          "Egy sáv alul, kívül is",
+          "A külső alkalmazáslistában ugyanolyan sáv van, mint belül: kereső, mellette a Személyes–Munka váltó. A kerek gomb csak a kezdőképernyőn van."
+        ],
+        [
+          "A house instead of the star",
+          "It leads back to the home in the letters. Favourites are now called home screen apps everywhere.",
+          "Házikó a csillag helyett",
+          "A betűk között ez vezet vissza a kezdőképernyőre. A kedvencek neve mindenhol a kezdőképernyő alkalmazásai lett."
+        ],
+        [
+          "What the launcher uses",
+          "Under Language and system you see how many percent of the processor, memory, battery and storage it takes, with charts for the last 24 hours, 7 or 30 days. Slide over a chart to read a value. It is recorded from now on, only on the phone.",
+          "A launcher erőforrásai",
+          "A Nyelv és rendszer alatt százalékban látod, mennyit visz a processzorból, a memóriából, az akkumulátorból és a tárhelyből, grafikonnal az elmúlt 24 órára, 7 vagy 30 napra. Húzd végig az ujjad a grafikonon, és leolvashatod az értékeket. Mostantól gyűlik, és csak a telefonon marad."
+        ],
+        [
+          "Choose the shape of the icons",
+          "In the icon style: squircle as before, circle or rounded square. The cover and the inner screen can differ, and folders and clear icons follow.",
+          "Választható ikonforma",
+          "Az ikonstílusnál: squircle, mint eddig, kör vagy lekerekített négyzet. Kívül és belül más is lehet, és a mappák meg az átlátszó ikonok is követik."
+        ],
+        [
+          "Weather for a town of your choice",
+          "In the agenda's settings, or above the hours in the agenda itself. Then the phone is no longer asked where it is. You can also keep it as it was, for where you are.",
+          "Időjárás választott településre",
+          "Az agenda beállításainál, vagy magában az agendában az órák fölött választhatod ki. Ilyenkor a telefon többé nem kérdezi le, hol vagy. Maradhat úgy is, mint eddig: ahol éppen vagy."
+        ],
+        [
+          "The agenda and the sheets of the cover are of glass too",
+          "They follow the choice for buttons and search: liquid glass, frosted glass or flat in your colour.",
+          "Az agenda és a külső lapok is üvegből",
+          "Követik a gombokra és a keresőre beállított kinézetet: folyékony üveg, matt üveg vagy sima, a választott színnel."
+        ],
+        [
+          "A clock and depth on the inner screen as well",
+          "If you want it: under Inner screen, or by holding the home, choose Wallpaper and clock. It has its own photo, clock, colours, cut-out and depth, whatever the cover looks like. The clock is on the first page, or on all of them, and pale squares show where your apps are while you place it. It can go on the inner lock screen too.",
+          "Óra és mélység a belső kijelzőn is",
+          "Ha szeretnéd: a Belső kijelző oldalon, vagy a kezdőképernyőt nyomva tartva a Háttérkép és óra pontnál. Saját fotója, órája, színei, kivágása és mélysége van, akármilyen a külső. Az óra az első oldalon van, vagy mindegyiken, és elhelyezés közben halvány négyzetek mutatják, hol vannak az alkalmazásaid. A belső zárolási képernyőre is kitehető."
+        ],
+        [
+          "The dock is of the chosen glass too",
+          "With the taskbar pinned at the top it had a pane of its own that never changed. Now it is liquid, frosted or flat like the rest. The switch for it is on the page of the inner screen.",
+          "A dokk is a választott üvegből van",
+          "Ha a tálca felül volt rögzítve, a dokknak saját, változatlan háttere volt. Most az is folyékony, matt vagy sima, mint a többi. A belső kijelző beállításainál kapcsolhatod ki."
+        ],
+        [
+          "Fixed: the bar of the app list slipped",
+          "When you pulled the list beyond its end, its glass was stretched along and stayed out of place behind the search and the tabs.",
+          "Javítva: elcsúszott az alkalmazáslista sávja",
+          "Ha túlhúztad a listát a végén, vele nyúlt az üveg is, és elcsúszva maradt a kereső és a váltó mögött."
+        ]
+      ]
+    },
     {
       "code": 106,
       "name": "1.9.43",
@@ -1768,6 +1846,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-106.apk",
-  "size": 3015242
+  "file": "FoldLauncher-107.apk",
+  "size": 3063458
 }
