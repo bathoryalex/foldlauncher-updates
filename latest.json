@@ -1,8 +1,32 @@
 {
-  "code": 94,
-  "name": "1.9.31",
-  "notes": "• The clock on the always-on display: With the cover's wallpaper on the lock screen, its clock now stays when you lock the phone with the button, and goes on every minute.",
+  "code": 95,
+  "name": "1.9.32",
+  "notes": "• Night clock on the charger: Put the folded, locked phone on its charger, and the night clock comes by itself. A tap closes it, and the phone is still locked. Choose the charger in Settings > Cover screen > Night clock on the charger.\n• The night clock wanders: Time and alarm move a little further every minute, so that nothing burns into the screen.\n• Tip: hide Samsung's own clock: Settings > Cover screen says how to take it off the lock screen, so that only the clock in the wallpaper is left.",
   "changes": [
+    {
+      "code": 95,
+      "name": "1.9.32",
+      "items": [
+        [
+          "Night clock on the charger",
+          "Put the folded, locked phone on its charger, and the night clock comes by itself. A tap closes it, and the phone is still locked. Choose the charger in Settings > Cover screen > Night clock on the charger.",
+          "Éjjeli óra töltőn",
+          "Tedd az összecsukott, lezárt telefont a töltőre, és magától megjelenik az éjjeli óra. Koppintásra bezárul, és a telefon zárolva marad. A töltő itt választható: Beállítások > Külső kijelző > Éjjeli óra töltőn."
+        ],
+        [
+          "The night clock wanders",
+          "Time and alarm move a little further every minute, so that nothing burns into the screen.",
+          "Az éjjeli óra vándorol",
+          "Az idő és az ébresztő percenként kicsit odébb megy, hogy semmi ne égjen be a kijelzőbe."
+        ],
+        [
+          "Tip: hide Samsung's own clock",
+          "Settings > Cover screen says how to take it off the lock screen, so that only the clock in the wallpaper is left.",
+          "Tipp: a Samsung órájának elrejtése",
+          "A Beállítások > Külső kijelző leírja, hogyan veheted le a zárolási képernyőről, hogy csak a háttérben lévő óra maradjon."
+        ]
+      ]
+    },
     {
       "code": 94,
       "name": "1.9.31",
@@ -1510,6 +1534,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-94.apk",
-  "size": 2960698
+  "file": "FoldLauncher-95.apk",
+  "size": 2968166
 }
