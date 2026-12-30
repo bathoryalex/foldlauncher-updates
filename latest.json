@@ -1,8 +1,38 @@
 {
-  "code": 110,
-  "name": "1.9.47",
-  "notes": "• The app list has the same glass icons as the home: Unfolded, clear icons in the app list were flat, dark pictures. Now they are the same glass as on the home, in the colours of your wallpaper.\n• Choose what the taskbar and the cards are made of: Settings, Taskbar, Look: the background of the taskbar on the home, and the cards that open from the pill, can each be liquid glass, frosted glass or flat. As they come, both follow what you chose for buttons and search. Music shows its album through the glass.\n• Categories can be icons only: The arrow below the categories hides their names, which leaves more room for apps, and it stays as you left it. The number of columns in the settings is now the one you really get: beside the categories only as many are offered as fit.",
+  "code": 111,
+  "name": "1.9.48",
+  "notes": "• The app list has a blurred background: Unfolded, your wallpaper behind the app list is now blurred, like on the cover screen. Search and the glass icons blend in better, and the bar at the top continues the same background.\n• The taskbar has the same glass icons: Clear icons, app pairs and round buttons on the taskbar are now the same glass as on the home and in the app list, also over apps.\n• The pill no longer sticks out of the glass taskbar: With liquid glass, the taskbar on the home is a little higher, so that its rim runs below the camera and the pill.\n• The look of the taskbar is under Appearance too: What the taskbar and the cards of ongoing activities are made of can now also be set in Settings, Appearance.",
   "changes": [
+    {
+      "code": 111,
+      "name": "1.9.48",
+      "items": [
+        [
+          "The app list has a blurred background",
+          "Unfolded, your wallpaper behind the app list is now blurred, like on the cover screen. Search and the glass icons blend in better, and the bar at the top continues the same background.",
+          "Elmosott háttér az alkalmazáslistában",
+          "Kinyitva az alkalmazáslista mögött mostantól elmosott a háttérképed, mint a külső kijelzőn. A kereső és az üvegikonok jobban belesimulnak, és a felső tálca is ugyanezt a hátteret folytatja."
+        ],
+        [
+          "The taskbar has the same glass icons",
+          "Clear icons, app pairs and round buttons on the taskbar are now the same glass as on the home and in the app list, also over apps.",
+          "A tálcán is ugyanazok az üvegikonok",
+          "A tálca átlátszó ikonjai, az apppárok és a kerek gombok mostantól ugyanolyan üvegből vannak, mint a kezdőképernyőn és az alkalmazáslistában, appok fölött is."
+        ],
+        [
+          "The pill no longer sticks out of the glass taskbar",
+          "With liquid glass, the taskbar on the home is a little higher, so that its rim runs below the camera and the pill.",
+          "A jelzés már nem lóg ki az üvegtálcából",
+          "Folyékony üvegnél a tálca a kezdőképernyőn kicsit magasabb, így a pereme a kamera és a mellette lévő jelzés alatt fut."
+        ],
+        [
+          "The look of the taskbar is under Appearance too",
+          "What the taskbar and the cards of ongoing activities are made of can now also be set in Settings, Appearance.",
+          "A tálca kinézete a Megjelenésnél is ott van",
+          "A tálca hátterét és a folyamatban lévő dolgok kártyáit mostantól a Beállítások, Megjelenés oldalon is beállíthatod."
+        ]
+      ]
+    },
     {
       "code": 110,
       "name": "1.9.47",
@@ -1894,6 +1924,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-110.apk",
-  "size": 3082774
+  "file": "FoldLauncher-111.apk",
+  "size": 3088334
 }
