@@ -1,8 +1,20 @@
 {
-  "code": 107,
-  "name": "1.9.44",
-  "notes": "• The cover's lock screen, unfolded too: Unfolded, the settings now tell whether the cover's lock screen has your wallpaper, and that you change it folded. Before, they showed the switch of the inner screen. You are also no longer told that the wallpaper is gone just because the phone is open.\n• Plain titles in the settings: The titles have no frame of glass any more, the rows fade out below them, and the list is called Launcher settings.\n• The cover's app list opens without a hitch: It comes from the letters on the home, and goes back there, more smoothly. The wallpaper is no longer blurred anew for each frame, and the rows stay ready.\n• One bar at the bottom, outside as well: The cover's app list has the bar of the inner one: search, and Personal and Work. The round button is on the home only.\n• A house instead of the star: It leads back to the home in the letters. Favourites are now called home screen apps everywhere.\n• What the launcher uses: Under Language and system you see how many percent of the processor, memory, battery and storage it takes, with charts for the last 24 hours, 7 or 30 days. Slide over a chart to read a value. It is recorded from now on, only on the phone.\n• Choose the shape of the icons: In the icon style: squircle as before, circle or rounded square. The cover and the inner screen can differ, and folders and clear icons follow.\n• Weather for a town of your choice: In the agenda's settings, or above the hours in the agenda itself. Then the phone is no longer asked where it is. You can also keep it as it was, for where you are.\n• The agenda and the sheets of the cover are of glass too: They follow the choice for buttons and search: liquid glass, frosted glass or flat in your colour.\n• A clock and depth on the inner screen as well: If you want it: under Inner screen, or by holding the home, choose Wallpaper and clock. It has its own photo, clock, colours, cut-out and depth, whatever the cover looks like. The clock is on the first page, or on all of them, and pale squares show where your apps are while you place it. It can go on the inner lock screen too.\n• The dock is of the chosen glass too: With the taskbar pinned at the top it had a pane of its own that never changed. Now it is liquid, frosted or flat like the rest. The switch for it is on the page of the inner screen.\n• Fixed: the bar of the app list slipped: When you pulled the list beyond its end, its glass was stretched along and stayed out of place behind the search and the tabs.",
+  "code": 108,
+  "name": "1.9.45",
+  "notes": "• The night clock locks the phone: When you stand the phone on its side and say yes to the night clock, the phone is locked first. Closing the clock then asks for your fingerprint or PIN, as it already did on the charger. The screen goes dark for a moment while it locks. It needs the accessibility service, and can be turned off under Cover screen.",
   "changes": [
+    {
+      "code": 108,
+      "name": "1.9.45",
+      "items": [
+        [
+          "The night clock locks the phone",
+          "When you stand the phone on its side and say yes to the night clock, the phone is locked first. Closing the clock then asks for your fingerprint or PIN, as it already did on the charger. The screen goes dark for a moment while it locks. It needs the accessibility service, and can be turned off under Cover screen.",
+          "Az éjjeli óra zárolja a telefont",
+          "Ha az oldalára állítod a telefont, és igent mondasz az éjjeli órára, a telefon előbb lezár. Az óra bezárása után így ujjlenyomatot vagy PIN-t kér, ahogy a töltőn már eddig is. Zárolás közben a képernyő egy pillanatra elsötétül. Kell hozzá a kisegítő szolgáltatás, és a Külső kijelző oldalon kikapcsolható."
+        ]
+      ]
+    },
     {
       "code": 107,
       "name": "1.9.44",
@@ -1846,6 +1858,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-107.apk",
-  "size": 3063458
+  "file": "FoldLauncher-108.apk",
+  "size": 3066090
 }
