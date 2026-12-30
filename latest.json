@@ -1,8 +1,38 @@
 {
-  "code": 97,
-  "name": "1.9.34",
-  "notes": "• Glass over notifications and quick settings: Experimental, with liquid glass only: the phone's own buttons and notifications get a glass rim. Touches go through it. Turn it on in Settings > Icons and apps. If a rim is not where it should be, send the test log.",
+  "code": 98,
+  "name": "1.9.35",
+  "notes": "• Clearer liquid glass: The picture is sharp in the middle of icons and buttons and bends only at their edge. Two fine lines show how thick the glass is, and light falls out below. Frosted glass is calm inside, with a clear edge.\n• Settings on glass: Flat, evenly blurred panes with a fine edge, faint lines and switches without a colour of their own.\n• Flowing tabs: What marks Personal, Work or a category flows to the next one like a drop.\n• Glass over notifications and quick settings: Faster, thinner and in the right place: it goes at once when something moves, round buttons have a round edge, and signs without a shape have none.",
   "changes": [
+    {
+      "code": 98,
+      "name": "1.9.35",
+      "items": [
+        [
+          "Clearer liquid glass",
+          "The picture is sharp in the middle of icons and buttons and bends only at their edge. Two fine lines show how thick the glass is, and light falls out below. Frosted glass is calm inside, with a clear edge.",
+          "Tisztább folyékony üveg",
+          "Az ikonok és gombok közepén éles a kép, és csak a szélükön hajlik meg. Két finom vonal mutatja az üveg vastagságát, alatta fény szűrődik ki. A matt üveg belül nyugodt, a széle tiszta."
+        ],
+        [
+          "Settings on glass",
+          "Flat, evenly blurred panes with a fine edge, faint lines and switches without a colour of their own.",
+          "Beállítások üvegen",
+          "Sík, simán elmosott lapok finom szegéllyel, halvány vonalakkal és színtelen kapcsolókkal."
+        ],
+        [
+          "Flowing tabs",
+          "What marks Personal, Work or a category flows to the next one like a drop.",
+          "Folyékony fülek",
+          "A Személyes, a Munka és a kategóriák kijelölése cseppként folyik át a következőre."
+        ],
+        [
+          "Glass over notifications and quick settings",
+          "Faster, thinner and in the right place: it goes at once when something moves, round buttons have a round edge, and signs without a shape have none.",
+          "Üveg az értesítéseken és a vezérlőközponton",
+          "Gyorsabb, vékonyabb és a helyén van: azonnal eltűnik, ha valami mozdul, a kerek gombok pereme is kerek, és az alak nélküli jelek nem kapnak üveget."
+        ]
+      ]
+    },
     {
       "code": 97,
       "name": "1.9.34",
@@ -1570,6 +1600,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-97.apk",
-  "size": 2984406
+  "file": "FoldLauncher-98.apk",
+  "size": 2994814
 }
