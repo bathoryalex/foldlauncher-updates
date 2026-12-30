@@ -1,8 +1,26 @@
 {
-  "code": 102,
-  "name": "1.9.39",
-  "notes": "• Real liquid glass: Menus, settings, bars, buttons and clear icons are thick pieces now. Their round rim draws in the picture around them and catches the light, and the middle is clearer. Frosted glass stays flat and soft.\n• Fixed: coloured teeth at the edge of menus: On a picture with much detail there were small coloured stripes along the edge.",
+  "code": 103,
+  "name": "1.9.40",
+  "notes": "• The clock really stands in the water: Waves lap at the digits, and the surface mirrors them, broken by the waves of your own picture. It also works where rocks under water lie in front of the clock.\n• More depth when you lean the phone back: Up and down the picture now moves further, most with the depth set to Strong. What comes out from behind the water fits better.",
   "changes": [
+    {
+      "code": 103,
+      "name": "1.9.40",
+      "items": [
+        [
+          "The clock really stands in the water",
+          "Waves lap at the digits, and the surface mirrors them, broken by the waves of your own picture. It also works where rocks under water lie in front of the clock.",
+          "Az óra tényleg a vízben áll",
+          "Hullámok nyaldossák a számokat, és a felszín visszatükrözi őket, a saját képed hullámain megtörve. Akkor is működik, ha a víz alatt sziklák vannak az óra előtt."
+        ],
+        [
+          "More depth when you lean the phone back",
+          "Up and down the picture now moves further, most with the depth set to Strong. What comes out from behind the water fits better.",
+          "Nagyobb mélység, ha hátradöntöd a telefont",
+          "Fel és le most többet mozdul a kép, a legtöbbet erős mélységnél. Ami a víz mögül előbukkan, jobban illeszkedik."
+        ]
+      ]
+    },
     {
       "code": 102,
       "name": "1.9.39",
@@ -1672,6 +1690,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-102.apk",
-  "size": 2987090
+  "file": "FoldLauncher-103.apk",
+  "size": 2995274
 }
