@@ -1,8 +1,32 @@
 {
-  "code": 95,
-  "name": "1.9.32",
-  "notes": "• Night clock on the charger: Put the folded, locked phone on its charger, and the night clock comes by itself. A tap closes it, and the phone is still locked. Choose the charger in Settings > Cover screen > Night clock on the charger.\n• The night clock wanders: Time and alarm move a little further every minute, so that nothing burns into the screen.\n• Tip: hide Samsung's own clock: Settings > Cover screen says how to take it off the lock screen, so that only the clock in the wallpaper is left.",
+  "code": 96,
+  "name": "1.9.33",
+  "notes": "• New liquid glass: Drawn anew: soft and calm inside, the edge bends the picture and splits it into colours, the frame is a hairline of light, and a soft shadow lifts it off the picture. For clear icons, buttons, search, tabs and the dock.\n• One look for buttons and search: Settings > Icons and apps > Buttons and search: liquid glass, frosted glass, or flat in a colour you choose. It counts for both screens.\n• Glass bars, menus and settings: With liquid glass, search, tabs and the dock have a thick rim that takes on the colours of the picture, and the chosen tab is a dark pill. The long-press menu and these settings are of glass too, before your wallpaper.",
   "changes": [
+    {
+      "code": 96,
+      "name": "1.9.33",
+      "items": [
+        [
+          "New liquid glass",
+          "Drawn anew: soft and calm inside, the edge bends the picture and splits it into colours, the frame is a hairline of light, and a soft shadow lifts it off the picture. For clear icons, buttons, search, tabs and the dock.",
+          "Új folyékony üveg",
+          "Teljesen újrarajzolva: belül lágy és nyugodt, a széle meghajlítja és színekre bontja a képet, a kerete hajszálvékony fény, és puha árnyék emeli el a háttértől. Az átlátszó ikonokon, a gombokon, a keresőn, a füleken és a dokkon."
+        ],
+        [
+          "One look for buttons and search",
+          "Settings > Icons and apps > Buttons and search: liquid glass, frosted glass, or flat in a colour you choose. It counts for both screens.",
+          "Egységes gombok és kereső",
+          "Beállítások > Ikonok és alkalmazások > Gombok és kereső: folyékony üveg, matt üveg vagy sima szín, amelyet te választasz. Mindkét kijelzőre érvényes."
+        ],
+        [
+          "Glass bars, menus and settings",
+          "With liquid glass, search, tabs and the dock have a thick rim that takes on the colours of the picture, and the chosen tab is a dark pill. The long-press menu and these settings are of glass too, before your wallpaper.",
+          "Üvegsávok, menük és beállítások",
+          "Folyékony üvegnél a keresőnek, a füleknek és a dokknak vastag pereme van, amely átveszi a kép színeit, a kiválasztott fül pedig sötét pirula. A hosszú nyomás menüje és ez a beállításoldal is üvegből van, a háttérképed előtt."
+        ]
+      ]
+    },
     {
       "code": 95,
       "name": "1.9.32",
@@ -1534,6 +1558,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-95.apk",
-  "size": 2968166
+  "file": "FoldLauncher-96.apk",
+  "size": 2972962
 }
