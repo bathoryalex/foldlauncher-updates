@@ -1,8 +1,20 @@
 {
-  "code": 103,
-  "name": "1.9.40",
-  "notes": "• The clock really stands in the water: Waves lap at the digits, and the surface mirrors them, broken by the waves of your own picture. It also works where rocks under water lie in front of the clock.\n• More depth when you lean the phone back: Up and down the picture now moves further, most with the depth set to Strong. What comes out from behind the water fits better.",
+  "code": 104,
+  "name": "1.9.41",
+  "notes": "• A switch of its own for the reflection: In the clock editor you can now have the clock mirrored on the water without it breaking below the surface, or the other way round.",
   "changes": [
+    {
+      "code": 104,
+      "name": "1.9.41",
+      "items": [
+        [
+          "A switch of its own for the reflection",
+          "In the clock editor you can now have the clock mirrored on the water without it breaking below the surface, or the other way round.",
+          "Külön kapcsoló a tükröződésnek",
+          "Az óra szerkesztőjében mostantól külön kapcsolható, hogy az óra tükröződjön a vízen, és hogy megtörjön a víz alatt."
+        ]
+      ]
+    },
     {
       "code": 103,
       "name": "1.9.40",
@@ -1690,6 +1702,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-103.apk",
-  "size": 2995274
+  "file": "FoldLauncher-104.apk",
+  "size": 2995982
 }
