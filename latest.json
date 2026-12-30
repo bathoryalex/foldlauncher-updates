@@ -1,8 +1,26 @@
 {
-  "code": 114,
-  "name": "1.9.51",
-  "notes": "• A screen recorder of its own: Hold the taskbar's screenshot button and Android asks at once whether to start, without the quick settings opening. The same button ends it, or the card beside the camera. The film goes into the gallery, under Screen recordings. Its sound can be chosen in the taskbar settings.",
+  "code": 115,
+  "name": "1.9.52",
+  "notes": "• Clear and tinted icons show what is drawn on them: Letters, faces and shapes inside an icon no longer run into one white patch. Light parts are bright and dark ones see-through, and where an app's own one-colour icon leaves the drawing out, the launcher makes a better one.\n• Fixed: the taskbar flashed while swiping between apps: Between two apps the wallpaper's colours lit up in the pinned taskbar for a moment. Now it stays black on a quick swipe, and turns clear without colours on a longer one.",
   "changes": [
+    {
+      "code": 115,
+      "name": "1.9.52",
+      "items": [
+        [
+          "Clear and tinted icons show what is drawn on them",
+          "Letters, faces and shapes inside an icon no longer run into one white patch. Light parts are bright and dark ones see-through, and where an app's own one-colour icon leaves the drawing out, the launcher makes a better one.",
+          "Az átlátszó és színezett ikonokon látszik a rajz",
+          "Az ikonok betűi, arcai és formái már nem folynak össze egy fehér folttá. A világos rész fényes, a sötét áttetsző, és ha egy app saját egyszínű ikonjáról hiányzik a rajz, a launcher készít helyette jobbat."
+        ],
+        [
+          "Fixed: the taskbar flashed while swiping between apps",
+          "Between two apps the wallpaper's colours lit up in the pinned taskbar for a moment. Now it stays black on a quick swipe, and turns clear without colours on a longer one.",
+          "Javítva: a tálca felvillant az appok közti váltáskor",
+          "Két app között egy pillanatra a háttérkép színei villantak fel a rögzített tálcán. Most gyors váltásnál fekete marad, lassabbnál pedig színek nélkül válik átlátszóvá."
+        ]
+      ]
+    },
     {
       "code": 114,
       "name": "1.9.51",
@@ -1996,6 +2014,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-114.apk",
-  "size": 3158394
+  "file": "FoldLauncher-115.apk",
+  "size": 3161194
 }
