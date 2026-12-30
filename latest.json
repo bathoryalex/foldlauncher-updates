@@ -1,8 +1,26 @@
 {
-  "code": 115,
-  "name": "1.9.52",
-  "notes": "• Clear and tinted icons show what is drawn on them: Letters, faces and shapes inside an icon no longer run into one white patch. Light parts are bright and dark ones see-through, and where an app's own one-colour icon leaves the drawing out, the launcher makes a better one.\n• Fixed: the taskbar flashed while swiping between apps: Between two apps the wallpaper's colours lit up in the pinned taskbar for a moment. Now it stays black on a quick swipe, and turns clear without colours on a longer one.",
+  "code": 116,
+  "name": "1.9.53",
+  "notes": "• Themes for the inner screen: Save the inner screen's wallpaper with its depth, clock and icon style, and change between the saved looks with a tap, as on the cover screen. Hold a free place on the home, or see Settings, Inner screen. The look you had before is kept.\n• Recorder: countdown, pause, no taskbar: The recorder counts 3, 2, 1 before it begins. Hold the button while it records for a pause, and again to go on; a tap ends it. Pause is also on the card and in the notification. In the taskbar settings you can also have the taskbar go away while it records.",
   "changes": [
+    {
+      "code": 116,
+      "name": "1.9.53",
+      "items": [
+        [
+          "Themes for the inner screen",
+          "Save the inner screen's wallpaper with its depth, clock and icon style, and change between the saved looks with a tap, as on the cover screen. Hold a free place on the home, or see Settings, Inner screen. The look you had before is kept.",
+          "Témák a belső kijelzőre is",
+          "Mentsd el a belső kijelző háttérképét a mélységgel, az órával és az ikonstílussal együtt, és válts a mentettek között egy koppintással, ahogy kívül. A kezdőképernyőn egy üres helyet nyomva tartva, vagy a Beállítások, Belső kijelző alatt találod. Ami előtte volt, az is megmarad."
+        ],
+        [
+          "Recorder: countdown, pause, no taskbar",
+          "The recorder counts 3, 2, 1 before it begins. Hold the button while it records for a pause, and again to go on; a tap ends it. Pause is also on the card and in the notification. In the taskbar settings you can also have the taskbar go away while it records.",
+          "Felvevő: visszaszámlálás, szünet, tálca nélkül",
+          "A felvétel előtt 3, 2, 1 visszaszámlálás van. Felvétel közben a gombot nyomva tartva szünetel, újra nyomva tartva folytatódik, koppintásra vége. A szünet a kártyán és az értesítésben is ott van. A tálca beállításaiban azt is kérheted, hogy a tálca eltűnjön felvétel közben."
+        ]
+      ]
+    },
     {
       "code": 115,
       "name": "1.9.52",
@@ -2014,6 +2032,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-115.apk",
-  "size": 3161194
+  "file": "FoldLauncher-116.apk",
+  "size": 3171398
 }
