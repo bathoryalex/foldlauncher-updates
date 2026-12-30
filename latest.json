@@ -1,8 +1,32 @@
 {
-  "code": 92,
-  "name": "1.9.29",
-  "notes": "• The cut-out sees what is near: With real depth, trees, a plane or a sign are cut out by themselves, leaf by leaf, and not only what is below the skyline. A slider on the Cut-out page tells how near something must be to cover the clock.\n• Smart brush and eraser: Paint or rub over something roughly, and it is cut out at its own edges.\n• Nothing is stretched when tilting: What is behind the things in front is now filled in, so they move as a whole before it.\n• Clearer clock: Dimming the wallpaper no longer dims the clock.",
+  "code": 93,
+  "name": "1.9.30",
+  "notes": "• The cover's wallpaper on the lock screen: Wallpaper, clock and depth on the lock screen too: Settings > Cover screen > Also on the lock screen, or on the Photo page of the wallpaper editor. Android asks you to confirm. It follows when you change the wallpaper or the theme.\n• Colour of the night clock: Under the night clock in the settings of the cover screen.\n• The cover stays upright: The home and the launcher's own pages no longer turn on the cover screen. Inside they still do.",
   "changes": [
+    {
+      "code": 93,
+      "name": "1.9.30",
+      "items": [
+        [
+          "The cover's wallpaper on the lock screen",
+          "Wallpaper, clock and depth on the lock screen too: Settings > Cover screen > Also on the lock screen, or on the Photo page of the wallpaper editor. Android asks you to confirm. It follows when you change the wallpaper or the theme.",
+          "A külső háttér a zárolási képernyőn",
+          "A háttér, az óra és a mélység a zárolási képernyőn is: Beállítások > Külső kijelző > A zárolási képernyőn is, vagy a háttérszerkesztő Fotó oldalán. Az Android megerősítést kér. Ha hátteret vagy témát váltasz, követi."
+        ],
+        [
+          "Colour of the night clock",
+          "Under the night clock in the settings of the cover screen.",
+          "Az éjjeli óra színe",
+          "A külső kijelző beállításaiban, az éjjeli óra alatt."
+        ],
+        [
+          "The cover stays upright",
+          "The home and the launcher's own pages no longer turn on the cover screen. Inside they still do.",
+          "A külső kijelző nem fordul el",
+          "A kezdőképernyő és a launcher saját oldalai kívül már nem forognak el. Belül továbbra is."
+        ]
+      ]
+    },
     {
       "code": 92,
       "name": "1.9.29",
@@ -1474,6 +1498,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-92.apk",
-  "size": 2947526
+  "file": "FoldLauncher-93.apk",
+  "size": 2958530
 }
