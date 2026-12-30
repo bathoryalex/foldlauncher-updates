@@ -1,8 +1,20 @@
 {
-  "code": 93,
-  "name": "1.9.30",
-  "notes": "• The cover's wallpaper on the lock screen: Wallpaper, clock and depth on the lock screen too: Settings > Cover screen > Also on the lock screen, or on the Photo page of the wallpaper editor. Android asks you to confirm. It follows when you change the wallpaper or the theme.\n• Colour of the night clock: Under the night clock in the settings of the cover screen.\n• The cover stays upright: The home and the launcher's own pages no longer turn on the cover screen. Inside they still do.",
+  "code": 94,
+  "name": "1.9.31",
+  "notes": "• The clock on the always-on display: With the cover's wallpaper on the lock screen, its clock now stays when you lock the phone with the button, and goes on every minute.",
   "changes": [
+    {
+      "code": 94,
+      "name": "1.9.31",
+      "items": [
+        [
+          "The clock on the always-on display",
+          "With the cover's wallpaper on the lock screen, its clock now stays when you lock the phone with the button, and goes on every minute.",
+          "Az óra az Always On Displayen is",
+          "Ha a külső háttér a zárolási képernyőn is be van állítva, az órája most már akkor is ott marad, ha a gombbal zárod le a telefont, és percenként frissül."
+        ]
+      ]
+    },
     {
       "code": 93,
       "name": "1.9.30",
@@ -1498,6 +1510,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-93.apk",
-  "size": 2958530
+  "file": "FoldLauncher-94.apk",
+  "size": 2960698
 }
