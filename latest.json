@@ -1,8 +1,44 @@
 {
-  "code": 104,
-  "name": "1.9.41",
-  "notes": "• A switch of its own for the reflection: In the clock editor you can now have the clock mirrored on the water without it breaking below the surface, or the other way round.",
+  "code": 105,
+  "name": "1.9.42",
+  "notes": "• Liquid glass bends what is behind it: The mark of the categories and of Personal and Work is a lens while it moves, and the names bend at its edge. Icons bend in the bar of the app list, and rows in the heading of the settings as you scroll.\n• A switch with a light in it: With liquid glass, the switch for work apps and those in the settings are dark glass that glows while on.\n• Round buttons of glass: App list, Google, screenshot and the other round buttons of the taskbar and the dock are liquid, frosted or flat like the rest.\n• The settings have a look of their own: Under Appearance, which was called Icons and apps, the settings can be liquid or frosted glass, light or dark, whatever the rest is.\n• Edit is only in the menu: Below the categories it was there twice. It is under the three dots, as Categories.",
   "changes": [
+    {
+      "code": 105,
+      "name": "1.9.42",
+      "items": [
+        [
+          "Liquid glass bends what is behind it",
+          "The mark of the categories and of Personal and Work is a lens while it moves, and the names bend at its edge. Icons bend in the bar of the app list, and rows in the heading of the settings as you scroll.",
+          "A folyékony üveg megtöri, ami mögötte van",
+          "A kategóriák és a Személyes–Munka váltó kijelölője mozgás közben lencse, és a szélén megtörnek a nevek. Az alkalmazáslista sávjában az ikonok, a beállítások fejlécében görgetés közben a sorok törnek meg."
+        ],
+        [
+          "A switch with a light in it",
+          "With liquid glass, the switch for work apps and those in the settings are dark glass that glows while on.",
+          "Kapcsoló, amelyben fény van",
+          "Folyékony üvegnél a munkahelyi alkalmazások kapcsolója és a beállítások kapcsolói sötét üvegből vannak, és bekapcsolva világítanak."
+        ],
+        [
+          "Round buttons of glass",
+          "App list, Google, screenshot and the other round buttons of the taskbar and the dock are liquid, frosted or flat like the rest.",
+          "Kerek gombok üvegből",
+          "Az alkalmazáslista, a Google, a képernyőkép és a tálca meg a dokk többi kerek gombja is folyékony, matt vagy sima, mint a többi elem."
+        ],
+        [
+          "The settings have a look of their own",
+          "Under Appearance, which was called Icons and apps, the settings can be liquid or frosted glass, light or dark, whatever the rest is.",
+          "A beállításoknak saját kinézete van",
+          "A Megjelenés oldalon (korábban Ikonok és alkalmazások) a beállítások a többitől függetlenül lehetnek folyékony vagy matt üvegből, világosak vagy sötétek."
+        ],
+        [
+          "Edit is only in the menu",
+          "Below the categories it was there twice. It is under the three dots, as Categories.",
+          "A Szerkesztés csak a menüben van",
+          "A kategóriák alatt kétszer szerepelt. A három pont alatt találod, Kategóriák néven."
+        ]
+      ]
+    },
     {
       "code": 104,
       "name": "1.9.41",
@@ -1702,6 +1738,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-104.apk",
-  "size": 2995982
+  "file": "FoldLauncher-105.apk",
+  "size": 3012118
 }
