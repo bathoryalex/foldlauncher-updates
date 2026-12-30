@@ -1,8 +1,44 @@
 {
-  "code": 117,
-  "name": "1.9.54",
-  "notes": "• Weather on the clock: When it rains where you are, water runs down the digits of the clock. In snow they slowly fill up, and you can sweep them clean with a finger. From 30 degrees on the clock melts. It works on both screens, only moves while you look at it, and needs the weather to be on. Settings, Agenda: switch it off there, or try all three out.\n• Widgets as a deck of cards: Unfolded, several widgets can share one place. Drag one widget onto another, or hold it and choose Stack a widget on it. Swipe up or down on it for the next one. The edges below show that there are more.\n• The circle is on the letter itself: While you slide along the letters, the circle is around the chosen letter instead of repeating it beside the strip. It goes away when you let go.",
+  "code": 118,
+  "name": "1.9.55",
+  "notes": "• Choosing widgets: The list is gone. All widgets are now in one sheet with a search field and a picture of each. Tap one to add it, or unfolded hold it and drag it to where you want it.\n• Resizing by pulling: Hold a widget and choose Resize, then pull the frame at its edges. Icons in the way move aside. On the cover screen you pull its lower edge.\n• Widgets of the launcher: Weather, calendar, next events, player, the phone's battery, storage and memory, a clock with hands and a note. They all look alike, and show more the larger you make them.\n• Other widgets in the same look: Widgets of other apps get the same card, and their text and icons fit it. Hold one and choose Widget look to have it in one colour or as it came. For all of them: Settings, Appearance.\n• Better rain on the clock: The water now runs down the strokes of the digits in streams and drips from their edges.",
   "changes": [
+    {
+      "code": 118,
+      "name": "1.9.55",
+      "items": [
+        [
+          "Choosing widgets",
+          "The list is gone. All widgets are now in one sheet with a search field and a picture of each. Tap one to add it, or unfolded hold it and drag it to where you want it.",
+          "Widgetek kiválasztása",
+          "A lista eltűnt. Minden widget egy lapon van, keresővel és képpel. Koppints rá a hozzáadáshoz, vagy kinyitva tartsd nyomva, és húzd oda, ahová szeretnéd."
+        ],
+        [
+          "Resizing by pulling",
+          "Hold a widget and choose Resize, then pull the frame at its edges. Icons in the way move aside. On the cover screen you pull its lower edge.",
+          "Méretezés húzással",
+          "Tartsd nyomva a widgetet, válaszd az Átméretezést, és húzd a keretet a széleinél. Az útban lévő ikonok arrébb mennek. A külső kijelzőn az alsó szélét húzhatod."
+        ],
+        [
+          "Widgets of the launcher",
+          "Weather, calendar, next events, player, the phone's battery, storage and memory, a clock with hands and a note. They all look alike, and show more the larger you make them.",
+          "A launcher saját widgetjei",
+          "Időjárás, naptár, következő események, lejátszó, a telefon akkuja, tárhelye és memóriája, mutatós óra és jegyzet. Egyforma a kinézetük, és minél nagyobbra húzod őket, annál többet mutatnak."
+        ],
+        [
+          "Other widgets in the same look",
+          "Widgets of other apps get the same card, and their text and icons fit it. Hold one and choose Widget look to have it in one colour or as it came. For all of them: Settings, Appearance.",
+          "Idegen widgetek is ugyanúgy néznek ki",
+          "A többi app widgetje is ugyanolyan kártyát kap, a szövege és az ikonjai ehhez igazodnak. Tartsd nyomva, és a Widget kinézeténél lehet egyszínű vagy eredeti is. Mindre egyszerre: Beállítások, Megjelenés."
+        ],
+        [
+          "Better rain on the clock",
+          "The water now runs down the strokes of the digits in streams and drips from their edges.",
+          "Szebb eső az órán",
+          "A víz most patakokban folyik le a számok vonalain, és lecsöpög a szélükről."
+        ]
+      ]
+    },
     {
       "code": 117,
       "name": "1.9.54",
@@ -2056,6 +2092,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-117.apk",
-  "size": 3214162
+  "file": "FoldLauncher-118.apk",
+  "size": 3289474
 }
