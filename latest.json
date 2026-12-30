@@ -1,8 +1,44 @@
 {
-  "code": 112,
-  "name": "1.9.49",
-  "notes": "• Widgets on the lock screen: Settings, Lock screen: put the battery, weather, next alarm, next event, date and ongoing activities where you like, by dragging them. They are discs of liquid glass, frosted glass or in a colour, or only a symbol and text, and they are also on the always-on display. They need the launcher's wallpaper on the lock screen.\n• Power saving is in the battery: While the phone saves power there is a leaf in the corner of the battery, also while it charges. It no longer has an icon of its own beside the battery.\n• Fixed: the picture under the taskbar stood still: With a wallpaper that moves with the phone, what is seen through the liquid glass taskbar and its icons now moves along.",
+  "code": 113,
+  "name": "1.9.50",
+  "notes": "• Lock screen widgets in three sizes and on a grid: The discs can be large, medium, which is as large as Samsung's own two buttons there, or small. On the grid all of them have the same distance, in line with those two buttons. To remove one, drag it to the top.\n• The phone's own wallpaper follows: When you save a wallpaper in the launcher, it also becomes the phone's own, so the blurred picture behind the recent apps is the same. The lock screen keeps what it has. It can be switched off on the Photo page.\n• The clock editor no longer hides the clock: The panel can be dragged out of the way by its top and folded with the arrow. While you move the clock or the photo, it turns see-through. The lock screen widgets have the same panel.\n• Hold the screenshot button to record: Holding the taskbar's screenshot button opens the phone's own screen recorder. Its button has to be among the phone's quick settings.\n• Fixed: buttons behind the list on a long press: Holding an app in the unfolded app list no longer shows the buttons for dragging behind the icons. They come once you drag it.",
   "changes": [
+    {
+      "code": 113,
+      "name": "1.9.50",
+      "items": [
+        [
+          "Lock screen widgets in three sizes and on a grid",
+          "The discs can be large, medium, which is as large as Samsung's own two buttons there, or small. On the grid all of them have the same distance, in line with those two buttons. To remove one, drag it to the top.",
+          "Zárolási widgetek három méretben, rácson is",
+          "A korong lehet nagy, közepes, ami pont akkora, mint a Samsung két saját gombja, vagy kicsi. Rácson mindegyik egyforma távolságra kerül, egy vonalban azzal a két gombbal. Eltávolítani a képernyő tetejére húzva lehet."
+        ],
+        [
+          "The phone's own wallpaper follows",
+          "When you save a wallpaper in the launcher, it also becomes the phone's own, so the blurred picture behind the recent apps is the same. The lock screen keeps what it has. It can be switched off on the Photo page.",
+          "A telefon háttérképe is átáll",
+          "Ha a launcherben elmentesz egy hátteret, az lesz a telefon saját háttérképe is, így a legutóbbi alkalmazások mögött is ez látszik elmosva. A zárolási képernyő marad, ami volt. A Fotó oldalon kikapcsolható."
+        ],
+        [
+          "The clock editor no longer hides the clock",
+          "The panel can be dragged out of the way by its top and folded with the arrow. While you move the clock or the photo, it turns see-through. The lock screen widgets have the same panel.",
+          "Az óra beállítója nem takarja ki az órát",
+          "A panel a tetejénél fogva arrébb húzható, a nyíllal összecsukható. Amíg az órát vagy a fotót mozgatod, áttetszővé válik. A zárolási képernyő widgetjeinél is ilyen a panel."
+        ],
+        [
+          "Hold the screenshot button to record",
+          "Holding the taskbar's screenshot button opens the phone's own screen recorder. Its button has to be among the phone's quick settings.",
+          "Képernyőfelvétel a képernyőkép gombbal",
+          "A tálca képernyőkép gombját nyomva tartva a telefon saját képernyőfelvevője nyílik meg. Ehhez a gombjának kint kell lennie a telefon gyorsbeállításai között."
+        ],
+        [
+          "Fixed: buttons behind the list on a long press",
+          "Holding an app in the unfolded app list no longer shows the buttons for dragging behind the icons. They come once you drag it.",
+          "Javítva: gombok a lista mögött hosszú nyomáskor",
+          "Ha a kinyitott applistában nyomva tartasz egy appot, már nem jelennek meg az ikonok mögött a húzáshoz való gombok. Csak akkor jönnek elő, ha tényleg húzod."
+        ]
+      ]
+    },
     {
       "code": 112,
       "name": "1.9.49",
@@ -1948,6 +1984,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-112.apk",
-  "size": 3123790
+  "file": "FoldLauncher-113.apk",
+  "size": 3140718
 }
