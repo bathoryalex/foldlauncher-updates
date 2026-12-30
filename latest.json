@@ -1,8 +1,20 @@
 {
-  "code": 108,
-  "name": "1.9.45",
-  "notes": "• The night clock locks the phone: When you stand the phone on its side and say yes to the night clock, the phone is locked first. Closing the clock then asks for your fingerprint or PIN, as it already did on the charger. The screen goes dark for a moment while it locks. It needs the accessibility service, and can be turned off under Cover screen.",
+  "code": 109,
+  "name": "1.9.46",
+  "notes": "• No more stutter on coming home: The home screen used to be built anew each time you came back to it, and it waited for the app that was just closing. That is why it stuttered at times and not at others. Now it only does so when something has changed, and it waits for no app. The app lists, and the change between home and app list, have less to do as well.",
   "changes": [
+    {
+      "code": 109,
+      "name": "1.9.46",
+      "items": [
+        [
+          "No more stutter on coming home",
+          "The home screen used to be built anew each time you came back to it, and it waited for the app that was just closing. That is why it stuttered at times and not at others. Now it only does so when something has changed, and it waits for no app. The app lists, and the change between home and app list, have less to do as well.",
+          "Nem akad többé a visszatérés",
+          "A kezdőképernyő eddig minden visszatéréskor újraépült, és közben megvárta az éppen záruló appot. Ezért akadt néha, máskor meg nem. Most csak akkor épül újra, ha valami változott, és egyetlen appra sem vár. Az alkalmazáslistáknak, és a kezdőképernyő és a lista közti váltásnak is kevesebb dolga van."
+        ]
+      ]
+    },
     {
       "code": 108,
       "name": "1.9.45",
@@ -1858,6 +1870,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-108.apk",
-  "size": 3066090
+  "file": "FoldLauncher-109.apk",
+  "size": 3073502
 }
