@@ -1,8 +1,20 @@
 {
-  "code": 113,
-  "name": "1.9.50",
-  "notes": "• Lock screen widgets in three sizes and on a grid: The discs can be large, medium, which is as large as Samsung's own two buttons there, or small. On the grid all of them have the same distance, in line with those two buttons. To remove one, drag it to the top.\n• The phone's own wallpaper follows: When you save a wallpaper in the launcher, it also becomes the phone's own, so the blurred picture behind the recent apps is the same. The lock screen keeps what it has. It can be switched off on the Photo page.\n• The clock editor no longer hides the clock: The panel can be dragged out of the way by its top and folded with the arrow. While you move the clock or the photo, it turns see-through. The lock screen widgets have the same panel.\n• Hold the screenshot button to record: Holding the taskbar's screenshot button opens the phone's own screen recorder. Its button has to be among the phone's quick settings.\n• Fixed: buttons behind the list on a long press: Holding an app in the unfolded app list no longer shows the buttons for dragging behind the icons. They come once you drag it.",
+  "code": 114,
+  "name": "1.9.51",
+  "notes": "• A screen recorder of its own: Hold the taskbar's screenshot button and Android asks at once whether to start, without the quick settings opening. The same button ends it, or the card beside the camera. The film goes into the gallery, under Screen recordings. Its sound can be chosen in the taskbar settings.",
   "changes": [
+    {
+      "code": 114,
+      "name": "1.9.51",
+      "items": [
+        [
+          "A screen recorder of its own",
+          "Hold the taskbar's screenshot button and Android asks at once whether to start, without the quick settings opening. The same button ends it, or the card beside the camera. The film goes into the gallery, under Screen recordings. Its sound can be chosen in the taskbar settings.",
+          "Saját képernyőfelvevő",
+          "Tartsd nyomva a tálca képernyőkép gombját, és az Android rögtön megkérdezi, indulhat-e, a gyorsbeállítások lehúzása nélkül. Ugyanaz a gomb állítja le, vagy a kamera melletti kártya. A felvétel a galériába kerül, a Screen recordings mappába. A hangját a tálca beállításainál választhatod ki."
+        ]
+      ]
+    },
     {
       "code": 113,
       "name": "1.9.50",
@@ -1984,6 +1996,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-113.apk",
-  "size": 3140718
+  "file": "FoldLauncher-114.apk",
+  "size": 3158394
 }
