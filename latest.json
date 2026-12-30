@@ -1,8 +1,38 @@
 {
-  "code": 105,
-  "name": "1.9.42",
-  "notes": "• Liquid glass bends what is behind it: The mark of the categories and of Personal and Work is a lens while it moves, and the names bend at its edge. Icons bend in the bar of the app list, and rows in the heading of the settings as you scroll.\n• A switch with a light in it: With liquid glass, the switch for work apps and those in the settings are dark glass that glows while on.\n• Round buttons of glass: App list, Google, screenshot and the other round buttons of the taskbar and the dock are liquid, frosted or flat like the rest.\n• The settings have a look of their own: Under Appearance, which was called Icons and apps, the settings can be liquid or frosted glass, light or dark, whatever the rest is.\n• Edit is only in the menu: Below the categories it was there twice. It is under the three dots, as Categories.",
+  "code": 106,
+  "name": "1.9.43",
+  "notes": "• The switch glows green: With liquid glass its light is green on the right while on, and amber on the left while off. On its way it rises, leans over and changes its colour.\n• Menus show what is behind them: In the app list of the inner screen a menu is as dark as the list, and icons bend at its edge. The bright wallpaper no longer shines through.\n• Glass on the cover's app list: Rows bend in the search field, the tabs and the round button as they pass behind them.\n• No black bar over the settings: Where the settings are of glass, the taskbar and the status icons of the cover have no background.",
   "changes": [
+    {
+      "code": 106,
+      "name": "1.9.43",
+      "items": [
+        [
+          "The switch glows green",
+          "With liquid glass its light is green on the right while on, and amber on the left while off. On its way it rises, leans over and changes its colour.",
+          "A kapcsoló zölden világít",
+          "Folyékony üvegnél bekapcsolva jobb oldalt zöld, kikapcsolva bal oldalt borostyánsárga a fénye. Útközben felemelkedik, megdől, és színt vált."
+        ],
+        [
+          "Menus show what is behind them",
+          "In the app list of the inner screen a menu is as dark as the list, and icons bend at its edge. The bright wallpaper no longer shines through.",
+          "A menük azt mutatják, ami mögöttük van",
+          "A belső kijelző alkalmazáslistájában a menü olyan sötét, mint a lista, és az ikonok megtörnek a szélén. A világos háttérkép már nem üt át rajta."
+        ],
+        [
+          "Glass on the cover's app list",
+          "Rows bend in the search field, the tabs and the round button as they pass behind them.",
+          "Üveg a külső alkalmazáslistán",
+          "A sorok megtörnek a keresőmezőben, a váltóban és a kerek gombban, ahogy elhaladnak mögöttük."
+        ],
+        [
+          "No black bar over the settings",
+          "Where the settings are of glass, the taskbar and the status icons of the cover have no background.",
+          "Nincs fekete sáv a beállítások fölött",
+          "Ha a beállítások üvegből vannak, a tálcának és a külső kijelző állapotikonjainak nincs hátterük."
+        ]
+      ]
+    },
     {
       "code": 105,
       "name": "1.9.42",
@@ -1738,6 +1768,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-105.apk",
-  "size": 3012118
+  "file": "FoldLauncher-106.apk",
+  "size": 3015242
 }
