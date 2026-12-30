@@ -1,8 +1,32 @@
 {
-  "code": 116,
-  "name": "1.9.53",
-  "notes": "• Themes for the inner screen: Save the inner screen's wallpaper with its depth, clock and icon style, and change between the saved looks with a tap, as on the cover screen. Hold a free place on the home, or see Settings, Inner screen. The look you had before is kept.\n• Recorder: countdown, pause, no taskbar: The recorder counts 3, 2, 1 before it begins. Hold the button while it records for a pause, and again to go on; a tap ends it. Pause is also on the card and in the notification. In the taskbar settings you can also have the taskbar go away while it records.",
+  "code": 117,
+  "name": "1.9.54",
+  "notes": "• Weather on the clock: When it rains where you are, water runs down the digits of the clock. In snow they slowly fill up, and you can sweep them clean with a finger. From 30 degrees on the clock melts. It works on both screens, only moves while you look at it, and needs the weather to be on. Settings, Agenda: switch it off there, or try all three out.\n• Widgets as a deck of cards: Unfolded, several widgets can share one place. Drag one widget onto another, or hold it and choose Stack a widget on it. Swipe up or down on it for the next one. The edges below show that there are more.\n• The circle is on the letter itself: While you slide along the letters, the circle is around the chosen letter instead of repeating it beside the strip. It goes away when you let go.",
   "changes": [
+    {
+      "code": 117,
+      "name": "1.9.54",
+      "items": [
+        [
+          "Weather on the clock",
+          "When it rains where you are, water runs down the digits of the clock. In snow they slowly fill up, and you can sweep them clean with a finger. From 30 degrees on the clock melts. It works on both screens, only moves while you look at it, and needs the weather to be on. Settings, Agenda: switch it off there, or try all three out.",
+          "Időjárás az órán",
+          "Ha nálad esik, víz folyik le az óra számain. Havazáskor lassan megtelnek hóval, és az ujjaddal lesöpörheted. 30 foktól olvad az óra. Mindkét kijelzőn megy, csak addig mozog, amíg nézed, és az időjárásnak bekapcsolva kell lennie. A Beállítások, Napirend oldalon kikapcsolhatod, vagy mindhármat kipróbálhatod."
+        ],
+        [
+          "Widgets as a deck of cards",
+          "Unfolded, several widgets can share one place. Drag one widget onto another, or hold it and choose Stack a widget on it. Swipe up or down on it for the next one. The edges below show that there are more.",
+          "Widgetek kártyapakliban",
+          "Kinyitva több widget is lehet egy helyen. Húzz egy widgetet egy másikra, vagy tartsd nyomva, és válaszd: Új widget a paklira. Fel vagy le húzva lapozhatsz köztük. Az alatta kilógó szélek mutatják, hogy van még."
+        ],
+        [
+          "The circle is on the letter itself",
+          "While you slide along the letters, the circle is around the chosen letter instead of repeating it beside the strip. It goes away when you let go.",
+          "A kör magán a betűn van",
+          "Ha végighúzod az ujjad az ábécén, a kör a kiválasztott betűt veszi körbe, és nem ismétli meg mellette. Elengedés után eltűnik."
+        ]
+      ]
+    },
     {
       "code": 116,
       "name": "1.9.53",
@@ -2032,6 +2056,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-116.apk",
-  "size": 3171398
+  "file": "FoldLauncher-117.apk",
+  "size": 3214162
 }
