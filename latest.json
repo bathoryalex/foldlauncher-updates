@@ -1,8 +1,26 @@
 {
-  "code": 98,
-  "name": "1.9.35",
-  "notes": "• Clearer liquid glass: The picture is sharp in the middle of icons and buttons and bends only at their edge. Two fine lines show how thick the glass is, and light falls out below. Frosted glass is calm inside, with a clear edge.\n• Settings on glass: Flat, evenly blurred panes with a fine edge, faint lines and switches without a colour of their own.\n• Flowing tabs: What marks Personal, Work or a category flows to the next one like a drop.\n• Glass over notifications and quick settings: Faster, thinner and in the right place: it goes at once when something moves, round buttons have a round edge, and signs without a shape have none.",
+  "code": 99,
+  "name": "1.9.36",
+  "notes": "• Glass moves with the panels: The glass over notifications and quick settings now comes in with them and goes along while you pull or scroll. Before, it only appeared once all was still. The very first time after a restart it still has to learn where things are.\n• Finer glass on the panels: One thin line of light instead of two, and a little of your wallpaper shines through the cards, so they look less dark and heavy.",
   "changes": [
+    {
+      "code": 99,
+      "name": "1.9.36",
+      "items": [
+        [
+          "Glass moves with the panels",
+          "The glass over notifications and quick settings now comes in with them and goes along while you pull or scroll. Before, it only appeared once all was still. The very first time after a restart it still has to learn where things are.",
+          "Az üveg együtt mozog a panelekkel",
+          "Az értesítések és a vezérlőközpont üvege már velük együtt érkezik, és húzás vagy görgetés közben is a helyén marad. Eddig csak akkor jelent meg, amikor már minden megállt. Újraindítás után az első alkalommal még meg kell tanulnia, mi hol van."
+        ],
+        [
+          "Finer glass on the panels",
+          "One thin line of light instead of two, and a little of your wallpaper shines through the cards, so they look less dark and heavy.",
+          "Finomabb üveg a paneleken",
+          "Kettő helyett egyetlen vékony fényvonal, és a kártyákon halványan átjön a háttérképed, így kevésbé sötétek és nehezek."
+        ]
+      ]
+    },
     {
       "code": 98,
       "name": "1.9.35",
@@ -1600,6 +1618,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-98.apk",
-  "size": 2994814
+  "file": "FoldLauncher-99.apk",
+  "size": 3000794
 }
