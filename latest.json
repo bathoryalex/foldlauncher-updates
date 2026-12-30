@@ -1,8 +1,32 @@
 {
-  "code": 111,
-  "name": "1.9.48",
-  "notes": "• The app list has a blurred background: Unfolded, your wallpaper behind the app list is now blurred, like on the cover screen. Search and the glass icons blend in better, and the bar at the top continues the same background.\n• The taskbar has the same glass icons: Clear icons, app pairs and round buttons on the taskbar are now the same glass as on the home and in the app list, also over apps.\n• The pill no longer sticks out of the glass taskbar: With liquid glass, the taskbar on the home is a little higher, so that its rim runs below the camera and the pill.\n• The look of the taskbar is under Appearance too: What the taskbar and the cards of ongoing activities are made of can now also be set in Settings, Appearance.",
+  "code": 112,
+  "name": "1.9.49",
+  "notes": "• Widgets on the lock screen: Settings, Lock screen: put the battery, weather, next alarm, next event, date and ongoing activities where you like, by dragging them. They are discs of liquid glass, frosted glass or in a colour, or only a symbol and text, and they are also on the always-on display. They need the launcher's wallpaper on the lock screen.\n• Power saving is in the battery: While the phone saves power there is a leaf in the corner of the battery, also while it charges. It no longer has an icon of its own beside the battery.\n• Fixed: the picture under the taskbar stood still: With a wallpaper that moves with the phone, what is seen through the liquid glass taskbar and its icons now moves along.",
   "changes": [
+    {
+      "code": 112,
+      "name": "1.9.49",
+      "items": [
+        [
+          "Widgets on the lock screen",
+          "Settings, Lock screen: put the battery, weather, next alarm, next event, date and ongoing activities where you like, by dragging them. They are discs of liquid glass, frosted glass or in a colour, or only a symbol and text, and they are also on the always-on display. They need the launcher's wallpaper on the lock screen.",
+          "Widgetek a zárolási képernyőn",
+          "Beállítások, Zárolási képernyő: az akkut, az időjárást, a következő ébresztőt és eseményt, a dátumot és a folyamatban lévő dolgokat ujjal húzhatod oda, ahova szeretnéd. Lehetnek korongok folyékony üvegből, tejüvegből vagy színesen, vagy csak jel és szöveg, és az Always On Displayen is ott vannak. Ehhez a launcher háttérképének kell a zárolási képernyőn lennie."
+        ],
+        [
+          "Power saving is in the battery",
+          "While the phone saves power there is a leaf in the corner of the battery, also while it charges. It no longer has an icon of its own beside the battery.",
+          "Az energiatakarékos mód az akkuban látszik",
+          "Energiatakarékos módban egy levél van az akku sarkában, töltés közben is. Az akku mellett már nincs neki külön ikonja."
+        ],
+        [
+          "Fixed: the picture under the taskbar stood still",
+          "With a wallpaper that moves with the phone, what is seen through the liquid glass taskbar and its icons now moves along.",
+          "Javítva: a tálca alatt nem mozgott a háttér",
+          "Ha a háttérkép együtt mozog a telefonnal, akkor most már a folyékony üveg tálca és az ikonjai alatt is mozog."
+        ]
+      ]
+    },
     {
       "code": 111,
       "name": "1.9.48",
@@ -1924,6 +1948,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-111.apk",
-  "size": 3088334
+  "file": "FoldLauncher-112.apk",
+  "size": 3123790
 }
