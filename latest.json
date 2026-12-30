@@ -1,8 +1,20 @@
 {
-  "code": 99,
-  "name": "1.9.36",
-  "notes": "• Glass moves with the panels: The glass over notifications and quick settings now comes in with them and goes along while you pull or scroll. Before, it only appeared once all was still. The very first time after a restart it still has to learn where things are.\n• Finer glass on the panels: One thin line of light instead of two, and a little of your wallpaper shines through the cards, so they look less dark and heavy.",
+  "code": 100,
+  "name": "1.9.37",
+  "notes": "• No more glass over the phone's panels: The experimental glass over notifications and quick settings is gone with its setting. It slowed the panels down and did not fit them exactly. They are now as the phone draws them.",
   "changes": [
+    {
+      "code": 100,
+      "name": "1.9.37",
+      "items": [
+        [
+          "No more glass over the phone's panels",
+          "The experimental glass over notifications and quick settings is gone with its setting. It slowed the panels down and did not fit them exactly. They are now as the phone draws them.",
+          "Nincs többé üveg a telefon panelein",
+          "Az értesítések és a vezérlőközpont kísérleti üvege kikerült, a beállításával együtt. Lassította a paneleket, és nem illett rájuk pontosan. Mostantól úgy jelennek meg, ahogy a telefon rajzolja őket."
+        ]
+      ]
+    },
     {
       "code": 99,
       "name": "1.9.36",
@@ -1618,6 +1630,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-99.apk",
-  "size": 3000794
+  "file": "FoldLauncher-100.apk",
+  "size": 2981746
 }
