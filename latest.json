@@ -1,8 +1,50 @@
 {
-  "code": 119,
-  "name": "1.9.56",
-  "notes": "• Widgets get the room they need: Some apps ask for less room than their widget takes, so its edges were cut off. The size shown is now the real one, and a new widget grows until all of it fits. If you make it smaller than that, all of it is shown smaller.\n• Glass on more widgets: A widget that draws a smaller card of its own in the middle of its place now loses that too, and stands on the launcher's card.\n• The widget deck turns like the pill cards: Pull the top widget down: it tilts, slides off, and goes to the bottom of the deck while the next one comes up. Pull up to bring the last one back.",
+  "code": 120,
+  "name": "1.9.57",
+  "notes": "• Widgets of any size: A widget is no longer bound to the columns and rows of the icons: it is exactly as large as you pull its frame. It catches lightly at the icons, at the edges of other widgets, and where it is a square. Icons make room for it by themselves.\n• The app's own background always goes: Some apps build their widget anew for each size, and their background was back after resizing. Now it goes every time, and so does the empty margin around it.\n• Widgets of the same glass as the icons: The glass is lighter, and its edge is as thick and round as that of the icons. Dark buttons of other apps let it shine through.\n• The app list from the left edge too: On the cover screen, slide a finger up and down at the left edge: the letters come out at the right, as when you touch them there. You can turn it off in the settings, under Cover screen.\n• Trying the weather out: It showed nothing while the battery saver was on. Now it does, and says that the home waits until the battery saver is off.\n• Words are not cut off: Where a button of a widget would only show the beginning of a word, all of it is shown a little smaller.",
   "changes": [
+    {
+      "code": 120,
+      "name": "1.9.57",
+      "items": [
+        [
+          "Widgets of any size",
+          "A widget is no longer bound to the columns and rows of the icons: it is exactly as large as you pull its frame. It catches lightly at the icons, at the edges of other widgets, and where it is a square. Icons make room for it by themselves.",
+          "Bármekkora widget",
+          "A widget már nem az ikonok oszlopaihoz és soraihoz igazodik: pontosan akkora, amekkorára a keretét húzod. Kicsit megakad az ikonok vonalánál, a többi widget szélénél és ott, ahol négyzet alakú. Az ikonok maguktól helyet adnak neki."
+        ],
+        [
+          "The app's own background always goes",
+          "Some apps build their widget anew for each size, and their background was back after resizing. Now it goes every time, and so does the empty margin around it.",
+          "Az app saját háttere mindig eltűnik",
+          "Néhány app minden mérethez újraépíti a widgetjét, és átméretezés után visszajött a háttere. Most mindig eltűnik, és a körülötte lévő üres szegély is."
+        ],
+        [
+          "Widgets of the same glass as the icons",
+          "The glass is lighter, and its edge is as thick and round as that of the icons. Dark buttons of other apps let it shine through.",
+          "A widgetek üvege olyan, mint az ikonoké",
+          "Világosabb az üveg, a széle pedig olyan vastag és domború, mint az ikonoké. A többi app sötét gombjain is átlátszik."
+        ],
+        [
+          "The app list from the left edge too",
+          "On the cover screen, slide a finger up and down at the left edge: the letters come out at the right, as when you touch them there. You can turn it off in the settings, under Cover screen.",
+          "Az applista a bal szélről is",
+          "A külső kijelzőn húzd fel-le az ujjad a bal szélen: a betűk jobb oldalon jönnek elő, ugyanúgy, mintha ott érnél hozzájuk. A beállításokban, a külső kijelzőnél kikapcsolhatod."
+        ],
+        [
+          "Trying the weather out",
+          "It showed nothing while the battery saver was on. Now it does, and says that the home waits until the battery saver is off.",
+          "Időjárás kipróbálása",
+          "Energiatakarékos módban semmit sem mutatott. Most már működik, és ki is írja, hogy a kezdőképernyőn addig nincs időjárás az órán, amíg az be van kapcsolva."
+        ],
+        [
+          "Words are not cut off",
+          "Where a button of a widget would only show the beginning of a word, all of it is shown a little smaller.",
+          "Nem vágja le a szavakat",
+          "Ahol egy widget gombján csak a szó eleje férne ki, ott az egész egy kicsit kisebben látszik."
+        ]
+      ]
+    },
     {
       "code": 119,
       "name": "1.9.56",
@@ -2116,6 +2158,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-119.apk",
-  "size": 3297038
+  "file": "FoldLauncher-120.apk",
+  "size": 3308318
 }
