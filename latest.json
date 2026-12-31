@@ -1,8 +1,32 @@
 {
-  "code": 125,
-  "name": "2.1",
-  "notes": "• Server and ticket widgets drawn anew: The launcher takes the numbers and buttons from widgets such as those of Docker Manager and BudapestGO and draws them in its own style: rings for processor, memory and disk with the containers below, or a ring with the time left on your pass. They adapt to every size, their buttons go on working, and they follow the material you chose for widget cards.\n• The original is one tap away: Hold the widget and open Widget look to choose between the new drawing, the app's contents on a card, and the widget as the app made it.\n• Icons in the widget list: The apps in the list for adding widgets now have the icon style you chose, also parts of the phone such as Device care.",
+  "code": 126,
+  "name": "2.2",
+  "notes": "• Better line icons: The line icons are now made from the sign of every app without its background. They look equally large, sit in the middle, and nothing is cut off any more.\n• Line icons on the inner screen too: You can now choose the Lines style for the inner screen as well: on the home, in the dock, on the taskbar and in the app list. Your icon pack applies there too.\n• A colour for line icons: Under Icons you can choose their colour with the sliders, from your wallpaper or from the screen, separately for each display. White is the default.",
   "changes": [
+    {
+      "code": 126,
+      "name": "2.2",
+      "items": [
+        [
+          "Better line icons",
+          "The line icons are now made from the sign of every app without its background. They look equally large, sit in the middle, and nothing is cut off any more.",
+          "Szebb vonalas ikonok",
+          "A vonalas ikonok mostantól minden alkalmazás jelét a háttere nélkül mutatják. Egyforma nagynak látszanak, középen vannak, és semmi nem vágódik le belőlük."
+        ],
+        [
+          "Line icons on the inner screen too",
+          "You can now choose the Lines style for the inner screen as well: on the home, in the dock, on the taskbar and in the app list. Your icon pack applies there too.",
+          "Vonalas ikonok belül is",
+          "A Vonalas stílus már a belső kijelzőn is választható: a kezdőképernyőn, a dokkban, a tálcán és az alkalmazáslistában is ez látszik. Az ikoncsomagod ott is érvényes."
+        ],
+        [
+          "A colour for line icons",
+          "Under Icons you can choose their colour with the sliders, from your wallpaper or from the screen, separately for each display. White is the default.",
+          "Választható szín a vonalas ikonokhoz",
+          "Az Ikonok oldalon csúszkákkal, a háttérképből vagy a képernyőről is választhatsz nekik színt, a két kijelzőn külön. Alapból fehérek."
+        ]
+      ]
+    },
     {
       "code": 125,
       "name": "2.1",
@@ -2266,6 +2290,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-125.apk",
-  "size": 3368122
+  "file": "FoldLauncher-126.apk",
+  "size": 3371842
 }
