@@ -1,8 +1,38 @@
 {
-  "code": 133,
-  "name": "2.5.1",
-  "notes": "• Calls behind the taskbar: The phone's own green call timer no longer shows through between the taskbar's icons over the app list and the recent apps.",
+  "code": 134,
+  "name": "2.5.2",
+  "notes": "• The nCore list scrolls: Pull the list in the widget up or down to see all torrents. In a stack a swipe still turns the cards, and the last line tells how many more there are.\n• Uploaded so far: The nCore widget also shows how much you have uploaded in all. It needs version 1.0.30 of the nCore app.\n• Depth on every page: With the moving picture turned on, it also follows the phone behind the page of widgets on the cover and behind the other pages inside, not just on the first one.\n• Maps and photos on glass: A widget that is all picture, such as a map, now has the same rim as the other cards, and a very light one is a little darker, so that it no longer stands out.",
   "changes": [
+    {
+      "code": 134,
+      "name": "2.5.2",
+      "items": [
+        [
+          "The nCore list scrolls",
+          "Pull the list in the widget up or down to see all torrents. In a stack a swipe still turns the cards, and the last line tells how many more there are.",
+          "Görgethető nCore lista",
+          "Húzd fel vagy le a listát a widgetben, és minden torrentet látsz. Pakliban a húzás továbbra is a kártyákat lapozza, az utolsó sor pedig megmondja, mennyi van még."
+        ],
+        [
+          "Uploaded so far",
+          "The nCore widget also shows how much you have uploaded in all. It needs version 1.0.30 of the nCore app.",
+          "Összes feltöltés",
+          "Az nCore widget azt is mutatja, mennyit töltöttél fel összesen. Az nCore app 1.0.30-as verziója kell hozzá."
+        ],
+        [
+          "Depth on every page",
+          "With the moving picture turned on, it also follows the phone behind the page of widgets on the cover and behind the other pages inside, not just on the first one.",
+          "Mélység minden oldalon",
+          "Ha be van kapcsolva a mozgó kép, a külső widgetoldalon és a többi belső oldalon is követi a telefon mozgását, nem csak a főoldalon."
+        ],
+        [
+          "Maps and photos on glass",
+          "A widget that is all picture, such as a map, now has the same rim as the other cards, and a very light one is a little darker, so that it no longer stands out.",
+          "Térképek és fotók az üvegen",
+          "Az a widget, amelyet egy kép vagy térkép tölt ki, ugyanolyan peremet kap, mint a többi kártya, a nagyon világos pedig kicsit sötétebb, így nem lóg ki."
+        ]
+      ]
+    },
     {
       "code": 133,
       "name": "2.5.1",
@@ -2488,6 +2518,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-133.apk",
-  "size": 3493599
+  "file": "FoldLauncher-134.apk",
+  "size": 3500647
 }
