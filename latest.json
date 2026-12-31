@@ -1,8 +1,26 @@
 {
-  "code": 138,
-  "name": "3.0.2",
-  "notes": "• Fixed: colour sliders jumped back: In 3.0 a colour of your own went back to the old one as soon as you lifted your finger, on the pages for buttons, icons, the clock and the night clock. It stays now.\n• Categories are easy to read on the cover: In the app drawer of the canvas, the row of categories has a ground of its own, like the search below it, so the apps no longer run into its names.",
+  "code": 139,
+  "name": "3.1",
+  "notes": "• One bar for the cover's app drawer: In the canvas, the search, the categories and the profile now share one bar. Slide a finger along the icons of the categories, and the apps change with it. The name of the chosen one is above the apps. A tap on the magnifier turns the whole bar into the search. The last symbol leads to the work apps, and there it has their switch beside it.\n• What is for all widgets says so: In the menu of a widget, under Widget look, the choice of glass or flat has a heading of its own, for it is about the cards of all widgets at once.",
   "changes": [
+    {
+      "code": 139,
+      "name": "3.1",
+      "items": [
+        [
+          "One bar for the cover's app drawer",
+          "In the canvas, the search, the categories and the profile now share one bar. Slide a finger along the icons of the categories, and the apps change with it. The name of the chosen one is above the apps. A tap on the magnifier turns the whole bar into the search. The last symbol leads to the work apps, and there it has their switch beside it.",
+          "Egyetlen sáv a külső alkalmazásfiókban",
+          "A vásznon a kereső, a kategóriák és a profil egy közös sávba került. Húzd végig az ujjad a kategóriák ikonjain, és az alkalmazások vele együtt váltanak. A kiválasztott neve az alkalmazások felett áll. A nagyítóra koppintva az egész sáv keresővé nyílik. Az utolsó jel a munkahelyi alkalmazásokhoz visz, és ott mellette van a kapcsolójuk."
+        ],
+        [
+          "What is for all widgets says so",
+          "In the menu of a widget, under Widget look, the choice of glass or flat has a heading of its own, for it is about the cards of all widgets at once.",
+          "Látszik, mi vonatkozik minden widgetre",
+          "Egy widget menüjében, a Widget kinézete alatt, az üveg vagy sima anyag választása külön címet kapott, mert egyszerre az összes widget kártyájára vonatkozik."
+        ]
+      ]
+    },
     {
       "code": 138,
       "name": "3.0.2",
@@ -2596,6 +2614,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-138.apk",
-  "size": 3548179
+  "file": "FoldLauncher-139.apk",
+  "size": 3555159
 }
