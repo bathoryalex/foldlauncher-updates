@@ -1,8 +1,38 @@
 {
-  "code": 135,
-  "name": "2.5.3",
-  "notes": "• Battery as one large ring: The widget with the battery of your devices shows a large ring when only the phone is there, with how long it lasts or when it will be full. As soon as earphones or a watch connect, the list is back.\n• Fixed: maps without a rim: The glass rim now also comes on widgets that show their map or photo in a way the launcher did not know, such as the one of Samsung Find.",
+  "code": 136,
+  "name": "3.0",
+  "notes": "• Choose your home style: Settings, Home style: App list with favourites and letters, or Canvas + app drawer with pages, folders and widgets. The cover and the inner screen each have their own, in any pairing, and phones that do not unfold have one choice. Each style keeps its own layout, so nothing is lost when you change.\n• The app list on the inner screen: Your favourites and the letters stand at the right, and the clock with pages of widgets at the left. When you touch the letters, only the right side turns into the list. For the left hand the sides can be swapped.\n• The canvas on the cover screen: Place icons, folders and widgets freely on several pages, with a dock at the bottom and 4 or 5 columns. Swipe up for the app drawer: its categories stand in a row above the search. The first time your favourites are already on it.\n• Fixed: colours that were not kept: Swiping back or touching the picture on the Buttons and search page could change the colour you had just chosen. The picture is now only touched for its colours with the dropper. The colour, icon and clock pages have a Save button, tell when something was saved, and ask before changes are lost. The taskbar takes the new colour at once.",
   "changes": [
+    {
+      "code": 136,
+      "name": "3.0",
+      "items": [
+        [
+          "Choose your home style",
+          "Settings, Home style: App list with favourites and letters, or Canvas + app drawer with pages, folders and widgets. The cover and the inner screen each have their own, in any pairing, and phones that do not unfold have one choice. Each style keeps its own layout, so nothing is lost when you change.",
+          "Választható kezdőképernyő-stílus",
+          "Beállítások, Kezdőképernyő stílusa: Applista kedvencekkel és betűkkel, vagy Vászon + alkalmazásfiók oldalakkal, mappákkal és widgetekkel. A külső és a belső kijelzőnek külön stílusa van, tetszőleges párosításban, a nem kinyitható telefonokon pedig egy választás van. Mindkét stílus megőrzi a saját elrendezését, így váltáskor semmi nem vész el."
+        ],
+        [
+          "The app list on the inner screen",
+          "Your favourites and the letters stand at the right, and the clock with pages of widgets at the left. When you touch the letters, only the right side turns into the list. For the left hand the sides can be swapped.",
+          "Applista a belső kijelzőn",
+          "A kedvenceid és a betűk a jobb oldalon vannak, bal oldalon az óra és a widgetek oldalai. Ha a betűkhöz érsz, csak a jobb oldal alakul át listává. Balkezeseknek a két oldal felcserélhető."
+        ],
+        [
+          "The canvas on the cover screen",
+          "Place icons, folders and widgets freely on several pages, with a dock at the bottom and 4 or 5 columns. Swipe up for the app drawer: its categories stand in a row above the search. The first time your favourites are already on it.",
+          "Vászon a külső kijelzőn",
+          "Szabadon elhelyezhető ikonok, mappák és widgetek több oldalon, alul dokkal, 4 vagy 5 oszloppal. Felfelé húzva jön az alkalmazásfiók, a kategóriák egy sorban a kereső felett vannak. Az első alkalommal a kedvenceid már rajta vannak."
+        ],
+        [
+          "Fixed: colours that were not kept",
+          "Swiping back or touching the picture on the Buttons and search page could change the colour you had just chosen. The picture is now only touched for its colours with the dropper. The colour, icon and clock pages have a Save button, tell when something was saved, and ask before changes are lost. The taskbar takes the new colour at once.",
+          "Javítva: elvesző színek",
+          "A Gombok és kereső oldalon a visszahúzás vagy a kép megérintése átírhatta az épp beállított színt. A kép mostantól csak a pipettával ad színt. A szín, az ikonok és az óra oldalán Mentés gomb van, szól, ha elmentett valamit, és rákérdez, mielőtt módosítás veszne el. A tálca azonnal átveszi az új színt."
+        ]
+      ]
+    },
     {
       "code": 135,
       "name": "2.5.3",
@@ -2536,6 +2566,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-135.apk",
-  "size": 3505439
+  "file": "FoldLauncher-136.apk",
+  "size": 3545975
 }
