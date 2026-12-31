@@ -1,8 +1,32 @@
 {
-  "code": 124,
-  "name": "2.0",
-  "notes": "• A panel before screen recording: Hold the screenshot button and a card in the launcher's own design asks what to record: the whole screen or a part of it that you frame yourself, without sound, with the phone's sound or with the microphone too. The countdown and recording without the taskbar are chosen there as well, no longer in the settings. It remembers what you chose.\n• Taps in recordings: Rings show where you tap. In the launcher they follow your finger. In other apps Android only tells what was tapped, so the ring is in its middle, and not every app tells. What you type on the keyboard is never shown.\n• New version numbers: From now on the middle number grows with new features, and the last one with fixes only.",
+  "code": 125,
+  "name": "2.1",
+  "notes": "• Server and ticket widgets drawn anew: The launcher takes the numbers and buttons from widgets such as those of Docker Manager and BudapestGO and draws them in its own style: rings for processor, memory and disk with the containers below, or a ring with the time left on your pass. They adapt to every size, their buttons go on working, and they follow the material you chose for widget cards.\n• The original is one tap away: Hold the widget and open Widget look to choose between the new drawing, the app's contents on a card, and the widget as the app made it.\n• Icons in the widget list: The apps in the list for adding widgets now have the icon style you chose, also parts of the phone such as Device care.",
   "changes": [
+    {
+      "code": 125,
+      "name": "2.1",
+      "items": [
+        [
+          "Server and ticket widgets drawn anew",
+          "The launcher takes the numbers and buttons from widgets such as those of Docker Manager and BudapestGO and draws them in its own style: rings for processor, memory and disk with the containers below, or a ring with the time left on your pass. They adapt to every size, their buttons go on working, and they follow the material you chose for widget cards.",
+          "Átrajzolt szerver- és jegywidgetek",
+          "A launcher a Docker Manager és a BudapestGO widgetjéhez hasonlókról átveszi a számokat és a gombokat, és a saját stílusában rajzolja meg őket: a processzor, a memória és a lemez gyűrűként látszik, alatta a konténerek, a bérletnél pedig egy gyűrű mutatja a hátralévő időt. Minden mérethez igazodnak, a gombjaik működnek, és követik a widgetkártyákhoz választott anyagot."
+        ],
+        [
+          "The original is one tap away",
+          "Hold the widget and open Widget look to choose between the new drawing, the app's contents on a card, and the widget as the app made it.",
+          "Az eredeti is megmaradt",
+          "Tartsd nyomva a widgetet, és a Widget kinézete alatt választhatsz az átrajzolt, a kártyára tett és az eredeti változat között."
+        ],
+        [
+          "Icons in the widget list",
+          "The apps in the list for adding widgets now have the icon style you chose, also parts of the phone such as Device care.",
+          "Ikonok a widgetlistában",
+          "A widget hozzáadásakor látható lista ikonjai is a választott ikonstílust követik, a telefon saját részeié is, például az Eszközfelügyeleté."
+        ]
+      ]
+    },
     {
       "code": 124,
       "name": "2.0",
@@ -2242,6 +2266,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-124.apk",
-  "size": 3344026
+  "file": "FoldLauncher-125.apk",
+  "size": 3368122
 }
