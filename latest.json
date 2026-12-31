@@ -1,8 +1,20 @@
 {
-  "code": 136,
-  "name": "3.0",
-  "notes": "• Choose your home style: Settings, Home style: App list with favourites and letters, or Canvas + app drawer with pages, folders and widgets. The cover and the inner screen each have their own, in any pairing, and phones that do not unfold have one choice. Each style keeps its own layout, so nothing is lost when you change.\n• The app list on the inner screen: Your favourites and the letters stand at the right, and the clock with pages of widgets at the left. When you touch the letters, only the right side turns into the list. For the left hand the sides can be swapped.\n• The canvas on the cover screen: Place icons, folders and widgets freely on several pages, with a dock at the bottom and 4 or 5 columns. Swipe up for the app drawer: its categories stand in a row above the search. The first time your favourites are already on it.\n• Fixed: colours that were not kept: Swiping back or touching the picture on the Buttons and search page could change the colour you had just chosen. The picture is now only touched for its colours with the dropper. The colour, icon and clock pages have a Save button, tell when something was saved, and ask before changes are lost. The taskbar takes the new colour at once.",
+  "code": 137,
+  "name": "3.0.1",
+  "notes": "• Fixed: widgets missing from the widget page: In 3.0, some widgets on the page beside the cover's home were not shown any more: those that were added while it was full. They are back in their places. When there is no room for a new one, the launcher now says so instead of laying it over others.",
   "changes": [
+    {
+      "code": 137,
+      "name": "3.0.1",
+      "items": [
+        [
+          "Fixed: widgets missing from the widget page",
+          "In 3.0, some widgets on the page beside the cover's home were not shown any more: those that were added while it was full. They are back in their places. When there is no room for a new one, the launcher now says so instead of laying it over others.",
+          "Javítva: eltűnt widgetek a widgetoldalon",
+          "A 3.0-ban a külső kezdőképernyő melletti oldalon nem látszott néhány widget: azok, amelyeket akkor vettél fel, amikor az oldal tele volt. Újra a helyükön vannak. Ha egy újnak nincs hely, a launcher mostantól szól, és nem teszi rá a többire."
+        ]
+      ]
+    },
     {
       "code": 136,
       "name": "3.0",
@@ -2566,6 +2578,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-136.apk",
-  "size": 3545975
+  "file": "FoldLauncher-137.apk",
+  "size": 3547355
 }
