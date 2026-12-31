@@ -1,8 +1,62 @@
 {
-  "code": 139,
-  "name": "3.1",
-  "notes": "• One bar for the cover's app drawer: In the canvas, the search, the categories and the profile now share one bar. Slide a finger along the icons of the categories, and the apps change with it. The name of the chosen one is above the apps. A tap on the magnifier turns the whole bar into the search. The last symbol leads to the work apps, and there it has their switch beside it.\n• What is for all widgets says so: In the menu of a widget, under Widget look, the choice of glass or flat has a heading of its own, for it is about the cards of all widgets at once.",
+  "code": 141,
+  "name": "3.3",
+  "notes": "• Home pages in one place: On a canvas, hold an empty place and choose Home pages. All pages are there side by side: hold one to move it, or tap it to make it the main page, hide it or remove it. The clock can go to any of them.\n• Pages for a time or place: A page can be the main one while you are at work, in the evening or at the weekend, and hidden for the rest of the time. Where you are stays on the phone.\n• The to-do list in a pop-up: A tap on the to-do widget opens the whole list. Tick, write, move and remove there, and everything is saved at once. The boxes can still be ticked on the widget itself.\n• Remove a whole stack: Hold a stack and choose Remove the whole stack. For a few seconds it can be undone.\n• Clearer names: What was called Home widget in the app list is now Clock and info, and Move widget is Move home screen apps.",
   "changes": [
+    {
+      "code": 141,
+      "name": "3.3",
+      "items": [
+        [
+          "Home pages in one place",
+          "On a canvas, hold an empty place and choose Home pages. All pages are there side by side: hold one to move it, or tap it to make it the main page, hide it or remove it. The clock can go to any of them.",
+          "A kezdőoldalak egy helyen",
+          "Vászon nézetben tartsd nyomva egy üres helyet, és válaszd a Kezdőoldalak pontot. Minden oldal ott van egymás mellett: nyomva tartva áthelyezheted, rákoppintva főoldallá teheted, elrejtheted vagy eltávolíthatod. Az óra bármelyikre átkerülhet."
+        ],
+        [
+          "Pages for a time or place",
+          "A page can be the main one while you are at work, in the evening or at the weekend, and hidden for the rest of the time. Where you are stays on the phone.",
+          "Oldalak időhöz vagy helyhez",
+          "Egy oldal lehet a főoldal munkahelyen, este vagy hétvégén, máskor pedig akár el is rejthető. A helyzeted a telefonon marad."
+        ],
+        [
+          "The to-do list in a pop-up",
+          "A tap on the to-do widget opens the whole list. Tick, write, move and remove there, and everything is saved at once. The boxes can still be ticked on the widget itself.",
+          "A teendőlista felugró ablakban",
+          "A teendő widgetre koppintva megnyílik a teljes lista. Ott pipálhatsz, írhatsz, átrendezhetsz és törölhetsz, és minden azonnal mentődik. A négyzeteket továbbra is kipipálhatod magán a widgeten."
+        ],
+        [
+          "Remove a whole stack",
+          "Hold a stack and choose Remove the whole stack. For a few seconds it can be undone.",
+          "Teljes pakli eltávolítása",
+          "Tartsd nyomva a paklit, és válaszd a Teljes pakli eltávolítása pontot. Néhány másodpercig visszavonható."
+        ],
+        [
+          "Clearer names",
+          "What was called Home widget in the app list is now Clock and info, and Move widget is Move home screen apps.",
+          "Egyértelműbb nevek",
+          "Az alkalmazáslista nézetben a Kezdőképernyő widgetje új neve Óra és infók, a Widget áthelyezése pedig Kezdőképernyő alkalmazásainak áthelyezése."
+        ]
+      ]
+    },
+    {
+      "code": 140,
+      "name": "3.2",
+      "items": [
+        [
+          "Search in the launcher settings",
+          "A search floats at the lower end of the settings. It finds every setting by the words in its name or description, and a tap brings you to it and lights it up.",
+          "Keresés a launcher beállításaiban",
+          "A beállítások alján egy lebegő kereső várja a szavaidat. Minden beállítást megtalál a neve vagy a leírása alapján, és egy koppintás odavisz, majd felvillantja a sort."
+        ],
+        [
+          "A large title, as in the phone's own settings",
+          "On the cover the settings begin with their name in the middle. It goes up into the line at the top as you scroll.",
+          "Nagy cím, mint a telefon saját beállításaiban",
+          "A külső kijelzőn a beállítások középen, nagy címmel kezdődnek. Görgetéskor a cím felmegy a felső sorba."
+        ]
+      ]
+    },
     {
       "code": 139,
       "name": "3.1",
@@ -2614,6 +2668,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-139.apk",
-  "size": 3555159
+  "file": "FoldLauncher-141.apk",
+  "size": 3602695
 }
