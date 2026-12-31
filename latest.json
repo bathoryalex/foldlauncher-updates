@@ -1,8 +1,32 @@
 {
-  "code": 123,
-  "name": "1.9.60",
-  "notes": "• Weather on the clock, one by one: Rain, snow and melting each have a switch of their own: Settings, Appearance, Weather on the clock. They used to have one together, under Agenda.",
+  "code": 124,
+  "name": "2.0",
+  "notes": "• A panel before screen recording: Hold the screenshot button and a card in the launcher's own design asks what to record: the whole screen or a part of it that you frame yourself, without sound, with the phone's sound or with the microphone too. The countdown and recording without the taskbar are chosen there as well, no longer in the settings. It remembers what you chose.\n• Taps in recordings: Rings show where you tap. In the launcher they follow your finger. In other apps Android only tells what was tapped, so the ring is in its middle, and not every app tells. What you type on the keyboard is never shown.\n• New version numbers: From now on the middle number grows with new features, and the last one with fixes only.",
   "changes": [
+    {
+      "code": 124,
+      "name": "2.0",
+      "items": [
+        [
+          "A panel before screen recording",
+          "Hold the screenshot button and a card in the launcher's own design asks what to record: the whole screen or a part of it that you frame yourself, without sound, with the phone's sound or with the microphone too. The countdown and recording without the taskbar are chosen there as well, no longer in the settings. It remembers what you chose.",
+          "Panel a képernyőfelvétel előtt",
+          "A képernyőkép gombot nyomva tartva a launcher saját stílusú panelje kérdezi meg, mi legyen a felvételen: a teljes képernyő vagy egy általad bekeretezett része, hang nélkül, a telefon hangjával vagy mikrofonnal is. A visszaszámlálás és a tálca nélküli felvétel is itt választható, nem a beállításokban. Megjegyzi, mit választottál."
+        ],
+        [
+          "Taps in recordings",
+          "Rings show where you tap. In the launcher they follow your finger. In other apps Android only tells what was tapped, so the ring is in its middle, and not every app tells. What you type on the keyboard is never shown.",
+          "Koppintások a felvételen",
+          "Karika mutatja, hova koppintasz. A launcherben követi az ujjad. Más alkalmazásokról az Android csak azt árulja el, mire koppintottál, ezért ott annak a közepén jelenik meg, és nem minden alkalmazás szól róla. A billentyűzeten beírtakat soha nem mutatja."
+        ],
+        [
+          "New version numbers",
+          "From now on the middle number grows with new features, and the last one with fixes only.",
+          "Új verziószámozás",
+          "Mostantól a középső szám új funkciónál lép, az utolsó pedig akkor, ha csak javítás van benne."
+        ]
+      ]
+    },
     {
       "code": 123,
       "name": "1.9.60",
@@ -2218,6 +2242,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-123.apk",
-  "size": 3325114
+  "file": "FoldLauncher-124.apk",
+  "size": 3344026
 }
