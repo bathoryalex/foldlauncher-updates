@@ -1,8 +1,20 @@
 {
-  "code": 132,
-  "name": "2.5",
-  "notes": "• nCore widget: A widget for your running torrents: how many run, how fast, and which ones still have to be seeded, stopped ones first. It needs the new version of the nCore app, which passes on numbers and names only.\n• A page of widgets on the cover: Hold an empty place on the closed phone's home and choose Widget page. From then on you swipe right for a page with room for any widgets: move, resize and stack them as inside.\n• New pages inside: Hold an empty place on the unfolded home to add a page or remove one. A page you added stays even when it is empty.\n• Timers: Tea, pasta, pizza and gaming are there from the start, with a sign of a game controller. Times you changed stay as they are.",
+  "code": 133,
+  "name": "2.5.1",
+  "notes": "• Calls behind the taskbar: The phone's own green call timer no longer shows through between the taskbar's icons over the app list and the recent apps.",
   "changes": [
+    {
+      "code": 133,
+      "name": "2.5.1",
+      "items": [
+        [
+          "Calls behind the taskbar",
+          "The phone's own green call timer no longer shows through between the taskbar's icons over the app list and the recent apps.",
+          "Hívás a tálca mögött",
+          "A telefon saját zöld hívásszámlálója többé nem üt át a tálca ikonjai között az alkalmazáslista és a legutóbbiak fölött."
+        ]
+      ]
+    },
     {
       "code": 132,
       "name": "2.5",
@@ -2476,6 +2488,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-132.apk",
-  "size": 3493207
+  "file": "FoldLauncher-133.apk",
+  "size": 3493599
 }
