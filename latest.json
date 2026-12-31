@@ -1,8 +1,68 @@
 {
-  "code": 130,
-  "name": "2.4.2",
-  "notes": "• Freezing after unfolding: A ticket or pass widget that shows until when it is good could stop the launcher for ever, as its card was drawn before it had a size. That is over.\n• Test log: After a freeze it now really tells where the launcher stopped.",
+  "code": 132,
+  "name": "2.5",
+  "notes": "• nCore widget: A widget for your running torrents: how many run, how fast, and which ones still have to be seeded, stopped ones first. It needs the new version of the nCore app, which passes on numbers and names only.\n• A page of widgets on the cover: Hold an empty place on the closed phone's home and choose Widget page. From then on you swipe right for a page with room for any widgets: move, resize and stack them as inside.\n• New pages inside: Hold an empty place on the unfolded home to add a page or remove one. A page you added stays even when it is empty.\n• Timers: Tea, pasta, pizza and gaming are there from the start, with a sign of a game controller. Times you changed stay as they are.",
   "changes": [
+    {
+      "code": 132,
+      "name": "2.5",
+      "items": [
+        [
+          "nCore widget",
+          "A widget for your running torrents: how many run, how fast, and which ones still have to be seeded, stopped ones first. It needs the new version of the nCore app, which passes on numbers and names only.",
+          "Az nCore widgetje",
+          "Widget a futó torrentjeidhez: mennyi fut, milyen gyorsan, és mit kell még seedelni, a leálltakkal az elején. Az nCore app új verziója kell hozzá, amely csak számokat és neveket ad át."
+        ],
+        [
+          "A page of widgets on the cover",
+          "Hold an empty place on the closed phone's home and choose Widget page. From then on you swipe right for a page with room for any widgets: move, resize and stack them as inside.",
+          "Widgetoldal kint",
+          "Az összecsukott telefon főoldalán tartsd nyomva az üres helyet, és válaszd a Widgetoldalt. Ezután jobbra húzva egy olyan oldal jön elő, amelyen bármilyen widget elfér: ugyanúgy mozgathatod, méretezheted és rakhatod egymásra őket, mint bent."
+        ],
+        [
+          "New pages inside",
+          "Hold an empty place on the unfolded home to add a page or remove one. A page you added stays even when it is empty.",
+          "Új oldalak bent",
+          "A kinyitott főoldalon az üres helyet nyomva tartva új oldalt adhatsz hozzá, vagy elvehetsz egyet. A hozzáadott oldal üresen is megmarad."
+        ],
+        [
+          "Timers",
+          "Tea, pasta, pizza and gaming are there from the start, with a sign of a game controller. Times you changed stay as they are.",
+          "Időzítők",
+          "Alapból tea, tészta, pizza és játék van fent, új kontroller jellel. Amit átírtál, az marad."
+        ]
+      ]
+    },
+    {
+      "code": 131,
+      "name": "2.4.3",
+      "items": [
+        [
+          "Pop-up cards of glass",
+          "Notes, timers, countdowns, folder names and all other cards that pop up are now of the glass you chose. With a black colour their buttons and switches are visible again.",
+          "Üveg felugró ablakok",
+          "A jegyzet, az időzítő, a visszaszámláló, a mappanév és minden más felugró ablak a választott üvegből készül. Fekete színnel is látszanak a gombjaik és kapcsolóik."
+        ],
+        [
+          "Choosing switches",
+          "The Switches widget is now edited the way it looks: tap to add or remove, hold and drag to move.",
+          "Kapcsolók választása",
+          "A Kapcsolók widgetet úgy szerkeszted, ahogy kinéz: koppintással adsz hozzá vagy veszel el, nyomva tartva mozgatsz."
+        ],
+        [
+          "Wi-Fi and NFC",
+          "They open the phone's full settings page instead of Android's plain small panel.",
+          "Wi-Fi és NFC",
+          "Az Android egyszerű kis panelje helyett a telefon teljes beállítási oldala nyílik meg."
+        ],
+        [
+          "Pizza",
+          "A new sign for timers and countdowns.",
+          "Pizza",
+          "Új jel az időzítőkhöz és a visszaszámlálókhoz."
+        ]
+      ]
+    },
     {
       "code": 130,
       "name": "2.4.2",
@@ -2416,6 +2476,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-130.apk",
-  "size": 3460175
+  "file": "FoldLauncher-132.apk",
+  "size": 3493207
 }
