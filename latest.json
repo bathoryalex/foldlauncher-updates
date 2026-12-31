@@ -1,8 +1,26 @@
 {
-  "code": 134,
-  "name": "2.5.2",
-  "notes": "• The nCore list scrolls: Pull the list in the widget up or down to see all torrents. In a stack a swipe still turns the cards, and the last line tells how many more there are.\n• Uploaded so far: The nCore widget also shows how much you have uploaded in all. It needs version 1.0.30 of the nCore app.\n• Depth on every page: With the moving picture turned on, it also follows the phone behind the page of widgets on the cover and behind the other pages inside, not just on the first one.\n• Maps and photos on glass: A widget that is all picture, such as a map, now has the same rim as the other cards, and a very light one is a little darker, so that it no longer stands out.",
+  "code": 135,
+  "name": "2.5.3",
+  "notes": "• Battery as one large ring: The widget with the battery of your devices shows a large ring when only the phone is there, with how long it lasts or when it will be full. As soon as earphones or a watch connect, the list is back.\n• Fixed: maps without a rim: The glass rim now also comes on widgets that show their map or photo in a way the launcher did not know, such as the one of Samsung Find.",
   "changes": [
+    {
+      "code": 135,
+      "name": "2.5.3",
+      "items": [
+        [
+          "Battery as one large ring",
+          "The widget with the battery of your devices shows a large ring when only the phone is there, with how long it lasts or when it will be full. As soon as earphones or a watch connect, the list is back.",
+          "Akku egy nagy gyűrűben",
+          "Az eszközök töltöttségét mutató widgeten egy nagy gyűrű látszik, ha csak a telefon van ott, és az is, meddig bírja, vagy mikor lesz tele. Ha fülhallgató vagy óra csatlakozik, visszajön a lista."
+        ],
+        [
+          "Fixed: maps without a rim",
+          "The glass rim now also comes on widgets that show their map or photo in a way the launcher did not know, such as the one of Samsung Find.",
+          "Javítva: perem nélküli térképek",
+          "Az üvegperem most azokra a widgetekre is rákerül, amelyek a launcher által eddig nem ismert módon mutatják a térképet vagy a fotót, például a Samsung Find widgetjére."
+        ]
+      ]
+    },
     {
       "code": 134,
       "name": "2.5.2",
@@ -2518,6 +2536,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-134.apk",
-  "size": 3500647
+  "file": "FoldLauncher-135.apk",
+  "size": 3505439
 }
