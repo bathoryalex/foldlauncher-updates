@@ -1,8 +1,38 @@
 {
-  "code": 141,
-  "name": "3.3",
-  "notes": "• Home pages in one place: On a canvas, hold an empty place and choose Home pages. All pages are there side by side: hold one to move it, or tap it to make it the main page, hide it or remove it. The clock can go to any of them.\n• Pages for a time or place: A page can be the main one while you are at work, in the evening or at the weekend, and hidden for the rest of the time. Where you are stays on the phone.\n• The to-do list in a pop-up: A tap on the to-do widget opens the whole list. Tick, write, move and remove there, and everything is saved at once. The boxes can still be ticked on the widget itself.\n• Remove a whole stack: Hold a stack and choose Remove the whole stack. For a few seconds it can be undone.\n• Clearer names: What was called Home widget in the app list is now Clock and info, and Move widget is Move home screen apps.",
+  "code": 142,
+  "name": "3.4",
+  "notes": "• Coloured glass: In Appearance, Buttons and search, a colour now goes into the liquid or frosted glass itself: search, buttons, tabs, letters, dock and menus. A slider sets how strong it is, and Clear leaves the glass as it was.\n• Softer frosted glass: Frosted glass is now evenly blurred up to its edge and keeps the colours of what is behind it. Instead of a thick rim there is only a fine line of light.\n• Panels in the settings match their page: When the settings are light or dark, the panels that open there, such as What's new, are dark grey with a blue button, and no longer in the colour of the buttons and search.\n• Finding where you are: Adding a place for a home page now asks everything the phone has, GPS included, tells you when location is off, and can be tried again without writing the name anew.",
   "changes": [
+    {
+      "code": 142,
+      "name": "3.4",
+      "items": [
+        [
+          "Coloured glass",
+          "In Appearance, Buttons and search, a colour now goes into the liquid or frosted glass itself: search, buttons, tabs, letters, dock and menus. A slider sets how strong it is, and Clear leaves the glass as it was.",
+          "Színes üveg",
+          "A Megjelenés, Gombok és kereső oldalon a szín már magába a folyékony vagy matt üvegbe kerül: keresés, gombok, fülek, betűk, dokk és menük. Az erősségét csúszka állítja, az Áttetsző pedig olyannak hagyja az üveget, amilyen volt."
+        ],
+        [
+          "Softer frosted glass",
+          "Frosted glass is now evenly blurred up to its edge and keeps the colours of what is behind it. Instead of a thick rim there is only a fine line of light.",
+          "Lágyabb matt üveg",
+          "A matt üveg most a széléig egyenletesen elmosott, és megtartja a mögötte lévő kép színeit. A vastag perem helyett csak egy finom fénycsík van rajta."
+        ],
+        [
+          "Panels in the settings match their page",
+          "When the settings are light or dark, the panels that open there, such as What's new, are dark grey with a blue button, and no longer in the colour of the buttons and search.",
+          "A beállítások paneljei illenek az oldalhoz",
+          "Ha a beállítások világosak vagy sötétek, az ott megnyíló panelek, például az Újdonságok, sötétszürkék kék gombbal, és már nem a gombok és a kereső színét kapják."
+        ],
+        [
+          "Finding where you are",
+          "Adding a place for a home page now asks everything the phone has, GPS included, tells you when location is off, and can be tried again without writing the name anew.",
+          "Biztosabb helymeghatározás",
+          "Ha helyet adsz egy kezdőoldalhoz, a launcher már a telefon minden forrását megkérdezi, a GPS-t is. Szól, ha a helymeghatározás ki van kapcsolva, és a név újbóli beírása nélkül is újrapróbálható."
+        ]
+      ]
+    },
     {
       "code": 141,
       "name": "3.3",
@@ -2668,6 +2698,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-141.apk",
-  "size": 3602695
+  "file": "FoldLauncher-142.apk",
+  "size": 3608243
 }
