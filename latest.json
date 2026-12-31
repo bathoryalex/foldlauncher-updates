@@ -1,8 +1,62 @@
 {
-  "code": 127,
-  "name": "2.3",
-  "notes": "• Is it a lot?: The Resources page now tells about the battery on every phone: how much of a full battery the launcher took for its work and how much the display did, what the phone used in all, and whether its work is little, normal or a lot. The row below opens the phone's list of all apps.\n• Less work in the background: Long song titles run past twice and then once in a while instead of all the time, the ring around the camera calms down after a while, and rain and snow need fewer pictures. All of this went on over other apps or for as long as the home was open.\n• Stopwatch: A new widget of the launcher: a tap starts and stops it, and it keeps your laps. It goes on even when the phone was off.\n• No more empty previews: Some apps, such as Samsung's Clock, gave the widget list an empty card. In that case you now see their picture or at least their icon.\n• Back leads home: If you opened a launcher screen from the home, such as Wallpaper and clock, back could lead to settings that were left open earlier. Now it leads back to where you came from.",
+  "code": 128,
+  "name": "2.4",
+  "notes": "• Timer: Your own times on a widget: tea, pasta, laundry or whatever you add. One tap starts it, the phone's own clock rings, and the widget shows how much is left.\n• Countdown: How many days there are until a holiday, an exam or a birthday. What comes every year starts again by itself.\n• To do: A list to tick off right on the home screen. What is done goes to the bottom. Every widget has its own list.\n• Connected devices: The battery of the phone, the earphones and the watch side by side. A device that does not tell its battery is not shown.\n• Sun and moon: Sunrise, sunset, where the sun is now, and what the moon looks like. It is worked out on the phone, for the place chosen for the weather.\n• Switches: Torch, sound, do not disturb and rotation with one tap. Android does not let a launcher switch Wi-Fi, hotspot and the like, so those open the phone's own page. You choose which ones are there.\n• Compass: It turns with the phone, and works only while you see it. With the weather on, large ones also tell how high you are.\n• Changing them: Hold one of these widgets and choose Edit to change what is on it.",
   "changes": [
+    {
+      "code": 128,
+      "name": "2.4",
+      "items": [
+        [
+          "Timer",
+          "Your own times on a widget: tea, pasta, laundry or whatever you add. One tap starts it, the phone's own clock rings, and the widget shows how much is left.",
+          "Időzítő",
+          "Saját idők egy widgeten: tea, tészta, mosás, vagy amit felveszel. Egy koppintás elindítja, a telefon saját órája csörög, a widget pedig mutatja, mennyi van még hátra."
+        ],
+        [
+          "Countdown",
+          "How many days there are until a holiday, an exam or a birthday. What comes every year starts again by itself.",
+          "Visszaszámláló",
+          "Hány nap van még a nyaralásig, a vizsgáig vagy egy születésnapig. Ami minden évben jön, magától újraindul."
+        ],
+        [
+          "To do",
+          "A list to tick off right on the home screen. What is done goes to the bottom. Every widget has its own list.",
+          "Teendők",
+          "Kipipálható lista a kezdőképernyőn. Ami kész, az aljára kerül. Minden widgetnek saját listája van."
+        ],
+        [
+          "Connected devices",
+          "The battery of the phone, the earphones and the watch side by side. A device that does not tell its battery is not shown.",
+          "Csatlakoztatott eszközök",
+          "A telefon, a fülhallgató és az óra töltöttsége egymás mellett. Amelyik eszköz nem árulja el a töltöttségét, az nem jelenik meg."
+        ],
+        [
+          "Sun and moon",
+          "Sunrise, sunset, where the sun is now, and what the moon looks like. It is worked out on the phone, for the place chosen for the weather.",
+          "Nap és hold",
+          "Napkelte, napnyugta, hol jár most a nap, és milyen a hold. A telefon számolja ki, az időjáráshoz kiválasztott helyre."
+        ],
+        [
+          "Switches",
+          "Torch, sound, do not disturb and rotation with one tap. Android does not let a launcher switch Wi-Fi, hotspot and the like, so those open the phone's own page. You choose which ones are there.",
+          "Kapcsolók",
+          "Zseblámpa, hang, ne zavarjanak és forgatás egy koppintással. A Wi-Fit, a hotspotot és társaikat az Android nem engedi kapcsolni, ezért azok a telefon saját oldalát nyitják meg. Te választod ki, melyik legyen ott."
+        ],
+        [
+          "Compass",
+          "It turns with the phone, and works only while you see it. With the weather on, large ones also tell how high you are.",
+          "Iránytű",
+          "A telefonnal együtt fordul, és csak addig működik, amíg látod. Bekapcsolt időjárásnál a nagy méret azt is írja, milyen magasan vagy."
+        ],
+        [
+          "Changing them",
+          "Hold one of these widgets and choose Edit to change what is on it.",
+          "Módosítás",
+          "Tartsd nyomva valamelyik ilyen widgetet, és a Szerkesztés pontnál módosíthatod, mi legyen rajta."
+        ]
+      ]
+    },
     {
       "code": 127,
       "name": "2.3",
@@ -2326,6 +2380,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-127.apk",
-  "size": 3389802
+  "file": "FoldLauncher-128.apk",
+  "size": 3454975
 }
