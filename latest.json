@@ -1,8 +1,26 @@
 {
-  "code": 129,
-  "name": "2.4.1",
-  "notes": "• Freezing after unfolding: The new widgets asked Bluetooth, the camera and the switches in a way that could stop the whole launcher until they answered. Now that happens in the background.\n• A home in any case: If the launcher has stopped, the new widgets are paused at the next start and go on with a tap. The test log now tells where it stopped.",
+  "code": 130,
+  "name": "2.4.2",
+  "notes": "• Freezing after unfolding: A ticket or pass widget that shows until when it is good could stop the launcher for ever, as its card was drawn before it had a size. That is over.\n• Test log: After a freeze it now really tells where the launcher stopped.",
   "changes": [
+    {
+      "code": 130,
+      "name": "2.4.2",
+      "items": [
+        [
+          "Freezing after unfolding",
+          "A ticket or pass widget that shows until when it is good could stop the launcher for ever, as its card was drawn before it had a size. That is over.",
+          "Fagyás kinyitáskor",
+          "Egy jegy- vagy bérletwidget, amelyen lejárati idő van, végleg megállíthatta a launchert, mert a kártyáját előbb rajzolta ki, mint hogy mérete lett volna. Ez megszűnt."
+        ],
+        [
+          "Test log",
+          "After a freeze it now really tells where the launcher stopped.",
+          "Tesztnapló",
+          "Fagyás után most már tényleg megmutatja, hol állt meg a launcher."
+        ]
+      ]
+    },
     {
       "code": 129,
       "name": "2.4.1",
@@ -2398,6 +2416,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-129.apk",
-  "size": 3459427
+  "file": "FoldLauncher-130.apk",
+  "size": 3460175
 }
