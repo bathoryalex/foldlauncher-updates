@@ -1,8 +1,38 @@
 {
-  "code": 120,
-  "name": "1.9.57",
-  "notes": "• Widgets of any size: A widget is no longer bound to the columns and rows of the icons: it is exactly as large as you pull its frame. It catches lightly at the icons, at the edges of other widgets, and where it is a square. Icons make room for it by themselves.\n• The app's own background always goes: Some apps build their widget anew for each size, and their background was back after resizing. Now it goes every time, and so does the empty margin around it.\n• Widgets of the same glass as the icons: The glass is lighter, and its edge is as thick and round as that of the icons. Dark buttons of other apps let it shine through.\n• The app list from the left edge too: On the cover screen, slide a finger up and down at the left edge: the letters come out at the right, as when you touch them there. You can turn it off in the settings, under Cover screen.\n• Trying the weather out: It showed nothing while the battery saver was on. Now it does, and says that the home waits until the battery saver is off.\n• Words are not cut off: Where a button of a widget would only show the beginning of a word, all of it is shown a little smaller.",
+  "code": 121,
+  "name": "1.9.58",
+  "notes": "• Widgets in a stack on the cover screen: Hold the widget and choose Stack a widget on it, or drag one out of the widget sheet onto it. Pull the top one down for the next, or up to bring the last one back. Its menu is about the widget on top.\n• Widgets made for black can be read on glass: Their text was turned dark. Now it keeps its colours and gets as light as it has to be on the card.\n• Small widgets do not fall apart: Words and numbers are no longer torn in two or cut off: a title gets another line where there is room, and otherwise all of it is shown a little smaller.\n• The background goes from high widgets, too: A low card in a high place kept its own background.",
   "changes": [
+    {
+      "code": 121,
+      "name": "1.9.58",
+      "items": [
+        [
+          "Widgets in a stack on the cover screen",
+          "Hold the widget and choose Stack a widget on it, or drag one out of the widget sheet onto it. Pull the top one down for the next, or up to bring the last one back. Its menu is about the widget on top.",
+          "Widgetpakli a külső kijelzőn is",
+          "Tartsd nyomva a widgetet, és válaszd az Új widget a paklira pontot, vagy a widgetválasztóból húzz rá egyet. Húzd le a felsőt a következőhöz, vagy fel, hogy az utolsó visszajöjjön. A menüje mindig a felül lévő widgetre vonatkozik."
+        ],
+        [
+          "Widgets made for black can be read on glass",
+          "Their text was turned dark. Now it keeps its colours and gets as light as it has to be on the card.",
+          "A feketére készült widgetek üvegen is olvashatók",
+          "A feliratuk sötétre váltott. Most megtartja a színét, és annyira világos, amennyire a kártyán kell."
+        ],
+        [
+          "Small widgets do not fall apart",
+          "Words and numbers are no longer torn in two or cut off: a title gets another line where there is room, and otherwise all of it is shown a little smaller.",
+          "A kicsi widget nem esik szét",
+          "Nem törik ketté és nem vágódnak le a szavak és a számok: ha van hely, a cím új sort kap, különben az egész kicsit kisebben látszik."
+        ],
+        [
+          "The background goes from high widgets, too",
+          "A low card in a high place kept its own background.",
+          "A magas widgetekről is lekerül a háttér",
+          "Ha az app kártyája alacsony volt, a helye pedig magas, ott maradt a saját háttere."
+        ]
+      ]
+    },
     {
       "code": 120,
       "name": "1.9.57",
@@ -2158,6 +2188,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-120.apk",
-  "size": 3308318
+  "file": "FoldLauncher-121.apk",
+  "size": 3317218
 }
