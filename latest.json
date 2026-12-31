@@ -1,8 +1,26 @@
 {
-  "code": 137,
-  "name": "3.0.1",
-  "notes": "• Fixed: widgets missing from the widget page: In 3.0, some widgets on the page beside the cover's home were not shown any more: those that were added while it was full. They are back in their places. When there is no room for a new one, the launcher now says so instead of laying it over others.",
+  "code": 138,
+  "name": "3.0.2",
+  "notes": "• Fixed: colour sliders jumped back: In 3.0 a colour of your own went back to the old one as soon as you lifted your finger, on the pages for buttons, icons, the clock and the night clock. It stays now.\n• Categories are easy to read on the cover: In the app drawer of the canvas, the row of categories has a ground of its own, like the search below it, so the apps no longer run into its names.",
   "changes": [
+    {
+      "code": 138,
+      "name": "3.0.2",
+      "items": [
+        [
+          "Fixed: colour sliders jumped back",
+          "In 3.0 a colour of your own went back to the old one as soon as you lifted your finger, on the pages for buttons, icons, the clock and the night clock. It stays now.",
+          "Javítva: visszaugró színcsúszkák",
+          "A 3.0-ban a saját szín visszaugrott a régire, amint felemelted az ujjad: a gombok, az ikonok, az óra és az éjszakai óra oldalán. Mostantól ott marad."
+        ],
+        [
+          "Categories are easy to read on the cover",
+          "In the app drawer of the canvas, the row of categories has a ground of its own, like the search below it, so the apps no longer run into its names.",
+          "Jól olvasható kategóriák a külső kijelzőn",
+          "A vászon alkalmazásfiókjában a kategóriák sora saját hátteret kapott, olyat, mint az alatta lévő kereső, így az alkalmazások nem folynak bele a nevekbe."
+        ]
+      ]
+    },
     {
       "code": 137,
       "name": "3.0.1",
@@ -2578,6 +2596,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-137.apk",
-  "size": 3547355
+  "file": "FoldLauncher-138.apk",
+  "size": 3548179
 }
