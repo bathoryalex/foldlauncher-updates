@@ -1,8 +1,32 @@
 {
-  "code": 142,
-  "name": "3.4",
-  "notes": "• Coloured glass: In Appearance, Buttons and search, a colour now goes into the liquid or frosted glass itself: search, buttons, tabs, letters, dock and menus. A slider sets how strong it is, and Clear leaves the glass as it was.\n• Softer frosted glass: Frosted glass is now evenly blurred up to its edge and keeps the colours of what is behind it. Instead of a thick rim there is only a fine line of light.\n• Panels in the settings match their page: When the settings are light or dark, the panels that open there, such as What's new, are dark grey with a blue button, and no longer in the colour of the buttons and search.\n• Finding where you are: Adding a place for a home page now asks everything the phone has, GPS included, tells you when location is off, and can be tried again without writing the name anew.",
+  "code": 143,
+  "name": "3.5",
+  "notes": "• Each screen in its own colour: Buttons and search can have another glass and colour on the inner screen than on the cover: choose Cover, Inner or Both at the top of that page. The same goes for widgets and the cards of ongoing activities, in Appearance.\n• Widgets in the colour of the buttons: In Appearance, Widgets in the same colour puts the colour of buttons and search into the glass of the widgets too. What they show in nearly the same colour becomes paler, so that it can still be seen.\n• Coloured glass icons: Clear icons can be coloured now, besides light and dark. Each screen has its own colour and strength.",
   "changes": [
+    {
+      "code": 143,
+      "name": "3.5",
+      "items": [
+        [
+          "Each screen in its own colour",
+          "Buttons and search can have another glass and colour on the inner screen than on the cover: choose Cover, Inner or Both at the top of that page. The same goes for widgets and the cards of ongoing activities, in Appearance.",
+          "Minden kijelző a saját színében",
+          "A gombok és a kereső üvege és színe a belső kijelzőn más lehet, mint a külsőn: az oldal tetején választhatsz, hogy a külsőre, a belsőre vagy mindkettőre vonatkozzon. A widgeteknél és a folyamatban lévő dolgok kártyáinál ugyanígy, a Megjelenés oldalon."
+        ],
+        [
+          "Widgets in the colour of the buttons",
+          "In Appearance, Widgets in the same colour puts the colour of buttons and search into the glass of the widgets too. What they show in nearly the same colour becomes paler, so that it can still be seen.",
+          "Widgetek a gombok színében",
+          "A Megjelenés oldalon a Widgetek ugyanabban a színben kapcsoló a widgetek üvegébe is beleteszi a gombok és a kereső színét. Ami rajtuk majdnem ugyanilyen színű, halványabb lesz, hogy látszódjon."
+        ],
+        [
+          "Coloured glass icons",
+          "Clear icons can be coloured now, besides light and dark. Each screen has its own colour and strength.",
+          "Színes üvegikonok",
+          "Az áttetsző ikonok a világos és a sötét mellett most már színesek is lehetnek. Mindkét kijelzőnek saját színe és erőssége van."
+        ]
+      ]
+    },
     {
       "code": 142,
       "name": "3.4",
@@ -2698,6 +2722,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-142.apk",
-  "size": 3608243
+  "file": "FoldLauncher-143.apk",
+  "size": 3617839
 }
