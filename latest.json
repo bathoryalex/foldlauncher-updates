@@ -1,8 +1,44 @@
 {
-  "code": 126,
-  "name": "2.2",
-  "notes": "• Better line icons: The line icons are now made from the sign of every app without its background. They look equally large, sit in the middle, and nothing is cut off any more.\n• Line icons on the inner screen too: You can now choose the Lines style for the inner screen as well: on the home, in the dock, on the taskbar and in the app list. Your icon pack applies there too.\n• A colour for line icons: Under Icons you can choose their colour with the sliders, from your wallpaper or from the screen, separately for each display. White is the default.",
+  "code": 127,
+  "name": "2.3",
+  "notes": "• Is it a lot?: The Resources page now tells about the battery on every phone: how much of a full battery the launcher took for its work and how much the display did, what the phone used in all, and whether its work is little, normal or a lot. The row below opens the phone's list of all apps.\n• Less work in the background: Long song titles run past twice and then once in a while instead of all the time, the ring around the camera calms down after a while, and rain and snow need fewer pictures. All of this went on over other apps or for as long as the home was open.\n• Stopwatch: A new widget of the launcher: a tap starts and stops it, and it keeps your laps. It goes on even when the phone was off.\n• No more empty previews: Some apps, such as Samsung's Clock, gave the widget list an empty card. In that case you now see their picture or at least their icon.\n• Back leads home: If you opened a launcher screen from the home, such as Wallpaper and clock, back could lead to settings that were left open earlier. Now it leads back to where you came from.",
   "changes": [
+    {
+      "code": 127,
+      "name": "2.3",
+      "items": [
+        [
+          "Is it a lot?",
+          "The Resources page now tells about the battery on every phone: how much of a full battery the launcher took for its work and how much the display did, what the phone used in all, and whether its work is little, normal or a lot. The row below opens the phone's list of all apps.",
+          "Sok ez, vagy kevés?",
+          "Az erőforrások oldala mostantól minden telefonon ír az akkumulátorról: egy teljes töltésből mennyit vitt el a launcher munkája, mennyit a kijelző, mennyit fogyasztott összesen a telefon, és hogy a launcher munkája kevés, átlagos vagy sok. Az alatta lévő sor a telefon saját akkumulátoroldalát nyitja meg."
+        ],
+        [
+          "Less work in the background",
+          "Long song titles run past twice and then once in a while instead of all the time, the ring around the camera calms down after a while, and rain and snow need fewer pictures. All of this went on over other apps or for as long as the home was open.",
+          "Kevesebb munka a háttérben",
+          "A hosszú dalcímek kétszer futnak végig, utána csak időnként, nem folyamatosan. A kamera körüli gyűrű egy idő után megnyugszik, az eső és a hó pedig kevesebb képkockából áll."
+        ],
+        [
+          "Stopwatch",
+          "A new widget of the launcher: a tap starts and stops it, and it keeps your laps. It goes on even when the phone was off.",
+          "Stopper",
+          "Új saját widget: koppintásra indul és megáll, a köröket is megjegyzi, és akkor is számol tovább, ha közben kikapcsolt a telefon."
+        ],
+        [
+          "No more empty previews",
+          "Some apps, such as Samsung's Clock, gave the widget list an empty card. In that case you now see their picture or at least their icon.",
+          "Nincs több üres előnézet",
+          "Néhány alkalmazás, például a Samsung Óra, üres kártyát adott a widgetek listájának. Ilyenkor most a képe, de legalább az ikonja látszik."
+        ],
+        [
+          "Back leads home",
+          "If you opened a launcher screen from the home, such as Wallpaper and clock, back could lead to settings that were left open earlier. Now it leads back to where you came from.",
+          "A vissza hazavisz",
+          "Ha a kezdőképernyőről nyitottál meg egy oldalt, például a Háttérkép és órát, a vissza a korábban nyitva hagyott beállításokhoz vihetett. Most oda visz vissza, ahonnan jöttél."
+        ]
+      ]
+    },
     {
       "code": 126,
       "name": "2.2",
@@ -2290,6 +2326,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-126.apk",
-  "size": 3371842
+  "file": "FoldLauncher-127.apk",
+  "size": 3389802
 }
