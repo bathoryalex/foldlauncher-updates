@@ -1,8 +1,20 @@
 {
-  "code": 122,
-  "name": "1.9.59",
-  "notes": "• Menus like the settings: The panels that open from the home, such as Home widget, a button, a folder or the categories, are made of the same cards as the settings, before your picture as it is instead of a dark blur. The agenda and the widget sheet stand before it as well.\n• Removing a widget can be seen, and undone: The panel closes, the widget shrinks away, and for a few seconds you can bring it back with one tap. On the cover screen the panel used to stay in front of it.",
+  "code": 123,
+  "name": "1.9.60",
+  "notes": "• Weather on the clock, one by one: Rain, snow and melting each have a switch of their own: Settings, Appearance, Weather on the clock. They used to have one together, under Agenda.",
   "changes": [
+    {
+      "code": 123,
+      "name": "1.9.60",
+      "items": [
+        [
+          "Weather on the clock, one by one",
+          "Rain, snow and melting each have a switch of their own: Settings, Appearance, Weather on the clock. They used to have one together, under Agenda.",
+          "Külön kapcsolható időjárás az órán",
+          "Az esőnek, a hónak és az olvadásnak külön kapcsolója van: Beállítások, Megjelenés, Időjárás az órán. Eddig egy közös volt, a Napirendnél."
+        ]
+      ]
+    },
     {
       "code": 122,
       "name": "1.9.59",
@@ -2206,6 +2218,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-122.apk",
-  "size": 3323934
+  "file": "FoldLauncher-123.apk",
+  "size": 3325114
 }
