@@ -1,8 +1,26 @@
 {
-  "code": 128,
-  "name": "2.4",
-  "notes": "• Timer: Your own times on a widget: tea, pasta, laundry or whatever you add. One tap starts it, the phone's own clock rings, and the widget shows how much is left.\n• Countdown: How many days there are until a holiday, an exam or a birthday. What comes every year starts again by itself.\n• To do: A list to tick off right on the home screen. What is done goes to the bottom. Every widget has its own list.\n• Connected devices: The battery of the phone, the earphones and the watch side by side. A device that does not tell its battery is not shown.\n• Sun and moon: Sunrise, sunset, where the sun is now, and what the moon looks like. It is worked out on the phone, for the place chosen for the weather.\n• Switches: Torch, sound, do not disturb and rotation with one tap. Android does not let a launcher switch Wi-Fi, hotspot and the like, so those open the phone's own page. You choose which ones are there.\n• Compass: It turns with the phone, and works only while you see it. With the weather on, large ones also tell how high you are.\n• Changing them: Hold one of these widgets and choose Edit to change what is on it.",
+  "code": 129,
+  "name": "2.4.1",
+  "notes": "• Freezing after unfolding: The new widgets asked Bluetooth, the camera and the switches in a way that could stop the whole launcher until they answered. Now that happens in the background.\n• A home in any case: If the launcher has stopped, the new widgets are paused at the next start and go on with a tap. The test log now tells where it stopped.",
   "changes": [
+    {
+      "code": 129,
+      "name": "2.4.1",
+      "items": [
+        [
+          "Freezing after unfolding",
+          "The new widgets asked Bluetooth, the camera and the switches in a way that could stop the whole launcher until they answered. Now that happens in the background.",
+          "Fagyás kinyitáskor",
+          "Az új widgetek úgy kérdezték a Bluetootht, a kamerát és a kapcsolókat, hogy a válaszig az egész launcher megállhatott. Ez mostantól a háttérben történik."
+        ],
+        [
+          "A home in any case",
+          "If the launcher has stopped, the new widgets are paused at the next start and go on with a tap. The test log now tells where it stopped.",
+          "Mindig legyen kezdőképernyő",
+          "Ha a launcher leállt, az új widgetek a következő indulásnál szünetelnek, és egy koppintásra folytatják. A tesztnapló mostantól azt is megmutatja, hol állt meg."
+        ]
+      ]
+    },
     {
       "code": 128,
       "name": "2.4",
@@ -2380,6 +2398,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-128.apk",
-  "size": 3454975
+  "file": "FoldLauncher-129.apk",
+  "size": 3459427
 }
