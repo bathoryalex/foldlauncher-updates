@@ -1,8 +1,26 @@
 {
-  "code": 121,
-  "name": "1.9.58",
-  "notes": "• Widgets in a stack on the cover screen: Hold the widget and choose Stack a widget on it, or drag one out of the widget sheet onto it. Pull the top one down for the next, or up to bring the last one back. Its menu is about the widget on top.\n• Widgets made for black can be read on glass: Their text was turned dark. Now it keeps its colours and gets as light as it has to be on the card.\n• Small widgets do not fall apart: Words and numbers are no longer torn in two or cut off: a title gets another line where there is room, and otherwise all of it is shown a little smaller.\n• The background goes from high widgets, too: A low card in a high place kept its own background.",
+  "code": 122,
+  "name": "1.9.59",
+  "notes": "• Menus like the settings: The panels that open from the home, such as Home widget, a button, a folder or the categories, are made of the same cards as the settings, before your picture as it is instead of a dark blur. The agenda and the widget sheet stand before it as well.\n• Removing a widget can be seen, and undone: The panel closes, the widget shrinks away, and for a few seconds you can bring it back with one tap. On the cover screen the panel used to stay in front of it.",
   "changes": [
+    {
+      "code": 122,
+      "name": "1.9.59",
+      "items": [
+        [
+          "Menus like the settings",
+          "The panels that open from the home, such as Home widget, a button, a folder or the categories, are made of the same cards as the settings, before your picture as it is instead of a dark blur. The agenda and the widget sheet stand before it as well.",
+          "A panelek olyanok, mint a beállítások",
+          "A kezdőképernyőről nyíló panelek (Widget, gomb, mappa, kategóriák) ugyanolyan kártyákból állnak, mint a beállítások, és sötét elmosás helyett az éles háttérképed van mögöttük. A napirend és a widgetválasztó mögött is az látszik."
+        ],
+        [
+          "Removing a widget can be seen, and undone",
+          "The panel closes, the widget shrinks away, and for a few seconds you can bring it back with one tap. On the cover screen the panel used to stay in front of it.",
+          "Látszik a widget eltávolítása, és vissza is vonható",
+          "A panel bezárul, a widget összehúzódva eltűnik, és pár másodpercig egy koppintással visszahozhatod. A külső kijelzőn eddig nyitva maradt előtte a panel."
+        ]
+      ]
+    },
     {
       "code": 121,
       "name": "1.9.58",
@@ -2188,6 +2206,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-121.apk",
-  "size": 3317218
+  "file": "FoldLauncher-122.apk",
+  "size": 3323934
 }
