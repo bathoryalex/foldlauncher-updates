@@ -1,8 +1,26 @@
 {
-  "code": 145,
-  "name": "3.6",
-  "notes": "• The phone's battery widget, drawn anew: The phone's own battery widget, Battery status, can now be drawn by the launcher, with rings as on the server's card. It shows the phone, the watch and the earphones in a narrow or low place, too. Hold it and choose Widget look to have it as it was.\n• The watch is among the connected devices: The launcher's own widget of connected devices now shows a connected watch, even though watches do not tell it how full they are.\n• One green on all widgets: Rings and bars that say something is fine are now of the green of the phone's battery widget, which gets deeper along the ring: on the server's card, on tickets, and on the launcher's own widgets.",
+  "code": 146,
+  "name": "3.6.1",
+  "notes": "• The sign beside the camera moves smoothly: As you pull down the card of an ongoing activity, its sign beside the camera now follows your finger softly, and goes below the others in one movement when you let go.\n• A long list of things to do stays below the bar: The open list no longer slides under the top of the screen. In long entries the box is beside the first line, and all of the text is there.",
   "changes": [
+    {
+      "code": 146,
+      "name": "3.6.1",
+      "items": [
+        [
+          "The sign beside the camera moves smoothly",
+          "As you pull down the card of an ongoing activity, its sign beside the camera now follows your finger softly, and goes below the others in one movement when you let go.",
+          "A kamera melletti ikon simán mozog",
+          "Amikor egy folyamatban lévő dolog kártyáját húzod le, a kamera melletti ikonja mostantól lágyan követi az ujjadat, és ha elengeded, egyetlen mozdulattal a többi mögé csúszik."
+        ],
+        [
+          "A long list of things to do stays below the bar",
+          "The open list no longer slides under the top of the screen. In long entries the box is beside the first line, and all of the text is there.",
+          "A hosszú teendőlista a felső sáv alatt marad",
+          "A megnyitott lista már nem csúszik be a képernyő teteje alá. A hosszú bejegyzéseknél a jelölőnégyzet az első sor mellett van, és a teljes szöveg látszik."
+        ]
+      ]
+    },
     {
       "code": 145,
       "name": "3.6",
@@ -2776,6 +2794,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-145.apk",
-  "size": 3638503
+  "file": "FoldLauncher-146.apk",
+  "size": 3644743
 }
