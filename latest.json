@@ -1,8 +1,20 @@
 {
-  "code": 146,
-  "name": "3.6.1",
-  "notes": "• The sign beside the camera moves smoothly: As you pull down the card of an ongoing activity, its sign beside the camera now follows your finger softly, and goes below the others in one movement when you let go.\n• A long list of things to do stays below the bar: The open list no longer slides under the top of the screen. In long entries the box is beside the first line, and all of the text is there.",
+  "code": 147,
+  "name": "3.6.2",
+  "notes": "• Smaller writing on the BudapestGO card: The name of the pass and its buttons are now as large as what is written on the server's card, so that the two look alike in a stack.",
   "changes": [
+    {
+      "code": 147,
+      "name": "3.6.2",
+      "items": [
+        [
+          "Smaller writing on the BudapestGO card",
+          "The name of the pass and its buttons are now as large as what is written on the server's card, so that the two look alike in a stack.",
+          "Kisebb feliratok a BudapestGO kártyán",
+          "A bérlet neve és a gombok mostantól akkorák, mint a szerver kártyájának feliratai, így egymás után lapozva is egyformának hatnak."
+        ]
+      ]
+    },
     {
       "code": 146,
       "name": "3.6.1",
@@ -2794,6 +2806,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-146.apk",
-  "size": 3644743
+  "file": "FoldLauncher-147.apk",
+  "size": 3644971
 }
