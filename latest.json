@@ -1,8 +1,20 @@
 {
-  "code": 150,
-  "name": "3.7.1",
-  "notes": "• Icons of your own glass everywhere: The icons in notifications, recent apps and the edge panel are of the glass you chose for the buttons and the search, in its colour and strength. The calendar and the clock are among them too, without a date and standing still; in the launcher both stay up to date.",
+  "code": 151,
+  "name": "3.8",
+  "notes": "• The quick panel in your colour: On a Galaxy, notifications and the quick panel can be of the same coloured glass as your icons, through Theme Park from Good Lock. Turn it on in Launcher settings, below the icons for the rest of the phone. The launcher sets it by itself, and tells you when the colour has changed.",
   "changes": [
+    {
+      "code": 151,
+      "name": "3.8",
+      "items": [
+        [
+          "The quick panel in your colour",
+          "On a Galaxy, notifications and the quick panel can be of the same coloured glass as your icons, through Theme Park from Good Lock. Turn it on in Launcher settings, below the icons for the rest of the phone. The launcher sets it by itself, and tells you when the colour has changed.",
+          "A gyorspanel a te színeddel",
+          "Galaxy telefonon az értesítések és a gyorspanel is ugyanabból a színes üvegből lehet, mint az ikonjaid, a Good Lock Theme Park moduljával. A Launcher beállításaiban kapcsolhatod be, a telefon többi részének ikonjai alatt. A launcher magától beállítja, és szól, ha változott a szín."
+        ]
+      ]
+    },
     {
       "code": 150,
       "name": "3.7.1",
@@ -2842,6 +2854,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-150.apk",
-  "size": 3687380
+  "file": "FoldLauncher-151.apk",
+  "size": 3699324
 }
