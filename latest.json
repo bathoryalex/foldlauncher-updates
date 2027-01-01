@@ -1,8 +1,38 @@
 {
-  "code": 143,
-  "name": "3.5",
-  "notes": "• Each screen in its own colour: Buttons and search can have another glass and colour on the inner screen than on the cover: choose Cover, Inner or Both at the top of that page. The same goes for widgets and the cards of ongoing activities, in Appearance.\n• Widgets in the colour of the buttons: In Appearance, Widgets in the same colour puts the colour of buttons and search into the glass of the widgets too. What they show in nearly the same colour becomes paler, so that it can still be seen.\n• Coloured glass icons: Clear icons can be coloured now, besides light and dark. Each screen has its own colour and strength.",
+  "code": 144,
+  "name": "3.5.1",
+  "notes": "• Round buttons and the taskbar in the chosen colour: The round buttons in the dock and on the taskbar, such as the web search and the screenshot, are now of the same glass and colour as the search. So is the taskbar on the home, if its background is Same as buttons and search.\n• All tabs move alike: Wherever you choose between a few things side by side, the mark now flows to the next one, as between Personal and Work.\n• Phone calls on the cover screen: The phone's own green sign of a call no longer shows through behind the clock while the recent apps are open.\n• The sign beside the camera: It is now of the same liquid glass, frosted glass or flat colour as the cards of ongoing activities, and keeps its own colours. As you go through the cards, the signs change with them, to the side. The cards also take the colour of the buttons if they are set to be the same.",
   "changes": [
+    {
+      "code": 144,
+      "name": "3.5.1",
+      "items": [
+        [
+          "Round buttons and the taskbar in the chosen colour",
+          "The round buttons in the dock and on the taskbar, such as the web search and the screenshot, are now of the same glass and colour as the search. So is the taskbar on the home, if its background is Same as buttons and search.",
+          "A kerek gombok és a tálca is a választott színben",
+          "A dokk és a tálca kerek gombjai, például a webes kereső és a képernyőkép, mostantól ugyanolyan üvegből és színből vannak, mint a kereső. A kezdőképernyőn a tálca is, ha a háttere a gombokéval és a keresőével azonos."
+        ],
+        [
+          "All tabs move alike",
+          "Wherever you choose between a few things side by side, the mark now flows to the next one, as between Personal and Work.",
+          "Minden fül egyformán mozog",
+          "Ahol pár dolog közül választasz egymás mellett, a jelölés mostantól mindenhol átfolyik a következőre, mint a Személyes és a Munka között."
+        ],
+        [
+          "Phone calls on the cover screen",
+          "The phone's own green sign of a call no longer shows through behind the clock while the recent apps are open.",
+          "Hívás a külső kijelzőn",
+          "A telefon saját zöld hívásjelzése már nem látszik át az óra mögött, amikor a legutóbbi appok vannak nyitva."
+        ],
+        [
+          "The sign beside the camera",
+          "It is now of the same liquid glass, frosted glass or flat colour as the cards of ongoing activities, and keeps its own colours. As you go through the cards, the signs change with them, to the side. The cards also take the colour of the buttons if they are set to be the same.",
+          "A kamera melletti jelzés",
+          "Mostantól ugyanolyan folyékony üveg, matt üveg vagy sima, mint a folyamatban lévő dolgok kártyái, a saját színeivel. Ahogy lapozol a kártyák között, a jelzések is velük cserélődnek, oldalra. A kártyák a gombok színét is átveszik, ha azokéval azonosra vannak állítva."
+        ]
+      ]
+    },
     {
       "code": 143,
       "name": "3.5",
@@ -2722,6 +2752,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-143.apk",
-  "size": 3617839
+  "file": "FoldLauncher-144.apk",
+  "size": 3628731
 }
