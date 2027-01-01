@@ -1,8 +1,32 @@
 {
-  "code": 144,
-  "name": "3.5.1",
-  "notes": "• Round buttons and the taskbar in the chosen colour: The round buttons in the dock and on the taskbar, such as the web search and the screenshot, are now of the same glass and colour as the search. So is the taskbar on the home, if its background is Same as buttons and search.\n• All tabs move alike: Wherever you choose between a few things side by side, the mark now flows to the next one, as between Personal and Work.\n• Phone calls on the cover screen: The phone's own green sign of a call no longer shows through behind the clock while the recent apps are open.\n• The sign beside the camera: It is now of the same liquid glass, frosted glass or flat colour as the cards of ongoing activities, and keeps its own colours. As you go through the cards, the signs change with them, to the side. The cards also take the colour of the buttons if they are set to be the same.",
+  "code": 145,
+  "name": "3.6",
+  "notes": "• The phone's battery widget, drawn anew: The phone's own battery widget, Battery status, can now be drawn by the launcher, with rings as on the server's card. It shows the phone, the watch and the earphones in a narrow or low place, too. Hold it and choose Widget look to have it as it was.\n• The watch is among the connected devices: The launcher's own widget of connected devices now shows a connected watch, even though watches do not tell it how full they are.\n• One green on all widgets: Rings and bars that say something is fine are now of the green of the phone's battery widget, which gets deeper along the ring: on the server's card, on tickets, and on the launcher's own widgets.",
   "changes": [
+    {
+      "code": 145,
+      "name": "3.6",
+      "items": [
+        [
+          "The phone's battery widget, drawn anew",
+          "The phone's own battery widget, Battery status, can now be drawn by the launcher, with rings as on the server's card. It shows the phone, the watch and the earphones in a narrow or low place, too. Hold it and choose Widget look to have it as it was.",
+          "A telefon akkumulátor widgetje átrajzolva",
+          "A telefon saját akkumulátor widgetjét (Battery status) a launcher mostantól a maga módján rajzolja ki, olyan karikákkal, mint a szerver kártyáján. A telefon, az óra és a fülhallgató keskeny vagy alacsony helyen is ott van. Ha az eredetit szeretnéd, tartsd nyomva, és válaszd a Widget kinézete pontot."
+        ],
+        [
+          "The watch is among the connected devices",
+          "The launcher's own widget of connected devices now shows a connected watch, even though watches do not tell it how full they are.",
+          "Az óra is a csatlakoztatott eszközök között",
+          "A launcher saját Csatlakoztatott eszközök widgetje mostantól a csatlakoztatott órát is mutatja, bár az órák a töltöttségüket nem árulják el neki."
+        ],
+        [
+          "One green on all widgets",
+          "Rings and bars that say something is fine are now of the green of the phone's battery widget, which gets deeper along the ring: on the server's card, on tickets, and on the launcher's own widgets.",
+          "Egyforma zöld minden widgeten",
+          "A rendben lévő dolgokat jelző karikák és sávok mostantól ugyanolyan átmenetes zöldek, mint a telefon akkumulátor widgetjén: a szerver kártyáján, a jegyeken és a launcher saját widgetjein is."
+        ]
+      ]
+    },
     {
       "code": 144,
       "name": "3.5.1",
@@ -2752,6 +2776,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-144.apk",
-  "size": 3628731
+  "file": "FoldLauncher-145.apk",
+  "size": 3638503
 }
