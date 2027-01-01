@@ -1,8 +1,32 @@
 {
-  "code": 147,
-  "name": "3.6.2",
-  "notes": "• Smaller writing on the BudapestGO card: The name of the pass and its buttons are now as large as what is written on the server's card, so that the two look alike in a stack.",
+  "code": 149,
+  "name": "3.7",
+  "notes": "• Your icons in the rest of the phone: On a Galaxy, notifications, recent apps and the edge panel can have the launcher's icons too, through Theme Park from Good Lock. Turn it on in Launcher settings, under the appearance. The launcher makes the icon pack on the phone, tells you when there are new icons, and puts them into use by itself after a tap.",
   "changes": [
+    {
+      "code": 149,
+      "name": "3.7",
+      "items": [
+        [
+          "Your icons in the rest of the phone",
+          "On a Galaxy, notifications, recent apps and the edge panel can have the launcher's icons too, through Theme Park from Good Lock. Turn it on in Launcher settings, under the appearance. The launcher makes the icon pack on the phone, tells you when there are new icons, and puts them into use by itself after a tap.",
+          "Az ikonjaid a telefon többi részén",
+          "Galaxy telefonon az értesítéseken, a legutóbbi appoknál és az Edge panelen is a launcher ikonjai lehetnek, a Good Lock Theme Park moduljával. A Launcher beállításaiban, a megjelenésnél kapcsolhatod be. Az ikoncsomagot a launcher a telefonon készíti el, szól, ha új ikonok vannak, és egy koppintás után magától alkalmazza őket."
+        ]
+      ]
+    },
+    {
+      "code": 148,
+      "name": "3.6.3",
+      "items": [
+        [
+          "Glass icons that keep what is on them",
+          "In clear and tinted icons, figures such as the one of Alza no longer look like a negative, faces have light and shadow, and the lens of a camera or the letters on a brick can be seen.",
+          "Üveg ikonok, amelyeken látszanak a részletek",
+          "Az átlátszó és a színezett ikonokon a figurák, például az Alzáé, már nem negatívnak hatnak, az arcoknak van fényük és árnyékuk, és látszik a kamera lencséje meg a felirat a kockán."
+        ]
+      ]
+    },
     {
       "code": 147,
       "name": "3.6.2",
@@ -2806,6 +2830,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-147.apk",
-  "size": 3644971
+  "file": "FoldLauncher-149.apk",
+  "size": 3684240
 }
