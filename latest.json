@@ -1,8 +1,20 @@
 {
-  "code": 149,
-  "name": "3.7",
-  "notes": "• Your icons in the rest of the phone: On a Galaxy, notifications, recent apps and the edge panel can have the launcher's icons too, through Theme Park from Good Lock. Turn it on in Launcher settings, under the appearance. The launcher makes the icon pack on the phone, tells you when there are new icons, and puts them into use by itself after a tap.",
+  "code": 150,
+  "name": "3.7.1",
+  "notes": "• Icons of your own glass everywhere: The icons in notifications, recent apps and the edge panel are of the glass you chose for the buttons and the search, in its colour and strength. The calendar and the clock are among them too, without a date and standing still; in the launcher both stay up to date.",
   "changes": [
+    {
+      "code": 150,
+      "name": "3.7.1",
+      "items": [
+        [
+          "Icons of your own glass everywhere",
+          "The icons in notifications, recent apps and the edge panel are of the glass you chose for the buttons and the search, in its colour and strength. The calendar and the clock are among them too, without a date and standing still; in the launcher both stay up to date.",
+          "Mindenhol a saját üveged",
+          "Az értesítések, a legutóbbi appok és az Edge panel ikonjai abból az üvegből vannak, amelyet a gombokhoz és a kereséshez választottál, annak színével és erősségével. A naptár és az óra is köztük van, dátum nélkül és álló mutatókkal; a launcherben mindkettő naprakész marad."
+        ]
+      ]
+    },
     {
       "code": 149,
       "name": "3.7",
@@ -2830,6 +2842,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-149.apk",
-  "size": 3684240
+  "file": "FoldLauncher-150.apk",
+  "size": 3687380
 }
