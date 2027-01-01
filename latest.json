@@ -1,8 +1,26 @@
 {
-  "code": 151,
-  "name": "3.8",
-  "notes": "• The quick panel in your colour: On a Galaxy, notifications and the quick panel can be of the same coloured glass as your icons, through Theme Park from Good Lock. Turn it on in Launcher settings, below the icons for the rest of the phone. The launcher sets it by itself, and tells you when the colour has changed.",
+  "code": 152,
+  "name": "3.9",
+  "notes": "• You see that your icons are being made: When you choose another look, a small sign at the top shows how far the icon pack for the rest of the phone is. Once it is ready a notification comes with a sound: tap it, and the launcher does the rest in Theme Park. Only if you have turned these on.\n• Notifications and the quick panel like frosted glass: What is behind the panel is now softly blurred, and notifications are of dark glass in your colour instead of black. In the light mode of the phone the panel has your colour too. The launcher now waits as long as Theme Park needs to save, and tries a second time if it gets stuck. Put it into use once more in Launcher settings.",
   "changes": [
+    {
+      "code": 152,
+      "name": "3.9",
+      "items": [
+        [
+          "You see that your icons are being made",
+          "When you choose another look, a small sign at the top shows how far the icon pack for the rest of the phone is. Once it is ready a notification comes with a sound: tap it, and the launcher does the rest in Theme Park. Only if you have turned these on.",
+          "Látod, hogy készülnek az ikonjaid",
+          "Ha más kinézetet választasz, felül egy kis jelzés mutatja, hol tart a telefon többi részének ikoncsomagja. Ha kész, hangos értesítés jön: koppints rá, és a launcher a többit elvégzi a Theme Parkban. Csak akkor, ha ezeket bekapcsoltad."
+        ],
+        [
+          "Notifications and the quick panel like frosted glass",
+          "What is behind the panel is now softly blurred, and notifications are of dark glass in your colour instead of black. In the light mode of the phone the panel has your colour too. The launcher now waits as long as Theme Park needs to save, and tries a second time if it gets stuck. Put it into use once more in Launcher settings.",
+          "Az értesítések és a gyorspanel matt üvegből",
+          "Ami a panel mögött van, az mostantól lágyan elmosódik, az értesítések pedig fekete helyett a te színed sötét üvegéből vannak. A telefon világos módjában is a te színed van a panelen. A launcher most kivárja, amíg a Theme Park ment, és ha elakad, még egyszer megpróbálja. A Launcher beállításaiban alkalmazd újra."
+        ]
+      ]
+    },
     {
       "code": 151,
       "name": "3.8",
@@ -2854,6 +2872,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-151.apk",
-  "size": 3699324
+  "file": "FoldLauncher-152.apk",
+  "size": 3711532
 }
