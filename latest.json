@@ -1,8 +1,27 @@
 {
-  "code": 163,
-  "name": "4.2",
-  "notes": "• Glass for folders on the edge panel too: With frosted or liquid glass icons, Theme Park is now told to make what it draws by itself from glass of the same colour.\n• Theme Park gets the shape of your icons: Circle, squircle or rounded square is now chosen there as it is in the launcher, so folders on the edge panel and icons that are not in the pack yet have it too. Turn Icons in the rest of the phone off and on once.",
+  "code": 164,
+  "name": "4.2.1",
+  "notes": "• The shape really gets into Theme Park: It was asked for, but the first one was chosen, which is none, and without a shape its glass cannot be seen either.\n• Simple names for its themes: They only have a number, and the one of the time before is deleted more surely.",
   "changes": [
+    {
+      "code": 164,
+      "name": "4.2.1",
+      "at": "2027-01-02T15:01:39Z",
+      "items": [
+        [
+          "The shape really gets into Theme Park",
+          "It was asked for, but the first one was chosen, which is none, and without a shape its glass cannot be seen either.",
+          "A forma tényleg bekerül a Theme Parkba",
+          "Eddig is azt kérte, de az elsőt választotta, ami a semmi, és forma nélkül az üveg sem látszik."
+        ],
+        [
+          "Simple names for its themes",
+          "They only have a number, and the one of the time before is deleted more surely.",
+          "Egyszerű nevet kapnak a témái",
+          "Csak egy sorszámuk van, és az előzőt biztosabban törli."
+        ]
+      ]
+    },
     {
       "code": 163,
       "name": "4.2",
@@ -3242,6 +3261,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-163.apk",
-  "size": 3755164
+  "file": "FoldLauncher-164.apk",
+  "size": 3756564
 }
