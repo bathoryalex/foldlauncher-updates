@@ -1,8 +1,32 @@
 {
-  "code": 153,
-  "name": "3.9.1",
-  "notes": "• Round buttons also when they are off: In the quick panel, what is switched off is on a pale round glass again, as on the phone as it comes, and no longer a bare sign. Put it into use once more in Launcher settings.",
+  "code": 154,
+  "name": "3.9.2",
+  "notes": "• Frosted icons of the unfolded phone let the picture through again: At 100 percent, the colour in their glass covers the picture. If it was there, it is at 50 percent now. To change it: Icons, Colour in the glass.\n• Icons in the edge panel like those in the app list: Their edge is in the colour of the glass now and no longer whitish. The thin white line at the edge of some icons is gone too.\n• The circles behind switched-off buttons are tried once more: If Theme Park does not take their colour at first, the launcher tries again.",
   "changes": [
+    {
+      "code": 154,
+      "name": "3.9.2",
+      "items": [
+        [
+          "Frosted icons of the unfolded phone let the picture through again",
+          "At 100 percent, the colour in their glass covers the picture. If it was there, it is at 50 percent now. To change it: Icons, Colour in the glass.",
+          "Belül a matt ikonokon újra átlátszik a háttér",
+          "100 százaléknál a szín az üvegben eltakarja a képet. Ha ott állt, most 50 százalék lett. Az Ikonok oldalon, a Szín az üvegben csúszkával állítható."
+        ],
+        [
+          "Icons in the edge panel like those in the app list",
+          "Their edge is in the colour of the glass now and no longer whitish. The thin white line at the edge of some icons is gone too.",
+          "Az edge panel ikonjai olyanok, mint az alkalmazáslistában",
+          "A peremük most már az üveg színét veszi fel, nem fehéres. Eltűnt a vékony fehér csík is néhány ikon széléről."
+        ],
+        [
+          "The circles behind switched-off buttons are tried once more",
+          "If Theme Park does not take their colour at first, the launcher tries again.",
+          "A kikapcsolt gombok karikáját kétszer is megpróbálja",
+          "Ha a Theme Park elsőre nem veszi át a színüket, a launcher újra próbálkozik."
+        ]
+      ]
+    },
     {
       "code": 153,
       "name": "3.9.1",
@@ -2884,6 +2908,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-153.apk",
-  "size": 3712132
+  "file": "FoldLauncher-154.apk",
+  "size": 3714676
 }
