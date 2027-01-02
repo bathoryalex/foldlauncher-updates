@@ -1,8 +1,27 @@
 {
-  "code": 164,
-  "name": "4.2.1",
-  "notes": "• The shape really gets into Theme Park: It was asked for, but the first one was chosen, which is none, and without a shape its glass cannot be seen either.\n• Simple names for its themes: They only have a number, and the one of the time before is deleted more surely.",
+  "code": 165,
+  "name": "4.2.2",
+  "notes": "• The pack comes first in Theme Park: The shape and the glass are only chosen after the icon pack, as it took them away again.\n• The cover shows icons of your shape: While the system icons are set up, those still to come are circles, squircles or squares too, like the finished ones.",
   "changes": [
+    {
+      "code": 165,
+      "name": "4.2.2",
+      "at": "2027-01-02T15:43:29Z",
+      "items": [
+        [
+          "The pack comes first in Theme Park",
+          "The shape and the glass are only chosen after the icon pack, as it took them away again.",
+          "A Theme Parkban előbb jön a csomag",
+          "A forma és az üveg csak az ikoncsomag után lesz kiválasztva, mert az mindig visszaállította őket."
+        ],
+        [
+          "The cover shows icons of your shape",
+          "While the system icons are set up, those still to come are circles, squircles or squares too, like the finished ones.",
+          "A takarókép is a te ikonformádat mutatja",
+          "A rendszerikonok beállítása közben a még hátralévők is körök, squircle-ök vagy négyzetek, mint a készek."
+        ]
+      ]
+    },
     {
       "code": 164,
       "name": "4.2.1",
@@ -3261,6 +3280,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-164.apk",
-  "size": 3756564
+  "file": "FoldLauncher-165.apk",
+  "size": 3756876
 }
