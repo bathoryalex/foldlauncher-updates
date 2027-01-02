@@ -1,8 +1,21 @@
 {
-  "code": 158,
-  "name": "4.0",
-  "notes": "• Theme Park closes behind itself: Once the launcher is done in Theme Park, it is no longer left among the recent apps.\n• Clearer words on the cover: Touches cannot disturb it anyway, so it now asks you not to leave the screen.\n• Whose colour the quick panel has: Look of the system now says that it is the colour of the icons, or of buttons and search if the icons have none.",
+  "code": 159,
+  "name": "4.0.1",
+  "notes": "• Really no more questions because of Duolingo: After every restart the launcher took the look of the icons for a new one, and so the changed icon of a single app was still a reason for an icon pack.",
   "changes": [
+    {
+      "code": 159,
+      "name": "4.0.1",
+      "at": "2027-01-02T12:15:35Z",
+      "items": [
+        [
+          "Really no more questions because of Duolingo",
+          "After every restart the launcher took the look of the icons for a new one, and so the changed icon of a single app was still a reason for an icon pack.",
+          "Tényleg nincs több kérdés a Duolingo miatt",
+          "A launcher minden újraindulás után új kinézetnek hitte az ikonokét, ezért egyetlen app cserélt ikonja is új csomagot indított."
+        ]
+      ]
+    },
     {
       "code": 158,
       "name": "4.0",
@@ -3159,6 +3172,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-158.apk",
-  "size": 3747788
+  "file": "FoldLauncher-159.apk",
+  "size": 3748384
 }
