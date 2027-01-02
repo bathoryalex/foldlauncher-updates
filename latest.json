@@ -1,8 +1,27 @@
 {
-  "code": 159,
-  "name": "4.0.1",
-  "notes": "• Really no more questions because of Duolingo: After every restart the launcher took the look of the icons for a new one, and so the changed icon of a single app was still a reason for an icon pack.",
+  "code": 160,
+  "name": "4.0.2",
+  "notes": "• No dark strip when pulling down: On the cover home screen neither a black nor a see-through dark strip should come over the status bar when you pull down the notifications.\n• The cover says what is being set up: The system icons, the colour of the quick panel, or both, or that the phone's own look comes back.",
   "changes": [
+    {
+      "code": 160,
+      "name": "4.0.2",
+      "at": "2027-01-02T12:46:09Z",
+      "items": [
+        [
+          "No dark strip when pulling down",
+          "On the cover home screen neither a black nor a see-through dark strip should come over the status bar when you pull down the notifications.",
+          "Nincs sötét sáv lehúzáskor",
+          "A külső kijelző kezdőképernyőjén sem fekete, sem áttetsző sötét sávnak nem szabad megjelennie az állapotsoron, amikor lehúzod az értesítéseket."
+        ],
+        [
+          "The cover says what is being set up",
+          "The system icons, the colour of the quick panel, or both, or that the phone's own look comes back.",
+          "A takarókép megmondja, mit állít be",
+          "A rendszer ikonjait, a gyorspanel színét vagy mindkettőt, illetve azt, hogy a telefon saját kinézete jön vissza."
+        ]
+      ]
+    },
     {
       "code": 159,
       "name": "4.0.1",
@@ -3172,6 +3191,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-159.apk",
-  "size": 3748384
+  "file": "FoldLauncher-160.apk",
+  "size": 3751004
 }
