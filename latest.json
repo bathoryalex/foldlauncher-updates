@@ -1,8 +1,20 @@
 {
-  "code": 152,
-  "name": "3.9",
-  "notes": "• You see that your icons are being made: When you choose another look, a small sign at the top shows how far the icon pack for the rest of the phone is. Once it is ready a notification comes with a sound: tap it, and the launcher does the rest in Theme Park. Only if you have turned these on.\n• Notifications and the quick panel like frosted glass: What is behind the panel is now softly blurred, and notifications are of dark glass in your colour instead of black. In the light mode of the phone the panel has your colour too. The launcher now waits as long as Theme Park needs to save, and tries a second time if it gets stuck. Put it into use once more in Launcher settings.",
+  "code": 153,
+  "name": "3.9.1",
+  "notes": "• Round buttons also when they are off: In the quick panel, what is switched off is on a pale round glass again, as on the phone as it comes, and no longer a bare sign. Put it into use once more in Launcher settings.",
   "changes": [
+    {
+      "code": 153,
+      "name": "3.9.1",
+      "items": [
+        [
+          "Round buttons also when they are off",
+          "In the quick panel, what is switched off is on a pale round glass again, as on the phone as it comes, and no longer a bare sign. Put it into use once more in Launcher settings.",
+          "Kikapcsolva is kerek gombok",
+          "A gyorspanelen a kikapcsolt gombok mögött is ott van a halvány, kerek üveg, mint a telefon eredeti panelján, nem csak a puszta jel. A Launcher beállításaiban alkalmazd újra."
+        ]
+      ]
+    },
     {
       "code": 152,
       "name": "3.9",
@@ -2872,6 +2884,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-152.apk",
-  "size": 3711532
+  "file": "FoldLauncher-153.apk",
+  "size": 3712132
 }
