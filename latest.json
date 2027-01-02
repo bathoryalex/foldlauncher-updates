@@ -1,8 +1,33 @@
 {
-  "code": 157,
-  "name": "3.12",
-  "notes": "• No more questions because of Duolingo: Some apps change their icon by themselves. That is no reason for a new icon pack any more: it is only offered when you install an app or choose another look.\n• A cover while setting up: While the launcher works in Theme Park, a picture lies over it that shows how far it is, and touches cannot disturb it. It can be turned off in Look of the system.\n• It says what it does: When you turn the icons on again, it says that they are being checked. That a pack is being made is only said if one really is.\n• The quick panel's colour on the folded phone: All of its colours are now set with the phone folded too, on a display of any size. Notifications stayed black before.",
+  "code": 158,
+  "name": "4.0",
+  "notes": "• Theme Park closes behind itself: Once the launcher is done in Theme Park, it is no longer left among the recent apps.\n• Clearer words on the cover: Touches cannot disturb it anyway, so it now asks you not to leave the screen.\n• Whose colour the quick panel has: Look of the system now says that it is the colour of the icons, or of buttons and search if the icons have none.",
   "changes": [
+    {
+      "code": 158,
+      "name": "4.0",
+      "at": "2027-01-02T11:50:21Z",
+      "items": [
+        [
+          "Theme Park closes behind itself",
+          "Once the launcher is done in Theme Park, it is no longer left among the recent apps.",
+          "A Theme Park bezárul maga után",
+          "Ha a launcher végzett a Theme Parkban, az nem marad ott a legutóbbi appok között."
+        ],
+        [
+          "Clearer words on the cover",
+          "Touches cannot disturb it anyway, so it now asks you not to leave the screen.",
+          "Érthetőbb szöveg a takaróképen",
+          "Az érintések úgysem zavarják meg, ezért most azt kéri, hogy ne hagyd el a képernyőt."
+        ],
+        [
+          "Whose colour the quick panel has",
+          "Look of the system now says that it is the colour of the icons, or of buttons and search if the icons have none.",
+          "Kinek a színe a gyorspanelé",
+          "A rendszer kinézete most már kiírja, hogy az ikonok színét veszi át, vagy a gombokét és a keresőét, ha az ikonoknak nincs."
+        ]
+      ]
+    },
     {
       "code": 157,
       "name": "3.12",
@@ -3134,6 +3159,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-157.apk",
-  "size": 3747184
+  "file": "FoldLauncher-158.apk",
+  "size": 3747788
 }
