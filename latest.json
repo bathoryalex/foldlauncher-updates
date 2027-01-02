@@ -1,8 +1,33 @@
 {
-  "code": 167,
-  "name": "4.4",
-  "notes": "• Tips and features: A new page at the top of the settings tells what the launcher can do. The best of it is on cards with small moving pictures, the rest is listed by topic, and a tap leads to the setting.\n• A digital night clock: Under Cover screen, Night clock style: digits as on a digital clock with red lights. Each style keeps its own colour.",
+  "code": 168,
+  "name": "4.5",
+  "notes": "• No edge panel handle over the night clock: The sides of the screen stay black while the clock is there, so the handle cannot burn in. This needs the accessibility service.\n• Tips and features tells everything: What was missing is in it now, for example folders, buttons of your own, clock styles, status icons and the quick panel.\n• Tap a tip for more: Many open with a longer description and a small moving picture. What is there on both displays can be opened for either.",
   "changes": [
+    {
+      "code": 168,
+      "name": "4.5",
+      "at": "2027-01-02T19:03:22Z",
+      "items": [
+        [
+          "No edge panel handle over the night clock",
+          "The sides of the screen stay black while the clock is there, so the handle cannot burn in. This needs the accessibility service.",
+          "Az élpanel fogantyúja nem látszik az éjjeli órán",
+          "Amíg az óra látszik, a kijelző két széle fekete marad, így a fogantyú nem tud beleégni. Ehhez kell a kisegítő szolgáltatás."
+        ],
+        [
+          "Tips and features tells everything",
+          "What was missing is in it now, for example folders, buttons of your own, clock styles, status icons and the quick panel.",
+          "A Tippek és funkciók már teljes",
+          "Bekerült, ami eddig hiányzott, például a mappák, a saját gombok, az órastílusok, az állapotikonok és a gyorspanel."
+        ],
+        [
+          "Tap a tip for more",
+          "Many open with a longer description and a small moving picture. What is there on both displays can be opened for either.",
+          "Koppints egy tippre a részletekért",
+          "Sok tipphez hosszabb leírás és kis mozgó kép is tartozik. Ami mindkét kijelzőn megvan, annál választhatsz, melyiket nyissa meg."
+        ]
+      ]
+    },
     {
       "code": 167,
       "name": "4.4",
@@ -3324,6 +3349,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-167.apk",
-  "size": 3784120
+  "file": "FoldLauncher-168.apk",
+  "size": 3820280
 }
