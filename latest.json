@@ -1,8 +1,33 @@
 {
-  "code": 165,
-  "name": "4.2.2",
-  "notes": "• The pack comes first in Theme Park: The shape and the glass are only chosen after the icon pack, as it took them away again.\n• The cover shows icons of your shape: While the system icons are set up, those still to come are circles, squircles or squares too, like the finished ones.",
+  "code": 166,
+  "name": "4.3",
+  "notes": "• The night clock shows the battery: Beside the next alarm is how full it is, with a bolt while it charges. It has the dim colour of the clock.\n• The night clock has a frame of its own: On the Cover screen page its settings are no longer mixed with the wallpaper.\n• No other icon packs for line icons: That setting at the end of Cover screen is gone. Line icons are made from the apps' own icons. Your icons in the rest of the phone stay as they are.",
   "changes": [
+    {
+      "code": 166,
+      "name": "4.3",
+      "at": "2027-01-02T17:16:20Z",
+      "items": [
+        [
+          "The night clock shows the battery",
+          "Beside the next alarm is how full it is, with a bolt while it charges. It has the dim colour of the clock.",
+          "Az éjjeli óra mutatja az akkut",
+          "A következő ébresztő mellett ott a töltöttség, töltés közben egy villámmal. Az óra halvány színében látszik."
+        ],
+        [
+          "The night clock has a frame of its own",
+          "On the Cover screen page its settings are no longer mixed with the wallpaper.",
+          "Az éjjeli óra külön keretben van",
+          "A Külső kijelző lapon a beállításai már nem keverednek a háttérképpel."
+        ],
+        [
+          "No other icon packs for line icons",
+          "That setting at the end of Cover screen is gone. Line icons are made from the apps' own icons. Your icons in the rest of the phone stay as they are.",
+          "Nincs külön ikoncsomag a vonalas ikonokhoz",
+          "A Külső kijelző lap aljáról eltűnt ez a beállítás. A vonalas ikonok az appok saját ikonjából készülnek. A telefon többi részének ikonjai maradnak, ahogy vannak."
+        ]
+      ]
+    },
     {
       "code": 165,
       "name": "4.2.2",
@@ -3280,6 +3305,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-165.apk",
-  "size": 3756876
+  "file": "FoldLauncher-166.apk",
+  "size": 3755240
 }
