@@ -1,8 +1,39 @@
 {
-  "code": 156,
-  "name": "3.11",
-  "notes": "• A display of their own for the icons and the quick panel: In Look of the system, each of the two can follow the inner display or the cover by itself. The choice is right below its switch.\n• The two switches really switch it: Turned off, the icons or the quick panel get the phone's own look again. Turned on, your theme is put back. If anything about it is different by then, a new one is made.\n• What it needs: Look of the system says that it is for Samsung phones, and needs Good Lock and Theme Park.\n• Fewer questions about the icon pack: A new pack is only made if an app is new or updated, or you choose another look. Applying a theme or taking it off is no reason any more. What you refuse is not offered again by itself.",
+  "code": 157,
+  "name": "3.12",
+  "notes": "• No more questions because of Duolingo: Some apps change their icon by themselves. That is no reason for a new icon pack any more: it is only offered when you install an app or choose another look.\n• A cover while setting up: While the launcher works in Theme Park, a picture lies over it that shows how far it is, and touches cannot disturb it. It can be turned off in Look of the system.\n• It says what it does: When you turn the icons on again, it says that they are being checked. That a pack is being made is only said if one really is.\n• The quick panel's colour on the folded phone: All of its colours are now set with the phone folded too, on a display of any size. Notifications stayed black before.",
   "changes": [
+    {
+      "code": 157,
+      "name": "3.12",
+      "at": "2027-01-02T11:16:22Z",
+      "items": [
+        [
+          "No more questions because of Duolingo",
+          "Some apps change their icon by themselves. That is no reason for a new icon pack any more: it is only offered when you install an app or choose another look.",
+          "Nincs több kérdés a Duolingo miatt",
+          "Néhány app magától cserélgeti az ikonját. Emiatt már nem készül új ikoncsomag: csak akkor jön fel, ha új appot telepítesz vagy más kinézetet választasz."
+        ],
+        [
+          "A cover while setting up",
+          "While the launcher works in Theme Park, a picture lies over it that shows how far it is, and touches cannot disturb it. It can be turned off in Look of the system.",
+          "Takarókép beállítás közben",
+          "Amíg a launcher a Theme Parkban dolgozik, egy kép takarja el, amin látszik, hol tart, és az érintések sem zavarják meg. A rendszer kinézete alatt kikapcsolható."
+        ],
+        [
+          "It says what it does",
+          "When you turn the icons on again, it says that they are being checked. That a pack is being made is only said if one really is.",
+          "Azt írja, amit csinál",
+          "Az ikonok visszakapcsolásakor azt írja, hogy ellenőrzi őket. Azt, hogy csomag készül, csak akkor, ha tényleg készül."
+        ],
+        [
+          "The quick panel's colour on the folded phone",
+          "All of its colours are now set with the phone folded too, on a display of any size. Notifications stayed black before.",
+          "A gyorspanel színe összecsukott telefonon is",
+          "Összecsukva is minden szín beáll, bármekkora a kijelző. Eddig az értesítések feketék maradtak."
+        ]
+      ]
+    },
     {
       "code": 156,
       "name": "3.11",
@@ -3103,6 +3134,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-156.apk",
-  "size": 3733428
+  "file": "FoldLauncher-157.apk",
+  "size": 3747184
 }
