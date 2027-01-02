@@ -1,8 +1,27 @@
 {
-  "code": 162,
-  "name": "4.1.1",
-  "notes": "• Hidden parts of the phone keep their icons: Theme Park does not take icons for screenshots and charging, so they are no longer in the icon pack, and cannot be the reason for a new one.",
+  "code": 163,
+  "name": "4.2",
+  "notes": "• Glass for folders on the edge panel too: With frosted or liquid glass icons, Theme Park is now told to make what it draws by itself from glass of the same colour.\n• Theme Park gets the shape of your icons: Circle, squircle or rounded square is now chosen there as it is in the launcher, so folders on the edge panel and icons that are not in the pack yet have it too. Turn Icons in the rest of the phone off and on once.",
   "changes": [
+    {
+      "code": 163,
+      "name": "4.2",
+      "at": "2027-01-02T14:40:54Z",
+      "items": [
+        [
+          "Glass for folders on the edge panel too",
+          "With frosted or liquid glass icons, Theme Park is now told to make what it draws by itself from glass of the same colour.",
+          "Az élpanel mappái is üvegből vannak",
+          "Homályos vagy folyékony üveg ikonoknál a Theme Park már azt is ugyanolyan színű üvegből készíti, amit ő maga rajzol."
+        ],
+        [
+          "Theme Park gets the shape of your icons",
+          "Circle, squircle or rounded square is now chosen there as it is in the launcher, so folders on the edge panel and icons that are not in the pack yet have it too. Turn Icons in the rest of the phone off and on once.",
+          "A Theme Park is az ikonjaid formáját kapja",
+          "A kör, a squircle vagy a lekerekített négyzet most ott is úgy lesz kiválasztva, ahogy a launcherben van, így az élpanel mappái és a csomagban még nem szereplő ikonok is olyanok. Ehhez kapcsold ki, majd be egyszer a telefon többi részének ikonjait."
+        ]
+      ]
+    },
     {
       "code": 162,
       "name": "4.1.1",
@@ -3223,6 +3242,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-162.apk",
-  "size": 3752176
+  "file": "FoldLauncher-163.apk",
+  "size": 3755164
 }
