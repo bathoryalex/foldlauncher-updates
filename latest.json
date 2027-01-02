@@ -1,8 +1,39 @@
 {
-  "code": 155,
-  "name": "3.10",
-  "notes": "• Colour sliders show their value: Each has its name and its value above it. Under Colour in the glass it says what it changes: the less colour, the more of the picture shows through.\n• Type in a colour code: Wherever a colour can be mixed, tap the code of the colour and type or paste another one, such as #1C782B. This works for icons, for buttons and search, for the clock and for the night clock.\n• Choose which display the rest of the phone follows: The icon pack and the colour of the quick panel can have the look of the inner display or of the cover. They are made anew only when that one changes. All of this has its own frame in Appearance now: Look of the system.\n• When each version came out: What's new has the date and the time next to every version.",
+  "code": 156,
+  "name": "3.11",
+  "notes": "• A display of their own for the icons and the quick panel: In Look of the system, each of the two can follow the inner display or the cover by itself. The choice is right below its switch.\n• The two switches really switch it: Turned off, the icons or the quick panel get the phone's own look again. Turned on, your theme is put back. If anything about it is different by then, a new one is made.\n• What it needs: Look of the system says that it is for Samsung phones, and needs Good Lock and Theme Park.\n• Fewer questions about the icon pack: A new pack is only made if an app is new or updated, or you choose another look. Applying a theme or taking it off is no reason any more. What you refuse is not offered again by itself.",
   "changes": [
+    {
+      "code": 156,
+      "name": "3.11",
+      "at": "2027-01-02T10:21:02Z",
+      "items": [
+        [
+          "A display of their own for the icons and the quick panel",
+          "In Look of the system, each of the two can follow the inner display or the cover by itself. The choice is right below its switch.",
+          "Külön kijelző az ikonoknak és a gyorspanelnek",
+          "A rendszer kinézete alatt a kettő külön-külön követheti a belső vagy a külső kijelzőt. A választó közvetlenül a kapcsolója alatt van."
+        ],
+        [
+          "The two switches really switch it",
+          "Turned off, the icons or the quick panel get the phone's own look again. Turned on, your theme is put back. If anything about it is different by then, a new one is made.",
+          "A két kapcsoló tényleg ki-be kapcsol",
+          "Kikapcsolva visszajön az ikonok vagy a gyorspanel gyári kinézete. Visszakapcsolva a te témád kerül vissza. Ha közben változott valami, új készül."
+        ],
+        [
+          "What it needs",
+          "Look of the system says that it is for Samsung phones, and needs Good Lock and Theme Park.",
+          "Mi kell hozzá",
+          "A rendszer kinézete alatt ott van, hogy csak Samsung telefonon működik, és a Good Lock meg a Theme Park kell hozzá."
+        ],
+        [
+          "Fewer questions about the icon pack",
+          "A new pack is only made if an app is new or updated, or you choose another look. Applying a theme or taking it off is no reason any more. What you refuse is not offered again by itself.",
+          "Kevesebb kérdés az ikoncsomagról",
+          "Új csomag csak új vagy frissített app, vagy másik kinézet miatt készül. A téma fel- vagy levétele már nem ok rá. Amit elutasítasz, azt magától nem kínálja fel újra."
+        ]
+      ]
+    },
     {
       "code": 155,
       "name": "3.10",
@@ -3072,6 +3103,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-155.apk",
-  "size": 3725580
+  "file": "FoldLauncher-156.apk",
+  "size": 3733428
 }
