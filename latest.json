@@ -1,8 +1,21 @@
 {
-  "code": 161,
-  "name": "4.1",
-  "notes": "• Icons for hidden parts of the phone: The icon pack now also has icons for what sends notifications without being in the app list, such as screenshots and charging. Turn Icons in the rest of the phone off and on again for it. Whether Theme Park takes them depends on the phone.\n• The still calendar icon looks like the moving one: In notifications and the edge panel it is the same sheet now, with the days of a month in place of the date.",
+  "code": 162,
+  "name": "4.1.1",
+  "notes": "• Hidden parts of the phone keep their icons: Theme Park does not take icons for screenshots and charging, so they are no longer in the icon pack, and cannot be the reason for a new one.",
   "changes": [
+    {
+      "code": 162,
+      "name": "4.1.1",
+      "at": "2027-01-02T13:51:04Z",
+      "items": [
+        [
+          "Hidden parts of the phone keep their icons",
+          "Theme Park does not take icons for screenshots and charging, so they are no longer in the icon pack, and cannot be the reason for a new one.",
+          "A telefon rejtett részeinek marad a saját ikonja",
+          "A Theme Park nem veszi át a képernyőkép és a töltés ikonját, ezért kikerültek az ikoncsomagból, és miattuk nem is készülhet új."
+        ]
+      ]
+    },
     {
       "code": 161,
       "name": "4.1",
@@ -3210,6 +3223,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-161.apk",
-  "size": 3755372
+  "file": "FoldLauncher-162.apk",
+  "size": 3752176
 }
