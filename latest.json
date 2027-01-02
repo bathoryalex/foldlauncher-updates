@@ -1,8 +1,27 @@
 {
-  "code": 166,
-  "name": "4.3",
-  "notes": "• The night clock shows the battery: Beside the next alarm is how full it is, with a bolt while it charges. It has the dim colour of the clock.\n• The night clock has a frame of its own: On the Cover screen page its settings are no longer mixed with the wallpaper.\n• No other icon packs for line icons: That setting at the end of Cover screen is gone. Line icons are made from the apps' own icons. Your icons in the rest of the phone stay as they are.",
+  "code": 167,
+  "name": "4.4",
+  "notes": "• Tips and features: A new page at the top of the settings tells what the launcher can do. The best of it is on cards with small moving pictures, the rest is listed by topic, and a tap leads to the setting.\n• A digital night clock: Under Cover screen, Night clock style: digits as on a digital clock with red lights. Each style keeps its own colour.",
   "changes": [
+    {
+      "code": 167,
+      "name": "4.4",
+      "at": "2027-01-02T18:24:02Z",
+      "items": [
+        [
+          "Tips and features",
+          "A new page at the top of the settings tells what the launcher can do. The best of it is on cards with small moving pictures, the rest is listed by topic, and a tap leads to the setting.",
+          "Tippek és funkciók",
+          "A beállítások tetején egy új lap elmondja, mit tud a launcher. A legérdekesebbek kártyákon vannak, kis mozgó képekkel, a többi témánként, és egy koppintás a beállításhoz visz."
+        ],
+        [
+          "A digital night clock",
+          "Under Cover screen, Night clock style: digits as on a digital clock with red lights. Each style keeps its own colour.",
+          "Digitális éjjeli óra",
+          "A Külső kijelző lapon, az Éjjeli óra stílusa pontban: olyan számok, mint egy piros fényű digitális órán. Mindkét stílusnak megmarad a saját színe."
+        ]
+      ]
+    },
     {
       "code": 166,
       "name": "4.3",
@@ -3305,6 +3324,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-166.apk",
-  "size": 3755240
+  "file": "FoldLauncher-167.apk",
+  "size": 3784120
 }
