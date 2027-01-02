@@ -1,8 +1,27 @@
 {
-  "code": 160,
-  "name": "4.0.2",
-  "notes": "• No dark strip when pulling down: On the cover home screen neither a black nor a see-through dark strip should come over the status bar when you pull down the notifications.\n• The cover says what is being set up: The system icons, the colour of the quick panel, or both, or that the phone's own look comes back.",
+  "code": 161,
+  "name": "4.1",
+  "notes": "• Icons for hidden parts of the phone: The icon pack now also has icons for what sends notifications without being in the app list, such as screenshots and charging. Turn Icons in the rest of the phone off and on again for it. Whether Theme Park takes them depends on the phone.\n• The still calendar icon looks like the moving one: In notifications and the edge panel it is the same sheet now, with the days of a month in place of the date.",
   "changes": [
+    {
+      "code": 161,
+      "name": "4.1",
+      "at": "2027-01-02T13:14:05Z",
+      "items": [
+        [
+          "Icons for hidden parts of the phone",
+          "The icon pack now also has icons for what sends notifications without being in the app list, such as screenshots and charging. Turn Icons in the rest of the phone off and on again for it. Whether Theme Park takes them depends on the phone.",
+          "Ikonok a telefon rejtett részeihez",
+          "Az ikoncsomagban most már azoknak is van ikonjuk, amik értesítést küldenek, de nincsenek az applistában, például a képernyőképnek és a töltésnek. Ehhez kapcsold ki, majd be az Ikonok a telefon többi részén beállítást. A telefonon múlik, hogy a Theme Park átveszi-e őket."
+        ],
+        [
+          "The still calendar icon looks like the moving one",
+          "In notifications and the edge panel it is the same sheet now, with the days of a month in place of the date.",
+          "Az álló naptárikon is olyan, mint a mozgó",
+          "Az értesítésekben és az élpanelen is ugyanaz a lap látszik, a dátum helyén egy hónap napjaival."
+        ]
+      ]
+    },
     {
       "code": 160,
       "name": "4.0.2",
@@ -3191,6 +3210,6 @@
       ]
     }
   ],
-  "file": "FoldLauncher-160.apk",
-  "size": 3751004
+  "file": "FoldLauncher-161.apk",
+  "size": 3755372
 }
